@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:28:46.932Z",
+  "uppdaterad": "2026-12-01T19:29:26.483Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153324892,
+    "tid": 1796153364415,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -454,7 +454,7 @@
         "id": "rmx535t4o7a2w",
         "startGuld": 19,
         "liv": {
-          "svante": 53,
+          "svante": 42,
           "tomas": 58
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
@@ -465,7 +465,7 @@
               {
                 "namn": "Obsidiangolemen",
                 "baraBoss": true,
-                "liv": 136,
+                "liv": 103,
                 "rustning": 19,
                 "anfall": 8,
                 "skada": "2d8+3",
@@ -493,7 +493,7 @@
             {
               "namn": "Obsidiangolemen",
               "baraBoss": true,
-              "liv": 136,
+              "liv": 103,
               "rustning": 19,
               "anfall": 8,
               "skada": "2d8+3",
@@ -512,7 +512,8 @@
           ],
           "anvant": {
             "svante": {
-              "dubbelhugg": true
+              "dubbelhugg": true,
+              "kraftslag": true
             },
             "tomas": {
               "dubbelskott": true
@@ -522,7 +523,7 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
             {
               "f": 0
@@ -535,7 +536,9 @@
             "h:tomas": 9.1,
             "f:0": 6
           },
-          "nu": null
+          "nu": null,
+          "giftH": {},
+          "bedovH": {}
         }
       }
     ],
