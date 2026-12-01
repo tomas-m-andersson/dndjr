@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:32:44.655Z",
+  "uppdaterad": "2026-12-01T19:33:09.519Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153562704,
+    "tid": 1796153587428,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -252,11 +252,11 @@
       },
       "svante": {
         "lvl": 7,
-        "xp": 12423
+        "xp": 13143
       },
       "tomas": {
         "lvl": 8,
-        "xp": 16512
+        "xp": 17232
       },
       "sally": {
         "lvl": 6,
@@ -323,7 +323,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "strid",
+        "fas": "vann",
         "dorrar": null,
         "lyssnat": false,
         "rum": {
@@ -432,22 +432,49 @@
           {
             "t": "Ett torrt skrapande ljud fyller salen. Det är Obsidiangolemen!",
             "k": "bad"
+          },
+          {
+            "t": "Seger! Alla får 720 XP.",
+            "k": "crit"
+          },
+          {
+            "t": "Ni hittar 197 guldmynt.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en stor läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en stor läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Det är över. Stadens väktare är besegrad!",
+            "k": "crit"
           }
         ],
         "party": [
           "svante",
           "tomas"
         ],
-        "guld": 19,
+        "guld": 216,
         "saker": [
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck"
+          "Läkedryck",
+          "Läkedryck",
+          "Stor läkedryck",
+          "Stor läkedryck"
         ],
         "bless": {},
         "curse": {},
-        "ara": 0,
+        "ara": 1200,
         "start": 1796153067960,
         "nastaKand": true,
         "id": "rmx535t4o7a2w",
@@ -457,113 +484,7 @@
           "tomas": 34
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
-        "bossFaktor": 1.3,
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Obsidiangolemen",
-                "baraBoss": true,
-                "liv": 15,
-                "rustning": 19,
-                "anfall": 8,
-                "skada": "2d8+3",
-                "xp": 1100,
-                "platser": [
-                  "vulkanen",
-                  "oknen"
-                ],
-                "flyr": "spricker i tusen svarta skärvor.",
-                "typ": "golem",
-                "bild": "golem",
-                "max": 146,
-                "ute": false,
-                "boss": true,
-                "hjalpKallad": true
-              }
-            ],
-            "run": true,
-            "boss": true,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|oknen|1|6|boss|boss",
-          "fiender": [
-            {
-              "namn": "Obsidiangolemen",
-              "baraBoss": true,
-              "liv": 15,
-              "rustning": 19,
-              "anfall": 8,
-              "skada": "2d8+3",
-              "xp": 1100,
-              "platser": [
-                "vulkanen",
-                "oknen"
-              ],
-              "flyr": "spricker i tusen svarta skärvor.",
-              "typ": "golem",
-              "bild": "golem",
-              "max": 146,
-              "ute": false,
-              "boss": true,
-              "hjalpKallad": true
-            },
-            {
-              "namn": "Eldimp",
-              "liv": 0,
-              "rustning": 13,
-              "anfall": 5,
-              "skada": "1d6+3",
-              "xp": 100,
-              "platser": [
-                "vulkanen"
-              ],
-              "flyr": "fräser och slocknar som en tändsticka.",
-              "egen": {
-                "sprangs": "1d6"
-              },
-              "typ": "eldimp",
-              "bild": "eldimp",
-              "max": 12,
-              "ute": true
-            }
-          ],
-          "anvant": {
-            "svante": {
-              "dubbelhugg": true,
-              "kraftslag": true,
-              "andra_andningen": true
-            },
-            "tomas": {
-              "dubbelskott": true,
-              "brinnande_pil": true,
-              "pilregn": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 10,
-          "ko": [
-            {
-              "f": 0
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:svante": 10.1,
-            "h:tomas": 9.1,
-            "f:0": 6,
-            "f:1": 18
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "bossFaktor": 1.3
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
@@ -876,7 +797,7 @@
         "nekromantiker": 1,
         "dimfrun": 1,
         "skuggan": 1,
-        "golem": 1,
+        "golem": 2,
         "sandkungen": 1,
         "jattemask": 2,
         "eldklo": 1,
