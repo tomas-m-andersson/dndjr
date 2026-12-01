@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:27:15.511Z",
+  "uppdaterad": "2026-12-01T19:27:31.386Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153233395,
+    "tid": 1796153249321,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -323,7 +323,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 5,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Sanden rinner ut genom dörröppningen, som ur ett timglas.",
@@ -337,7 +337,17 @@
           }
         ],
         "lyssnat": true,
-        "rum": null,
+        "rum": {
+          "typ": "resenar",
+          "klar": false,
+          "res": {
+            "text": "En liten tomte har fastnat i en fälla. – Släpp mig, så berättar jag något!",
+            "vem": "tomten",
+            "ok": "Tomten viskar vad som gömmer sig bakom nästa dörrar.",
+            "nej": "Tomten fnyser och vägrar säga något.",
+            "dryck": "Tomten dricker, hoppar högt av glädje och berättar allt."
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -409,6 +419,14 @@
           },
           {
             "t": "Ni vadar vidare genom sanden som ligger i drivor mot väggarna.",
+            "k": ""
+          },
+          {
+            "t": "Rum 5 · Någon behöver hjälp",
+            "k": "sep"
+          },
+          {
+            "t": "En liten tomte har fastnat i en fälla. – Släpp mig, så berättar jag något!",
             "k": ""
           }
         ],
