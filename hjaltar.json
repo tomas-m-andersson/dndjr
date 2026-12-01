@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:30:10.741Z",
+  "uppdaterad": "2026-12-01T19:30:34.392Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153408702,
+    "tid": 1796153434136,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -443,7 +443,6 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Läkedryck"
         ],
         "bless": {},
@@ -455,7 +454,7 @@
         "startGuld": 19,
         "liv": {
           "svante": 51,
-          "tomas": 30
+          "tomas": 39
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
         "bossFaktor": 1.3,
@@ -465,7 +464,7 @@
               {
                 "namn": "Obsidiangolemen",
                 "baraBoss": true,
-                "liv": 80,
+                "liv": 73,
                 "rustning": 19,
                 "anfall": 8,
                 "skada": "2d8+3",
@@ -493,7 +492,7 @@
             {
               "namn": "Obsidiangolemen",
               "baraBoss": true,
-              "liv": 80,
+              "liv": 73,
               "rustning": 19,
               "anfall": 8,
               "skada": "2d8+3",
@@ -524,7 +523,7 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 4,
+          "runda": 5,
           "ko": [
             {
               "f": 0
