@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:30:37.139Z",
+  "uppdaterad": "2026-12-01T19:31:02.330Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153435178,
+    "tid": 1796153460332,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -464,7 +464,7 @@
               {
                 "namn": "Obsidiangolemen",
                 "baraBoss": true,
-                "liv": 73,
+                "liv": 53,
                 "rustning": 19,
                 "anfall": 8,
                 "skada": "2d8+3",
@@ -492,7 +492,7 @@
             {
               "namn": "Obsidiangolemen",
               "baraBoss": true,
-              "liv": 73,
+              "liv": 53,
               "rustning": 19,
               "anfall": 8,
               "skada": "2d8+3",
@@ -516,14 +516,15 @@
               "andra_andningen": true
             },
             "tomas": {
-              "dubbelskott": true
+              "dubbelskott": true,
+              "brinnande_pil": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 5,
+          "runda": 6,
           "ko": [
             {
               "f": 0
