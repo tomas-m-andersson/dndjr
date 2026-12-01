@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:27:31.386Z",
+  "uppdaterad": "2026-12-01T19:27:45.173Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153249321,
+    "tid": 1796153263274,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -252,11 +252,11 @@
       },
       "svante": {
         "lvl": 7,
-        "xp": 12183
+        "xp": 12423
       },
       "tomas": {
         "lvl": 8,
-        "xp": 16272
+        "xp": 16512
       },
       "sally": {
         "lvl": 6,
@@ -339,7 +339,7 @@
         "lyssnat": true,
         "rum": {
           "typ": "resenar",
-          "klar": false,
+          "klar": true,
           "res": {
             "text": "En liten tomte har fastnat i en fälla. – Släpp mig, så berättar jag något!",
             "vem": "tomten",
@@ -428,6 +428,10 @@
           {
             "t": "En liten tomte har fastnat i en fälla. – Släpp mig, så berättar jag något!",
             "k": ""
+          },
+          {
+            "t": "Tomten dricker, hoppar högt av glädje och berättar allt. Alla får 240 XP.",
+            "k": "heal"
           }
         ],
         "party": [
@@ -440,14 +444,13 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Läkedryck"
         ],
         "bless": {},
         "curse": {},
         "ara": 0,
         "start": 1796153067960,
-        "nastaKand": false,
+        "nastaKand": true,
         "id": "rmx535t4o7a2w",
         "startGuld": 19,
         "liv": {
