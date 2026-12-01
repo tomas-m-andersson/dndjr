@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:27:03.942Z",
+  "uppdaterad": "2026-12-01T19:27:15.511Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153221428,
+    "tid": 1796153233395,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -322,32 +322,22 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 4,
-        "fas": "rum",
+        "djup": 5,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Någon stönar svagt, som om den har ont.",
-            "typ": "resenar",
-            "kand": false
+            "ledtrad": "Sanden rinner ut genom dörröppningen, som ur ett timglas.",
+            "typ": "falla",
+            "kand": true
           },
           {
-            "ledtrad": "Det luktar rök och stekt kött.",
-            "typ": "strid",
-            "kand": false
+            "ledtrad": "Det luktar svagt av rökelse och gamla kryddor.",
+            "typ": "resenar",
+            "kand": true
           }
         ],
-        "lyssnat": false,
-        "rum": {
-          "typ": "resenar",
-          "klar": true,
-          "res": {
-            "text": "En gammal dvärg sitter fast under en sten. – Hjälp, hjälp!",
-            "vem": "dvärgen",
-            "ok": "Dvärgen berättar vad han såg innan stenen föll.",
-            "nej": "– Gå bort, ni ser ut som tjuvar, muttrar dvärgen.",
-            "dryck": "Dvärgen dricker, rycker loss benet och skrattar. Han berättar om allt han sett."
-          }
-        },
+        "lyssnat": true,
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -416,6 +406,10 @@
           {
             "t": "Dvärgen dricker, rycker loss benet och skrattar. Han berättar om allt han sett. Alla får 240 XP.",
             "k": "heal"
+          },
+          {
+            "t": "Ni vadar vidare genom sanden som ligger i drivor mot väggarna.",
+            "k": ""
           }
         ],
         "party": [
@@ -435,14 +429,14 @@
         "curse": {},
         "ara": 0,
         "start": 1796153067960,
-        "nastaKand": true,
+        "nastaKand": false,
         "id": "rmx535t4o7a2w",
         "startGuld": 19,
         "liv": {
           "svante": 53,
           "tomas": 58
         },
-        "dorrText": "Någon har ristat pilar på väggen här, men de pekar åt olika håll."
+        "dorrText": "Ledtrådarna säger lite, men inte allt."
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
