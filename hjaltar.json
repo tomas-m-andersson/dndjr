@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:30:34.392Z",
+  "uppdaterad": "2026-12-01T19:30:37.139Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153434136,
+    "tid": 1796153435178,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -453,7 +453,7 @@
         "id": "rmx535t4o7a2w",
         "startGuld": 19,
         "liv": {
-          "svante": 51,
+          "svante": 41,
           "tomas": 39
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
