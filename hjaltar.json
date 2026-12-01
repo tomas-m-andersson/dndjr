@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:25:26.746Z",
+  "uppdaterad": "2026-12-01T19:25:34.781Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153124461,
+    "tid": 1796153132752,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -323,7 +323,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 2,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Någon har ristat en varning här.",
@@ -332,7 +332,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "falla",
+          "klar": false,
+          "falla": {
+            "egen": "smi",
+            "alla": false,
+            "varn": "Ett nät faller ner från taket!",
+            "ok": "rullar undan",
+            "traff": "trasslar in sig och slår sig"
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -353,6 +363,14 @@
           {
             "t": "Ni tar en klunk vatten och går vidare.",
             "k": ""
+          },
+          {
+            "t": "Rum 2 · Fälla",
+            "k": "sep"
+          },
+          {
+            "t": "Ett nät faller ner från taket!",
+            "k": "bad"
           }
         ],
         "party": [
