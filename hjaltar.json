@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:24:29.862Z",
+  "uppdaterad": "2026-12-01T19:24:48.157Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153067963,
+    "tid": 1796153085903,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -323,7 +323,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 1,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ni hör mynt som klirrar.",
@@ -332,7 +332,11 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "handlare",
+          "klar": false,
+          "handlareBild": "mantel"
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -341,6 +345,14 @@
           {
             "t": "Vinden sveper sanden över en gata som ingen har gått på de senaste tusen åren. Svante och Tomas går in.",
             "k": ""
+          },
+          {
+            "t": "Rum 1 · Handlare",
+            "k": "sep"
+          },
+          {
+            "t": "En lång, smal man i lila mantel. Han ler lite för mycket. – Jag har precis det ni behöver.",
+            "k": "heal"
           }
         ],
         "party": [
