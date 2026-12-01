@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:25:34.781Z",
+  "uppdaterad": "2026-12-01T19:25:43.971Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153132752,
+    "tid": 1796153141924,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -334,7 +334,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "falla",
-          "klar": false,
+          "klar": true,
           "falla": {
             "egen": "smi",
             "alla": false,
@@ -371,6 +371,10 @@
           {
             "t": "Ett nät faller ner från taket!",
             "k": "bad"
+          },
+          {
+            "t": "Tomas trasslar in sig och slår sig: 27 i skada.",
+            "k": "bad"
           }
         ],
         "party": [
@@ -396,7 +400,7 @@
         "startGuld": 19,
         "liv": {
           "svante": 53,
-          "tomas": 68
+          "tomas": 41
         },
         "dorrText": "En enda dörr. Vad som än väntar bakom den, så måste ni dit."
       }
