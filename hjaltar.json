@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:28:02.137Z",
+  "uppdaterad": "2026-12-01T19:28:14.518Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153280232,
+    "tid": 1796153292594,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -323,10 +323,19 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": null,
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "boss",
+          "klar": false,
+          "fiender": [
+            "golem"
+          ],
+          "stridOpt": {
+            "boss": true
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -415,6 +424,14 @@
           {
             "t": "Det finns ingen väg runt. Bakom nästa dörr väntar stadens väktare.",
             "k": ""
+          },
+          {
+            "t": "Bossen · Stadens väktare",
+            "k": "sep"
+          },
+          {
+            "t": "Ett torrt skrapande ljud fyller salen. Det är Obsidiangolemen!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -440,7 +457,85 @@
           "svante": 53,
           "tomas": 58
         },
-        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare."
+        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
+        "bossFaktor": 1.3,
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Obsidiangolemen",
+                "baraBoss": true,
+                "liv": 146,
+                "rustning": 19,
+                "anfall": 8,
+                "skada": "2d8+3",
+                "xp": 1100,
+                "platser": [
+                  "vulkanen",
+                  "oknen"
+                ],
+                "flyr": "spricker i tusen svarta skärvor.",
+                "typ": "golem",
+                "bild": "golem",
+                "max": 146,
+                "ute": false,
+                "boss": true
+              }
+            ],
+            "run": true,
+            "boss": true,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|oknen|1|6|boss|boss",
+          "fiender": [
+            {
+              "namn": "Obsidiangolemen",
+              "baraBoss": true,
+              "liv": 146,
+              "rustning": 19,
+              "anfall": 8,
+              "skada": "2d8+3",
+              "xp": 1100,
+              "platser": [
+                "vulkanen",
+                "oknen"
+              ],
+              "flyr": "spricker i tusen svarta skärvor.",
+              "typ": "golem",
+              "bild": "golem",
+              "max": 146,
+              "ute": false,
+              "boss": true
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "svante"
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "f": 0
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:svante": 10.1,
+            "h:tomas": 9.1,
+            "f:0": 6
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
