@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:26:31.972Z",
+  "uppdaterad": "2026-12-01T19:26:47.239Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153190044,
+    "tid": 1796153205266,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -323,7 +323,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 4,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Någon stönar svagt, som om den har ont.",
@@ -337,7 +337,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "resenar",
+          "klar": false,
+          "res": {
+            "text": "En gammal dvärg sitter fast under en sten. – Hjälp, hjälp!",
+            "vem": "dvärgen",
+            "ok": "Dvärgen berättar vad han såg innan stenen föll.",
+            "nej": "– Gå bort, ni ser ut som tjuvar, muttrar dvärgen.",
+            "dryck": "Dvärgen dricker, rycker loss benet och skrattar. Han berättar om allt han sett."
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -393,6 +403,14 @@
           },
           {
             "t": "Sanden rinner ur taket i tunna strilar när ni går vidare.",
+            "k": ""
+          },
+          {
+            "t": "Rum 4 · Någon behöver hjälp",
+            "k": "sep"
+          },
+          {
+            "t": "En gammal dvärg sitter fast under en sten. – Hjälp, hjälp!",
             "k": ""
           }
         ],
