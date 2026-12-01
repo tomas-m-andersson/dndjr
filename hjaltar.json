@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:25:43.971Z",
+  "uppdaterad": "2026-12-01T19:25:59.504Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153141924,
+    "tid": 1796153157592,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -322,27 +322,22 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 2,
-        "fas": "rum",
+        "djup": 3,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Någon har ristat en varning här.",
-            "typ": "falla",
+            "ledtrad": "Det droppar, långsamt och jämnt.",
+            "typ": "sovare",
+            "kand": false
+          },
+          {
+            "ledtrad": "Ni känner värme mot ansiktet.",
+            "typ": "lager",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "falla",
-          "klar": true,
-          "falla": {
-            "egen": "smi",
-            "alla": false,
-            "varn": "Ett nät faller ner från taket!",
-            "ok": "rullar undan",
-            "traff": "trasslar in sig och slår sig"
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -375,6 +370,10 @@
           {
             "t": "Tomas trasslar in sig och slår sig: 27 i skada.",
             "k": "bad"
+          },
+          {
+            "t": "Ingen säger något. Ni fortsätter bara.",
+            "k": ""
           }
         ],
         "party": [
@@ -402,7 +401,7 @@
           "svante": 53,
           "tomas": 41
         },
-        "dorrText": "En enda dörr. Vad som än väntar bakom den, så måste ni dit."
+        "dorrText": "Ni kan lyssna först. Men gör det tyst."
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
