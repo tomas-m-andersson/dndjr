@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:25:59.504Z",
+  "uppdaterad": "2026-12-01T19:26:16.670Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153157592,
+    "tid": 1796153174760,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -323,7 +323,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 3,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Det droppar, långsamt och jämnt.",
@@ -337,7 +337,10 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "lager",
+          "klar": false
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -374,6 +377,14 @@
           {
             "t": "Ingen säger något. Ni fortsätter bara.",
             "k": ""
+          },
+          {
+            "t": "Rum 3 · Lägerplats",
+            "k": "sep"
+          },
+          {
+            "t": "Någon har slagit läger här. Det finns ved och en kittel.",
+            "k": "heal"
           }
         ],
         "party": [
