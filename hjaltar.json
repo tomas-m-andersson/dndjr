@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:27:45.173Z",
+  "uppdaterad": "2026-12-01T19:28:02.137Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153263274,
+    "tid": 1796153280232,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -322,32 +322,11 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 5,
-        "fas": "rum",
-        "dorrar": [
-          {
-            "ledtrad": "Sanden rinner ut genom dörröppningen, som ur ett timglas.",
-            "typ": "falla",
-            "kand": true
-          },
-          {
-            "ledtrad": "Det luktar svagt av rökelse och gamla kryddor.",
-            "typ": "resenar",
-            "kand": true
-          }
-        ],
-        "lyssnat": true,
-        "rum": {
-          "typ": "resenar",
-          "klar": true,
-          "res": {
-            "text": "En liten tomte har fastnat i en fälla. – Släpp mig, så berättar jag något!",
-            "vem": "tomten",
-            "ok": "Tomten viskar vad som gömmer sig bakom nästa dörrar.",
-            "nej": "Tomten fnyser och vägrar säga något.",
-            "dryck": "Tomten dricker, hoppar högt av glädje och berättar allt."
-          }
-        },
+        "djup": 6,
+        "fas": "dorrar",
+        "dorrar": null,
+        "lyssnat": false,
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -432,6 +411,10 @@
           {
             "t": "Tomten dricker, hoppar högt av glädje och berättar allt. Alla får 240 XP.",
             "k": "heal"
+          },
+          {
+            "t": "Det finns ingen väg runt. Bakom nästa dörr väntar stadens väktare.",
+            "k": ""
           }
         ],
         "party": [
@@ -457,7 +440,7 @@
           "svante": 53,
           "tomas": 58
         },
-        "dorrText": "Ledtrådarna säger lite, men inte allt."
+        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare."
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
