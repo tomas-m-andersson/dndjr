@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:26:27.993Z",
+  "uppdaterad": "2026-12-01T19:26:31.972Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153185997,
+    "tid": 1796153190044,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -322,25 +322,22 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 3,
-        "fas": "rum",
+        "djup": 4,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Det droppar, långsamt och jämnt.",
-            "typ": "sovare",
+            "ledtrad": "Någon stönar svagt, som om den har ont.",
+            "typ": "resenar",
             "kand": false
           },
           {
-            "ledtrad": "Ni känner värme mot ansiktet.",
-            "typ": "lager",
+            "ledtrad": "Det luktar rök och stekt kött.",
+            "typ": "strid",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "lager",
-          "klar": true
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -393,6 +390,10 @@
           {
             "t": "Tomas lägger om ett skrubbsår. +17 liv.",
             "k": "heal"
+          },
+          {
+            "t": "Sanden rinner ur taket i tunna strilar när ni går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -420,7 +421,7 @@
           "svante": 53,
           "tomas": 58
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst."
+        "dorrText": "Någon har ristat pilar på väggen här, men de pekar åt olika håll."
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
