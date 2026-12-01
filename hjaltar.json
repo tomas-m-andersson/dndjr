@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-01T19:24:48.157Z",
+  "uppdaterad": "2026-12-01T19:25:26.746Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -244,7 +244,7 @@
         "v": 1
       }
     },
-    "tid": 1796153085903,
+    "tid": 1796153124461,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -322,21 +322,17 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 1,
-        "fas": "rum",
+        "djup": 2,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni hör mynt som klirrar.",
-            "typ": "handlare",
+            "ledtrad": "Någon har ristat en varning här.",
+            "typ": "falla",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "handlare",
-          "klar": false,
-          "handlareBild": "mantel"
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -353,6 +349,10 @@
           {
             "t": "En lång, smal man i lila mantel. Han ler lite för mycket. – Jag har precis det ni behöver.",
             "k": "heal"
+          },
+          {
+            "t": "Ni tar en klunk vatten och går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -380,7 +380,7 @@
           "svante": 53,
           "tomas": 68
         },
-        "dorrText": "Stigen är smal och leder bara vidare in."
+        "dorrText": "En enda dörr. Vad som än väntar bakom den, så måste ni dit."
       }
     ],
     "aktivRun": "rmx535t4o7a2w",
