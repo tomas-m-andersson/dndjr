@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:37:16.771Z",
+  "uppdaterad": "2026-12-04T19:37:53.426Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,23 +246,23 @@
         "v": 1
       }
     },
-    "tid": 1796413036132,
+    "tid": 1796413071320,
     "niva": {
       "ville": {
         "lvl": 7,
-        "xp": 13502
+        "xp": 13682
       },
       "svante": {
         "lvl": 7,
-        "xp": 13413
+        "xp": 13593
       },
       "tomas": {
         "lvl": 8,
-        "xp": 17502
+        "xp": 17682
       },
       "sally": {
         "lvl": 6,
-        "xp": 7854
+        "xp": 8034
       },
       "benjamin": {
         "lvl": 6,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 2,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ni känner värme mot ansiktet.",
@@ -346,7 +346,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "strid",
-          "klar": false,
+          "klar": true,
           "fiender": [
             "magmaslem",
             "magmaslem",
@@ -402,6 +402,10 @@
           {
             "t": "Röken skingras och visar tre magmaslemmar.",
             "k": "bad"
+          },
+          {
+            "t": "Det sista monstret faller. Alla får 180 XP.",
+            "k": "crit"
           }
         ],
         "party": [
@@ -424,213 +428,18 @@
         ],
         "bless": {},
         "curse": {},
-        "ara": 900,
+        "ara": 1500,
         "start": 1796412655535,
         "nastaKand": false,
         "id": "rmx9dpo6nf6jw",
         "startGuld": 46,
         "liv": {
-          "svante": 53,
-          "tomas": 68,
-          "ville": 24,
-          "sally": 32
+          "svante": 31,
+          "tomas": 46,
+          "ville": 2,
+          "sally": 10
         },
-        "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel.",
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Magmaslem 1",
-                "liv": 2,
-                "rustning": 9,
-                "anfall": 4,
-                "skada": "2d6+2",
-                "xp": 200,
-                "platser": [
-                  "vulkanen"
-                ],
-                "flyr": "stelnar till svart sten.",
-                "egen": {
-                  "sprangs": "2d6"
-                },
-                "typ": "magmaslem",
-                "bild": "magmaslem",
-                "max": 28,
-                "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
-              },
-              {
-                "namn": "Magmaslem 2",
-                "liv": 15,
-                "rustning": 9,
-                "anfall": 4,
-                "skada": "2d6+2",
-                "xp": 200,
-                "platser": [
-                  "vulkanen"
-                ],
-                "flyr": "stelnar till svart sten.",
-                "egen": {
-                  "sprangs": "2d6"
-                },
-                "typ": "magmaslem",
-                "bild": "magmaslem",
-                "max": 28,
-                "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
-              },
-              {
-                "namn": "Magmaslem 3",
-                "liv": 5,
-                "rustning": 9,
-                "anfall": 4,
-                "skada": "2d6+2",
-                "xp": 200,
-                "platser": [
-                  "vulkanen"
-                ],
-                "flyr": "stelnar till svart sten.",
-                "egen": {
-                  "sprangs": "2d6"
-                },
-                "typ": "magmaslem",
-                "bild": "magmaslem",
-                "max": 28,
-                "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
-              }
-            ],
-            "run": true,
-            "boss": false,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|vulkanen|1|2|rum|strid",
-          "fiender": [
-            {
-              "namn": "Magmaslem 1",
-              "liv": 2,
-              "rustning": 9,
-              "anfall": 4,
-              "skada": "2d6+2",
-              "xp": 200,
-              "platser": [
-                "vulkanen"
-              ],
-              "flyr": "stelnar till svart sten.",
-              "egen": {
-                "sprangs": "2d6"
-              },
-              "typ": "magmaslem",
-              "bild": "magmaslem",
-              "max": 28,
-              "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
-            },
-            {
-              "namn": "Magmaslem 2",
-              "liv": 15,
-              "rustning": 9,
-              "anfall": 4,
-              "skada": "2d6+2",
-              "xp": 200,
-              "platser": [
-                "vulkanen"
-              ],
-              "flyr": "stelnar till svart sten.",
-              "egen": {
-                "sprangs": "2d6"
-              },
-              "typ": "magmaslem",
-              "bild": "magmaslem",
-              "max": 28,
-              "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
-            },
-            {
-              "namn": "Magmaslem 3",
-              "liv": 5,
-              "rustning": 9,
-              "anfall": 4,
-              "skada": "2d6+2",
-              "xp": 200,
-              "platser": [
-                "vulkanen"
-              ],
-              "flyr": "stelnar till svart sten.",
-              "egen": {
-                "sprangs": "2d6"
-              },
-              "typ": "magmaslem",
-              "bild": "magmaslem",
-              "max": 28,
-              "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
-            }
-          ],
-          "anvant": {
-            "sally": {
-              "frasa": true,
-              "klosattack": true
-            },
-            "ville": {
-              "g_blackmoln": true,
-              "shuriken": true
-            },
-            "tomas": {
-              "pilregn": true
-            },
-            "svante": {
-              "kraftslag": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 2,
-          "ko": [
-            {
-              "h": "tomas"
-            },
-            {
-              "h": "svante"
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:svante": 2.1,
-            "h:tomas": 3.1,
-            "h:ville": 10.1,
-            "h:sally": 16.1,
-            "f:0": 5,
-            "f:1": 11,
-            "f:2": 10
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel."
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
