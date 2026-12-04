@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:36:29.465Z",
+  "uppdaterad": "2026-12-04T19:37:04.196Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412988362,
+    "tid": 1796413022150,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -441,7 +441,7 @@
             "fiender": [
               {
                 "namn": "Magmaslem 1",
-                "liv": 28,
+                "liv": 6,
                 "rustning": 9,
                 "anfall": 4,
                 "skada": "2d6+2",
@@ -459,12 +459,12 @@
                 "ute": false,
                 "svag": {
                   "n": 3,
-                  "rundor": 2
+                  "rundor": 1
                 }
               },
               {
                 "namn": "Magmaslem 2",
-                "liv": 28,
+                "liv": 18,
                 "rustning": 9,
                 "anfall": 4,
                 "skada": "2d6+2",
@@ -482,12 +482,12 @@
                 "ute": false,
                 "svag": {
                   "n": 3,
-                  "rundor": 2
+                  "rundor": 1
                 }
               },
               {
                 "namn": "Magmaslem 3",
-                "liv": 28,
+                "liv": 9,
                 "rustning": 9,
                 "anfall": 4,
                 "skada": "2d6+2",
@@ -505,7 +505,7 @@
                 "ute": false,
                 "svag": {
                   "n": 3,
-                  "rundor": 2
+                  "rundor": 1
                 }
               }
             ],
@@ -519,7 +519,7 @@
           "fiender": [
             {
               "namn": "Magmaslem 1",
-              "liv": 28,
+              "liv": 6,
               "rustning": 9,
               "anfall": 4,
               "skada": "2d6+2",
@@ -537,12 +537,12 @@
               "ute": false,
               "svag": {
                 "n": 3,
-                "rundor": 2
+                "rundor": 1
               }
             },
             {
               "namn": "Magmaslem 2",
-              "liv": 28,
+              "liv": 18,
               "rustning": 9,
               "anfall": 4,
               "skada": "2d6+2",
@@ -560,12 +560,12 @@
               "ute": false,
               "svag": {
                 "n": 3,
-                "rundor": 2
+                "rundor": 1
               }
             },
             {
               "namn": "Magmaslem 3",
-              "liv": 28,
+              "liv": 9,
               "rustning": 9,
               "anfall": 4,
               "skada": "2d6+2",
@@ -583,24 +583,43 @@
               "ute": false,
               "svag": {
                 "n": 3,
-                "rundor": 2
+                "rundor": 1
               }
             }
           ],
           "anvant": {
             "sally": {
-              "frasa": true
+              "frasa": true,
+              "klosattack": true
             },
             "ville": {
               "g_blackmoln": true
+            },
+            "tomas": {
+              "pilregn": true
+            },
+            "svante": {
+              "kraftslag": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
+            {
+              "f": 1
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "f": 2
+            },
+            {
+              "f": 0
+            },
             {
               "h": "tomas"
             },
