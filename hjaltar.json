@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:35:13.483Z",
+  "uppdaterad": "2026-12-04T19:35:22.203Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412911498,
+    "tid": 1796412920304,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -299,7 +299,7 @@
         "acb": 3
       },
       "svante": {
-        "wb": 1,
+        "wb": 2,
         "acb": 2
       },
       "benjamin": {
@@ -341,7 +341,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "skatt",
-          "klar": false,
+          "klar": true,
           "loot": [
             {
               "k": "guld",
@@ -383,6 +383,18 @@
           {
             "t": "Nu är vägen fri till skatten.",
             "k": "heal"
+          },
+          {
+            "t": "Ni hittar 328 guldmynt.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en stor läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Svante får ett magiskt vapen: +2 på träff och skada.",
+            "k": "magic"
           }
         ],
         "party": [
@@ -391,7 +403,7 @@
           "ville",
           "sally"
         ],
-        "guld": 46,
+        "guld": 374,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -403,7 +415,8 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck"
+          "Läkedryck",
+          "Stor läkedryck"
         ],
         "bless": {},
         "curse": {},
