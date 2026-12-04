@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:42:15.191Z",
+  "uppdaterad": "2026-12-04T19:42:56.827Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413333259,
+    "tid": 1796413374678,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -497,7 +497,7 @@
               {
                 "namn": "Eldklo, den unga draken",
                 "baraBoss": true,
-                "liv": 146,
+                "liv": 128,
                 "rustning": 18,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -513,7 +513,11 @@
                 "bild": "eldklo",
                 "max": 146,
                 "ute": false,
-                "boss": true
+                "boss": true,
+                "svag": {
+                  "n": 3,
+                  "rundor": 3
+                }
               }
             ],
             "run": true,
@@ -527,7 +531,7 @@
             {
               "namn": "Eldklo, den unga draken",
               "baraBoss": true,
-              "liv": 146,
+              "liv": 128,
               "rustning": 18,
               "anfall": 8,
               "skada": "2d8+4",
@@ -543,22 +547,27 @@
               "bild": "eldklo",
               "max": 146,
               "ute": false,
-              "boss": true
+              "boss": true,
+              "svag": {
+                "n": 3,
+                "rundor": 3
+              }
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "sally": {
+              "frasa": true
+            },
+            "svante": {
+              "dubbelhugg": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
           "runda": 1,
           "ko": [
-            {
-              "h": "sally"
-            },
-            {
-              "h": "svante"
-            },
             {
               "f": 0
             },
