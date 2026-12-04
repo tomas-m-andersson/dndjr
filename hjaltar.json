@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:39:06.832Z",
+  "uppdaterad": "2026-12-04T19:39:39.230Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413144730,
+    "tid": 1796413177089,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 4,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "En svag sval vind kommer från den vägen.",
@@ -344,7 +344,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "resenar",
+          "klar": false,
+          "res": {
+            "text": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
+            "vem": "spelmannen",
+            "ok": "Spelmannen sjunger en visa om vägen framåt. Den är full av ledtrådar.",
+            "nej": "Spelmannen sjunger bara en sorglig visa.",
+            "dryck": "Spelmannen dricker, stämmer fiolen och spelar en visa om allt han sett."
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -416,6 +426,14 @@
           },
           {
             "t": "Ni samlar ihop er och fortsätter.",
+            "k": ""
+          },
+          {
+            "t": "Rum 4 · Någon behöver hjälp",
+            "k": "sep"
+          },
+          {
+            "t": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
             "k": ""
           }
         ],
