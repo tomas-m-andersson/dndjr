@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:32:07.357Z",
+  "uppdaterad": "2026-12-04T19:32:48.357Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412726969,
+    "tid": 1796412767677,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -406,7 +406,7 @@
             "fiender": [
               {
                 "namn": "Gargoyl 1",
-                "liv": 36,
+                "liv": 24,
                 "rustning": 17,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -419,7 +419,11 @@
                 "typ": "gargoyl",
                 "bild": "gargoyl",
                 "max": 40,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                }
               },
               {
                 "namn": "Gargoyl 2",
@@ -436,7 +440,11 @@
                 "typ": "gargoyl",
                 "bild": "gargoyl",
                 "max": 40,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                }
               }
             ],
             "run": true,
@@ -449,7 +457,7 @@
           "fiender": [
             {
               "namn": "Gargoyl 1",
-              "liv": 36,
+              "liv": 24,
               "rustning": 17,
               "anfall": 6,
               "skada": "1d10+3",
@@ -462,7 +470,11 @@
               "typ": "gargoyl",
               "bild": "gargoyl",
               "max": 40,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              }
             },
             {
               "namn": "Gargoyl 2",
@@ -479,20 +491,37 @@
               "typ": "gargoyl",
               "bild": "gargoyl",
               "max": 40,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              }
             }
           ],
           "anvant": {
             "svante": {
-              "dubbelhugg": true
+              "dubbelhugg": true,
+              "kraftslag": true
+            },
+            "sally": {
+              "frasa": true
+            },
+            "tomas": {
+              "pilregn": true
+            },
+            "ville": {
+              "g_blackmoln": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
+            {
+              "f": 1
+            },
             {
               "h": "sally"
             },
