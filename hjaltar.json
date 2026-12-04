@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:34:40.308Z",
+  "uppdaterad": "2026-12-04T19:35:02.144Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412878230,
+    "tid": 1796412901447,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -397,7 +397,7 @@
         "liv": {
           "svante": 53,
           "tomas": 57,
-          "ville": 40,
+          "ville": 29,
           "sally": 26
         },
         "dorrText": "Ni kan lyssna först. Men gör det tyst.",
@@ -424,7 +424,7 @@
               },
               {
                 "namn": "Gargoyl 2",
-                "liv": 16,
+                "liv": 6,
                 "rustning": 17,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -469,7 +469,7 @@
             },
             {
               "namn": "Gargoyl 2",
-              "liv": 16,
+              "liv": 6,
               "rustning": 17,
               "anfall": 6,
               "skada": "1d10+3",
@@ -510,11 +510,8 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 4,
+          "runda": 5,
           "ko": [
-            {
-              "f": 1
-            },
             {
               "h": "sally"
             },
