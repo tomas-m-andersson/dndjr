@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:33:39.019Z",
+  "uppdaterad": "2026-12-04T19:34:40.308Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412817138,
+    "tid": 1796412878230,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -398,7 +398,7 @@
           "svante": 53,
           "tomas": 57,
           "ville": 40,
-          "sally": 33
+          "sally": 26
         },
         "dorrText": "Ni kan lyssna först. Men gör det tyst.",
         "stridSpar": {
@@ -406,7 +406,7 @@
             "fiender": [
               {
                 "namn": "Gargoyl 1",
-                "liv": 19,
+                "liv": 0,
                 "rustning": 17,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -419,12 +419,12 @@
                 "typ": "gargoyl",
                 "bild": "gargoyl",
                 "max": 40,
-                "ute": false,
+                "ute": true,
                 "svag": null
               },
               {
                 "namn": "Gargoyl 2",
-                "liv": 21,
+                "liv": 16,
                 "rustning": 17,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -451,7 +451,7 @@
           "fiender": [
             {
               "namn": "Gargoyl 1",
-              "liv": 19,
+              "liv": 0,
               "rustning": 17,
               "anfall": 6,
               "skada": "1d10+3",
@@ -464,12 +464,12 @@
               "typ": "gargoyl",
               "bild": "gargoyl",
               "max": 40,
-              "ute": false,
+              "ute": true,
               "svag": null
             },
             {
               "namn": "Gargoyl 2",
-              "liv": 21,
+              "liv": 16,
               "rustning": 17,
               "anfall": 6,
               "skada": "1d10+3",
@@ -497,18 +497,20 @@
             },
             "tomas": {
               "pilregn": true,
-              "brinnande_pil": true
+              "brinnande_pil": true,
+              "dubbelskott": true
             },
             "ville": {
               "g_blackmoln": true,
-              "smygattack": true
+              "smygattack": true,
+              "shuriken": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 3,
+          "runda": 4,
           "ko": [
             {
               "f": 1
