@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:41:49.827Z",
+  "uppdaterad": "2026-12-04T19:41:56.601Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,23 +246,23 @@
         "v": 1
       }
     },
-    "tid": 1796413309108,
+    "tid": 1796413314664,
     "niva": {
       "ville": {
         "lvl": 7,
-        "xp": 13892
+        "xp": 14057
       },
       "svante": {
         "lvl": 7,
-        "xp": 13803
+        "xp": 13968
       },
       "tomas": {
         "lvl": 8,
-        "xp": 17892
+        "xp": 18057
       },
       "sally": {
         "lvl": 6,
-        "xp": 8244
+        "xp": 8409
       },
       "benjamin": {
         "lvl": 6,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 5,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Någon andas tungt. Det låter stort.",
@@ -336,7 +336,7 @@
         "lyssnat": true,
         "rum": {
           "typ": "sovare",
-          "klar": false,
+          "klar": true,
           "fiender": [
             "eldprast",
             "askskelett"
@@ -445,6 +445,10 @@
           {
             "t": "En gren knäcks under Sallys fot. Nu är det vaket!",
             "k": "bad"
+          },
+          {
+            "t": "Seger! Alla får 165 XP.",
+            "k": "crit"
           }
         ],
         "party": [
@@ -468,7 +472,7 @@
           "sally": 1
         },
         "curse": {},
-        "ara": 1500,
+        "ara": 2050,
         "start": 1796412655535,
         "nastaKand": false,
         "id": "rmx9dpo6nf6jw",
@@ -480,166 +484,7 @@
           "sally": 13
         },
         "dorrText": "Ingen väg att välja. Bara framåt.",
-        "sovareKap": 1,
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Eldpräst",
-                "liv": 4,
-                "rustning": 15,
-                "anfall": 6,
-                "skada": "2d6+2",
-                "xp": 450,
-                "platser": [
-                  "vulkanen"
-                ],
-                "flyr": "faller på knä och ber om nåd.",
-                "egen": {
-                  "helar": "2d6+2"
-                },
-                "typ": "eldprast",
-                "bild": "eldprast",
-                "max": 38,
-                "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
-              },
-              {
-                "namn": "Askskelett",
-                "liv": 0,
-                "rustning": 13,
-                "anfall": 5,
-                "skada": "1d6+3",
-                "xp": 100,
-                "platser": [
-                  "vulkanen"
-                ],
-                "flyr": "faller ihop i ett moln av glödande aska.",
-                "egen": {
-                  "sprangs": "1d6"
-                },
-                "typ": "askskelett",
-                "bild": "askskelett",
-                "max": 15,
-                "ute": true,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
-              }
-            ],
-            "run": true,
-            "boss": false,
-            "fiendeForst": true,
-            "sover": false,
-            "noter": [
-              "Bakhåll! Fienderna anfaller först."
-            ]
-          },
-          "bild": "run|vulkanen|1|5|rum|sovare",
-          "fiender": [
-            {
-              "namn": "Eldpräst",
-              "liv": 4,
-              "rustning": 15,
-              "anfall": 6,
-              "skada": "2d6+2",
-              "xp": 450,
-              "platser": [
-                "vulkanen"
-              ],
-              "flyr": "faller på knä och ber om nåd.",
-              "egen": {
-                "helar": "2d6+2"
-              },
-              "typ": "eldprast",
-              "bild": "eldprast",
-              "max": 38,
-              "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
-            },
-            {
-              "namn": "Askskelett",
-              "liv": 0,
-              "rustning": 13,
-              "anfall": 5,
-              "skada": "1d6+3",
-              "xp": 100,
-              "platser": [
-                "vulkanen"
-              ],
-              "flyr": "faller ihop i ett moln av glödande aska.",
-              "egen": {
-                "sprangs": "1d6"
-              },
-              "typ": "askskelett",
-              "bild": "askskelett",
-              "max": 15,
-              "ute": true,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
-            }
-          ],
-          "anvant": {
-            "svante": {
-              "dubbelhugg": true
-            },
-            "tomas": {
-              "pilregn": true
-            },
-            "ville": {
-              "g_blackmoln": true
-            },
-            "sally": {
-              "klosattack": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 2,
-          "ko": [
-            {
-              "h": "tomas"
-            },
-            {
-              "h": "ville"
-            },
-            {
-              "f": 1
-            },
-            {
-              "h": "svante"
-            },
-            {
-              "h": "sally"
-            }
-          ],
-          "logg": [],
-          "noter": [
-            "Bakhåll! Fienderna anfaller först."
-          ],
-          "init": {
-            "h:svante": 10.1,
-            "h:tomas": 15.1,
-            "h:ville": 14.1,
-            "h:sally": 6.1,
-            "f:0": 16,
-            "f:1": 14
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "sovareKap": 1
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
