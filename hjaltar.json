@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:32:50.609Z",
+  "uppdaterad": "2026-12-04T19:33:35.301Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412769956,
+    "tid": 1796412813218,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -396,7 +396,7 @@
         "startGuld": 46,
         "liv": {
           "svante": 53,
-          "tomas": 68,
+          "tomas": 57,
           "ville": 40,
           "sally": 33
         },
@@ -406,7 +406,7 @@
             "fiender": [
               {
                 "namn": "Gargoyl 1",
-                "liv": 24,
+                "liv": 19,
                 "rustning": 17,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -420,14 +420,11 @@
                 "bild": "gargoyl",
                 "max": 40,
                 "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
+                "svag": null
               },
               {
                 "namn": "Gargoyl 2",
-                "liv": 40,
+                "liv": 21,
                 "rustning": 17,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -441,10 +438,7 @@
                 "bild": "gargoyl",
                 "max": 40,
                 "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
+                "svag": null
               }
             ],
             "run": true,
@@ -457,7 +451,7 @@
           "fiender": [
             {
               "namn": "Gargoyl 1",
-              "liv": 24,
+              "liv": 19,
               "rustning": 17,
               "anfall": 6,
               "skada": "1d10+3",
@@ -471,14 +465,11 @@
               "bild": "gargoyl",
               "max": 40,
               "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
+              "svag": null
             },
             {
               "namn": "Gargoyl 2",
-              "liv": 40,
+              "liv": 21,
               "rustning": 17,
               "anfall": 6,
               "skada": "1d10+3",
@@ -492,10 +483,7 @@
               "bild": "gargoyl",
               "max": 40,
               "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
+              "svag": null
             }
           ],
           "anvant": {
@@ -504,21 +492,30 @@
               "kraftslag": true
             },
             "sally": {
-              "frasa": true
+              "frasa": true,
+              "klosattack": true
             },
             "tomas": {
-              "pilregn": true
+              "pilregn": true,
+              "brinnande_pil": true
             },
             "ville": {
-              "g_blackmoln": true
+              "g_blackmoln": true,
+              "smygattack": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 2,
+          "runda": 3,
           "ko": [
+            {
+              "f": 0
+            },
+            {
+              "f": 1
+            },
             {
               "h": "sally"
             },
