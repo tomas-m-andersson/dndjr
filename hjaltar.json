@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:38:52.019Z",
+  "uppdaterad": "2026-12-04T19:39:06.832Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413130062,
+    "tid": 1796413144730,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,31 +324,27 @@
       {
         "plats": "vulkanen",
         "kapitel": 1,
-        "djup": 3,
-        "fas": "rum",
+        "djup": 4,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "En mjuk sång hörs på avstånd.",
+            "ledtrad": "En svag sval vind kommer från den vägen.",
             "typ": "resenar",
             "kand": false
           },
           {
-            "ledtrad": "Ni hör mynt som klirrar.",
-            "typ": "skatt",
+            "ledtrad": "En mjuk sång hörs på avstånd.",
+            "typ": "falla",
             "kand": false
           },
           {
-            "ledtrad": "Någonstans porlar vatten.",
+            "ledtrad": "Det luktar rökelse.",
             "typ": "altare",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "altare",
-          "klar": true,
-          "gud": "Ugglemodern"
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -417,6 +413,10 @@
           {
             "t": "Tomas ber till Ugglemodern, och ett varmt ljus fyller rummet. Alla får +1 på anfall tills nästa vila.",
             "k": "magic"
+          },
+          {
+            "t": "Ni samlar ihop er och fortsätter.",
+            "k": ""
           }
         ],
         "party": [
@@ -427,7 +427,6 @@
         ],
         "guld": 374,
         "saker": [
-          "Läkedryck",
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
@@ -451,9 +450,9 @@
           "svante": 31,
           "tomas": 46,
           "ville": 26,
-          "sally": 10
+          "sally": 16
         },
-        "dorrText": "Ni stannar där vägen delar sig. Vilken känns rätt?"
+        "dorrText": "Ni kan lyssna först. Men gör det tyst."
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
