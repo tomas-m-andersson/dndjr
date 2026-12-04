@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:38:09.611Z",
+  "uppdaterad": "2026-12-04T19:38:28.518Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413087613,
+    "tid": 1796413106601,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 3,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "En mjuk sång hörs på avstånd.",
@@ -344,7 +344,11 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "altare",
+          "klar": false,
+          "gud": "Ugglemodern"
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -401,6 +405,14 @@
           {
             "t": "Ni går djupare in.",
             "k": ""
+          },
+          {
+            "t": "Rum 3 · Altare",
+            "k": "sep"
+          },
+          {
+            "t": "Ett altare täckt av mossa. En sten är formad som en uggla.",
+            "k": "magic"
           }
         ],
         "party": [
