@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:37:04.196Z",
+  "uppdaterad": "2026-12-04T19:37:13.801Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413022150,
+    "tid": 1796413033754,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -441,7 +441,7 @@
             "fiender": [
               {
                 "namn": "Magmaslem 1",
-                "liv": 6,
+                "liv": 2,
                 "rustning": 9,
                 "anfall": 4,
                 "skada": "2d6+2",
@@ -464,7 +464,7 @@
               },
               {
                 "namn": "Magmaslem 2",
-                "liv": 18,
+                "liv": 15,
                 "rustning": 9,
                 "anfall": 4,
                 "skada": "2d6+2",
@@ -487,7 +487,7 @@
               },
               {
                 "namn": "Magmaslem 3",
-                "liv": 9,
+                "liv": 5,
                 "rustning": 9,
                 "anfall": 4,
                 "skada": "2d6+2",
@@ -519,7 +519,7 @@
           "fiender": [
             {
               "namn": "Magmaslem 1",
-              "liv": 6,
+              "liv": 2,
               "rustning": 9,
               "anfall": 4,
               "skada": "2d6+2",
@@ -542,7 +542,7 @@
             },
             {
               "namn": "Magmaslem 2",
-              "liv": 18,
+              "liv": 15,
               "rustning": 9,
               "anfall": 4,
               "skada": "2d6+2",
@@ -565,7 +565,7 @@
             },
             {
               "namn": "Magmaslem 3",
-              "liv": 9,
+              "liv": 5,
               "rustning": 9,
               "anfall": 4,
               "skada": "2d6+2",
@@ -593,7 +593,8 @@
               "klosattack": true
             },
             "ville": {
-              "g_blackmoln": true
+              "g_blackmoln": true,
+              "shuriken": true
             },
             "tomas": {
               "pilregn": true
@@ -608,15 +609,6 @@
           "locka": null,
           "runda": 2,
           "ko": [
-            {
-              "f": 1
-            },
-            {
-              "h": "ville"
-            },
-            {
-              "f": 2
-            },
             {
               "f": 0
             },
