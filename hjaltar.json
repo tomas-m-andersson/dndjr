@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:38:02.657Z",
+  "uppdaterad": "2026-12-04T19:38:07.974Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413080654,
+    "tid": 1796413087613,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,36 +324,27 @@
       {
         "plats": "vulkanen",
         "kapitel": 1,
-        "djup": 2,
-        "fas": "rum",
+        "djup": 3,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni känner värme mot ansiktet.",
-            "typ": "strid",
+            "ledtrad": "En mjuk sång hörs på avstånd.",
+            "typ": "resenar",
             "kand": false
           },
           {
-            "ledtrad": "Det luktar rök och stekt kött.",
-            "typ": "strid",
-            "kand": false
-          },
-          {
-            "ledtrad": "Golvet är alldeles för rent här.",
+            "ledtrad": "Ni hör mynt som klirrar.",
             "typ": "skatt",
+            "kand": false
+          },
+          {
+            "ledtrad": "Någonstans porlar vatten.",
+            "typ": "altare",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "strid",
-          "klar": true,
-          "fiender": [
-            "magmaslem",
-            "magmaslem",
-            "magmaslem"
-          ],
-          "stridOpt": {}
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -406,6 +397,10 @@
           {
             "t": "Det sista monstret faller. Alla får 180 XP.",
             "k": "crit"
+          },
+          {
+            "t": "Ni går djupare in.",
+            "k": ""
           }
         ],
         "party": [
@@ -416,7 +411,6 @@
         ],
         "guld": 374,
         "saker": [
-          "Läkedryck",
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
@@ -435,10 +429,10 @@
         "liv": {
           "svante": 31,
           "tomas": 46,
-          "ville": 18,
+          "ville": 26,
           "sally": 10
         },
-        "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel."
+        "dorrText": "Ni stannar där vägen delar sig. Vilken känns rätt?"
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
