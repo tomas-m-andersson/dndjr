@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:45:35.855Z",
+  "uppdaterad": "2026-12-04T19:46:10.511Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413533958,
+    "tid": 1796413568474,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -483,10 +483,10 @@
         "id": "rmx9dpo6nf6jw",
         "startGuld": 46,
         "liv": {
-          "svante": 28,
-          "tomas": 28,
-          "ville": 23,
-          "sally": 13
+          "svante": 0,
+          "tomas": 26,
+          "ville": 21,
+          "sally": 11
         },
         "dorrText": "Gången slutar vid en stor port. Längst in väntar vulkanens väktare.",
         "sovareKap": 1,
@@ -553,7 +553,7 @@
             },
             {
               "namn": "Eldimp",
-              "liv": 12,
+              "liv": 0,
               "rustning": 13,
               "anfall": 5,
               "skada": "1d6+3",
@@ -568,7 +568,7 @@
               "typ": "eldimp",
               "bild": "eldimp",
               "max": 12,
-              "ute": false
+              "ute": true
             }
           ],
           "anvant": {
@@ -588,15 +588,22 @@
             },
             "tomas": {
               "brinnande_pil": true,
-              "dubbelskott": true
+              "dubbelskott": true,
+              "pilregn": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 4,
+          "runda": 5,
           "ko": [
+            {
+              "f": 0
+            },
+            {
+              "h": "ville"
+            },
             {
               "f": 1
             },
