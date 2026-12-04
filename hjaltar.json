@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:40:04.415Z",
+  "uppdaterad": "2026-12-04T19:40:13.522Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413202404,
+    "tid": 1796413211570,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,37 +324,17 @@
       {
         "plats": "vulkanen",
         "kapitel": 1,
-        "djup": 4,
-        "fas": "rum",
+        "djup": 5,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "En svag sval vind kommer från den vägen.",
-            "typ": "resenar",
-            "kand": false
-          },
-          {
-            "ledtrad": "En mjuk sång hörs på avstånd.",
-            "typ": "falla",
-            "kand": false
-          },
-          {
-            "ledtrad": "Det luktar rökelse.",
-            "typ": "altare",
-            "kand": false
+            "ledtrad": "Någon andas tungt. Det låter stort.",
+            "typ": "sovare",
+            "kand": true
           }
         ],
-        "lyssnat": false,
-        "rum": {
-          "typ": "resenar",
-          "klar": true,
-          "res": {
-            "text": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
-            "vem": "spelmannen",
-            "ok": "Spelmannen sjunger en visa om vägen framåt. Den är full av ledtrådar.",
-            "nej": "Spelmannen sjunger bara en sorglig visa.",
-            "dryck": "Spelmannen dricker, stämmer fiolen och spelar en visa om allt han sett."
-          }
-        },
+        "lyssnat": true,
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -439,6 +419,10 @@
           {
             "t": "Spelmannen dricker, stämmer fiolen och spelar en visa om allt han sett. Alla får 210 XP.",
             "k": "heal"
+          },
+          {
+            "t": "Ni går djupare in.",
+            "k": ""
           }
         ],
         "party": [
@@ -464,7 +448,7 @@
         "curse": {},
         "ara": 1500,
         "start": 1796412655535,
-        "nastaKand": true,
+        "nastaKand": false,
         "id": "rmx9dpo6nf6jw",
         "startGuld": 46,
         "liv": {
@@ -473,7 +457,7 @@
           "ville": 26,
           "sally": 16
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst."
+        "dorrText": "Ingen väg att välja. Bara framåt."
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
