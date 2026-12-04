@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:39:39.230Z",
+  "uppdaterad": "2026-12-04T19:40:04.415Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,23 +246,23 @@
         "v": 1
       }
     },
-    "tid": 1796413177089,
+    "tid": 1796413202404,
     "niva": {
       "ville": {
         "lvl": 7,
-        "xp": 13682
+        "xp": 13892
       },
       "svante": {
         "lvl": 7,
-        "xp": 13593
+        "xp": 13803
       },
       "tomas": {
         "lvl": 8,
-        "xp": 17682
+        "xp": 17892
       },
       "sally": {
         "lvl": 6,
-        "xp": 8034
+        "xp": 8244
       },
       "benjamin": {
         "lvl": 6,
@@ -346,7 +346,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "resenar",
-          "klar": false,
+          "klar": true,
           "res": {
             "text": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
             "vem": "spelmannen",
@@ -435,6 +435,10 @@
           {
             "t": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
             "k": ""
+          },
+          {
+            "t": "Spelmannen dricker, stämmer fiolen och spelar en visa om allt han sett. Alla får 210 XP.",
+            "k": "heal"
           }
         ],
         "party": [
@@ -445,7 +449,6 @@
         ],
         "guld": 374,
         "saker": [
-          "Läkedryck",
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
@@ -461,7 +464,7 @@
         "curse": {},
         "ara": 1500,
         "start": 1796412655535,
-        "nastaKand": false,
+        "nastaKand": true,
         "id": "rmx9dpo6nf6jw",
         "startGuld": 46,
         "liv": {
