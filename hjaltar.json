@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:46:25.009Z",
+  "uppdaterad": "2026-12-04T19:46:52.909Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413583082,
+    "tid": 1796413611000,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -482,7 +482,7 @@
         "id": "rmx9dpo6nf6jw",
         "startGuld": 46,
         "liv": {
-          "svante": 7,
+          "svante": 22,
           "tomas": 26,
           "ville": 21,
           "sally": 11
@@ -578,7 +578,8 @@
             },
             "svante": {
               "dubbelhugg": true,
-              "kraftslag": true
+              "kraftslag": true,
+              "andra_andningen": true
             },
             "ville": {
               "g_blackmoln": true,
@@ -595,8 +596,11 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 5,
+          "runda": 6,
           "ko": [
+            {
+              "f": 0
+            },
             {
               "h": "ville"
             },
