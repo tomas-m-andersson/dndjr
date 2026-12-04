@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:40:13.522Z",
+  "uppdaterad": "2026-12-04T19:40:22.288Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413211570,
+    "tid": 1796413220364,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 5,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Någon andas tungt. Det låter stort.",
@@ -334,7 +334,14 @@
           }
         ],
         "lyssnat": true,
-        "rum": null,
+        "rum": {
+          "typ": "sovare",
+          "klar": false,
+          "fiender": [
+            "eldprast",
+            "askskelett"
+          ]
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -423,6 +430,14 @@
           {
             "t": "Ni går djupare in.",
             "k": ""
+          },
+          {
+            "t": "Rum 5 · Sovande monster",
+            "k": "sep"
+          },
+          {
+            "t": "Det luktar unket. en eldpräst och ett askskelett sover djupt i ett hörn.",
+            "k": "note"
           }
         ],
         "party": [
@@ -457,7 +472,8 @@
           "ville": 26,
           "sally": 16
         },
-        "dorrText": "Ingen väg att välja. Bara framåt."
+        "dorrText": "Ingen väg att välja. Bara framåt.",
+        "sovareKap": 1
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
