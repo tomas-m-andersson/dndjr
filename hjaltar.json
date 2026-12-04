@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:36:02.175Z",
+  "uppdaterad": "2026-12-04T19:36:18.768Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412960171,
+    "tid": 1796412976876,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -432,7 +432,7 @@
         "liv": {
           "svante": 53,
           "tomas": 68,
-          "ville": 29,
+          "ville": 24,
           "sally": 32
         },
         "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel.",
@@ -456,7 +456,11 @@
                 "typ": "magmaslem",
                 "bild": "magmaslem",
                 "max": 28,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 3
+                }
               },
               {
                 "namn": "Magmaslem 2",
@@ -522,7 +526,11 @@
               "typ": "magmaslem",
               "bild": "magmaslem",
               "max": 28,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 3
+              }
             },
             {
               "namn": "Magmaslem 2",
@@ -563,16 +571,17 @@
               "ute": false
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "sally": {
+              "frasa": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
           "runda": 1,
           "ko": [
-            {
-              "h": "sally"
-            },
             {
               "f": 1
             },
