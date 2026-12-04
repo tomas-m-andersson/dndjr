@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:42:00.534Z",
+  "uppdaterad": "2026-12-04T19:42:15.191Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413318563,
+    "tid": 1796413333259,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,10 +325,19 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": null,
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "boss",
+          "klar": false,
+          "fiender": [
+            "eldklo"
+          ],
+          "stridOpt": {
+            "boss": true
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -437,6 +446,14 @@
           {
             "t": "Hettan är nästan för mycket. Längst ner i kratern rör sig något stort.",
             "k": ""
+          },
+          {
+            "t": "Bossen · Vulkanens väktare",
+            "k": "sep"
+          },
+          {
+            "t": "Lavan exploderar uppåt. Ur elden reser sig Eldklo, den unga draken!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -472,7 +489,97 @@
           "sally": 13
         },
         "dorrText": "Gången slutar vid en stor port. Längst in väntar vulkanens väktare.",
-        "sovareKap": 1
+        "sovareKap": 1,
+        "bossFaktor": 1.3,
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Eldklo, den unga draken",
+                "baraBoss": true,
+                "liv": 146,
+                "rustning": 18,
+                "anfall": 8,
+                "skada": "2d8+4",
+                "xp": 1800,
+                "platser": [
+                  "vulkanen"
+                ],
+                "flyr": "vrålar, slår med vingarna och flyger ut genom vulkanens topp.",
+                "egen": {
+                  "tva": true
+                },
+                "typ": "eldklo",
+                "bild": "eldklo",
+                "max": 146,
+                "ute": false,
+                "boss": true
+              }
+            ],
+            "run": true,
+            "boss": true,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|vulkanen|1|6|boss|boss",
+          "fiender": [
+            {
+              "namn": "Eldklo, den unga draken",
+              "baraBoss": true,
+              "liv": 146,
+              "rustning": 18,
+              "anfall": 8,
+              "skada": "2d8+4",
+              "xp": 1800,
+              "platser": [
+                "vulkanen"
+              ],
+              "flyr": "vrålar, slår med vingarna och flyger ut genom vulkanens topp.",
+              "egen": {
+                "tva": true
+              },
+              "typ": "eldklo",
+              "bild": "eldklo",
+              "max": 146,
+              "ute": false,
+              "boss": true
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "sally"
+            },
+            {
+              "h": "svante"
+            },
+            {
+              "f": 0
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "h": "tomas"
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:svante": 16.1,
+            "h:tomas": 6.1,
+            "h:ville": 15.1,
+            "h:sally": 17.1,
+            "f:0": 16
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
