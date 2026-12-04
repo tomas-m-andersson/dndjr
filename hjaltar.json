@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:41:56.601Z",
+  "uppdaterad": "2026-12-04T19:42:00.534Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413314664,
+    "tid": 1796413318563,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,27 +324,11 @@
       {
         "plats": "vulkanen",
         "kapitel": 1,
-        "djup": 5,
-        "fas": "rum",
-        "dorrar": [
-          {
-            "ledtrad": "Någon andas tungt. Det låter stort.",
-            "typ": "sovare",
-            "kand": true
-          }
-        ],
-        "lyssnat": true,
-        "rum": {
-          "typ": "sovare",
-          "klar": true,
-          "fiender": [
-            "eldprast",
-            "askskelett"
-          ],
-          "stridOpt": {
-            "fiendeForst": true
-          }
-        },
+        "djup": 6,
+        "fas": "dorrar",
+        "dorrar": null,
+        "lyssnat": false,
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -449,6 +433,10 @@
           {
             "t": "Seger! Alla får 165 XP.",
             "k": "crit"
+          },
+          {
+            "t": "Hettan är nästan för mycket. Längst ner i kratern rör sig något stort.",
+            "k": ""
           }
         ],
         "party": [
@@ -483,7 +471,7 @@
           "ville": 23,
           "sally": 13
         },
-        "dorrText": "Ingen väg att välja. Bara framåt.",
+        "dorrText": "Gången slutar vid en stor port. Längst in väntar vulkanens väktare.",
         "sovareKap": 1
       }
     ],
