@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:30:25.133Z",
+  "uppdaterad": "2026-12-04T19:30:57.561Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796153594676,
+    "tid": 1796412655536,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -320,8 +320,73 @@
       }
     },
     "reset": 1793282091831,
-    "runs": [],
-    "aktivRun": null,
+    "runs": [
+      {
+        "plats": "vulkanen",
+        "kapitel": 1,
+        "djup": 1,
+        "fas": "dorrar",
+        "dorrar": [
+          {
+            "ledtrad": "Ett lågt morrande. Sedan tystnad.",
+            "typ": "strid",
+            "kand": false
+          },
+          {
+            "ledtrad": "Det finns färskt blod på marken.",
+            "typ": "vaktad",
+            "kand": false
+          }
+        ],
+        "lyssnat": false,
+        "rum": null,
+        "logg": [
+          {
+            "t": "Kapitel 1 · Drakvulkanen",
+            "k": "sep"
+          },
+          {
+            "t": "Ett mullrande hörs djupt inne i berget när Svante, Tomas, Ville och Sally kliver in i Drakvulkanen. Något stort sover därinne.",
+            "k": ""
+          }
+        ],
+        "party": [
+          "svante",
+          "tomas",
+          "ville",
+          "sally"
+        ],
+        "guld": 46,
+        "saker": [
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck"
+        ],
+        "bless": {},
+        "curse": {},
+        "ara": 0,
+        "start": 1796412655535,
+        "nastaKand": false,
+        "id": "rmx9dpo6nf6jw",
+        "startGuld": 46,
+        "liv": {
+          "svante": 53,
+          "tomas": 68,
+          "ville": 52,
+          "sally": 33
+        },
+        "dorrText": "Ni kan lyssna först. Men gör det tyst."
+      }
+    ],
+    "aktivRun": "rmx9dpo6nf6jw",
     "historik": [
       {
         "plats": "oknen",
