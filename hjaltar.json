@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:36:18.768Z",
+  "uppdaterad": "2026-12-04T19:36:25.264Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412976876,
+    "tid": 1796412983233,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -459,7 +459,7 @@
                 "ute": false,
                 "svag": {
                   "n": 3,
-                  "rundor": 3
+                  "rundor": 2
                 }
               },
               {
@@ -479,7 +479,11 @@
                 "typ": "magmaslem",
                 "bild": "magmaslem",
                 "max": 28,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 2
+                }
               },
               {
                 "namn": "Magmaslem 3",
@@ -498,7 +502,11 @@
                 "typ": "magmaslem",
                 "bild": "magmaslem",
                 "max": 28,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 2
+                }
               }
             ],
             "run": true,
@@ -529,7 +537,7 @@
               "ute": false,
               "svag": {
                 "n": 3,
-                "rundor": 3
+                "rundor": 2
               }
             },
             {
@@ -549,7 +557,11 @@
               "typ": "magmaslem",
               "bild": "magmaslem",
               "max": 28,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 2
+              }
             },
             {
               "namn": "Magmaslem 3",
@@ -568,12 +580,19 @@
               "typ": "magmaslem",
               "bild": "magmaslem",
               "max": 28,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 2
+              }
             }
           ],
           "anvant": {
             "sally": {
               "frasa": true
+            },
+            "ville": {
+              "g_blackmoln": true
             }
           },
           "pepp": {},
@@ -582,12 +601,6 @@
           "locka": null,
           "runda": 1,
           "ko": [
-            {
-              "f": 1
-            },
-            {
-              "h": "ville"
-            },
             {
               "f": 2
             },
@@ -612,7 +625,9 @@
             "f:1": 11,
             "f:2": 10
           },
-          "nu": null
+          "nu": null,
+          "giftH": {},
+          "bedovH": {}
         }
       }
     ],
