@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:40:56.627Z",
+  "uppdaterad": "2026-12-04T19:41:49.827Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413254665,
+    "tid": 1796413309108,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -474,10 +474,10 @@
         "id": "rmx9dpo6nf6jw",
         "startGuld": 46,
         "liv": {
-          "svante": 31,
-          "tomas": 46,
-          "ville": 26,
-          "sally": 16
+          "svante": 28,
+          "tomas": 43,
+          "ville": 23,
+          "sally": 13
         },
         "dorrText": "Ingen väg att välja. Bara framåt.",
         "sovareKap": 1,
@@ -486,7 +486,7 @@
             "fiender": [
               {
                 "namn": "Eldpräst",
-                "liv": 38,
+                "liv": 4,
                 "rustning": 15,
                 "anfall": 6,
                 "skada": "2d6+2",
@@ -501,11 +501,15 @@
                 "typ": "eldprast",
                 "bild": "eldprast",
                 "max": 38,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                }
               },
               {
                 "namn": "Askskelett",
-                "liv": 15,
+                "liv": 0,
                 "rustning": 13,
                 "anfall": 5,
                 "skada": "1d6+3",
@@ -520,7 +524,11 @@
                 "typ": "askskelett",
                 "bild": "askskelett",
                 "max": 15,
-                "ute": false
+                "ute": true,
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                }
               }
             ],
             "run": true,
@@ -535,7 +543,7 @@
           "fiender": [
             {
               "namn": "Eldpräst",
-              "liv": 38,
+              "liv": 4,
               "rustning": 15,
               "anfall": 6,
               "skada": "2d6+2",
@@ -550,11 +558,15 @@
               "typ": "eldprast",
               "bild": "eldprast",
               "max": 38,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              }
             },
             {
               "namn": "Askskelett",
-              "liv": 15,
+              "liv": 0,
               "rustning": 13,
               "anfall": 5,
               "skada": "1d6+3",
@@ -569,27 +581,44 @@
               "typ": "askskelett",
               "bild": "askskelett",
               "max": 15,
-              "ute": false
+              "ute": true,
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              }
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "svante": {
+              "dubbelhugg": true
+            },
+            "tomas": {
+              "pilregn": true
+            },
+            "ville": {
+              "g_blackmoln": true
+            },
+            "sally": {
+              "klosattack": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
-            {
-              "f": 1
-            },
-            {
-              "h": "svante"
-            },
             {
               "h": "tomas"
             },
             {
               "h": "ville"
+            },
+            {
+              "f": 1
+            },
+            {
+              "h": "svante"
             },
             {
               "h": "sally"
