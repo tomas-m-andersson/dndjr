@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:43:42.248Z",
+  "uppdaterad": "2026-12-04T19:45:07.549Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413420043,
+    "tid": 1796413505350,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -497,7 +497,7 @@
               {
                 "namn": "Eldklo, den unga draken",
                 "baraBoss": true,
-                "liv": 82,
+                "liv": 44,
                 "rustning": 18,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -514,10 +514,8 @@
                 "max": 146,
                 "ute": false,
                 "boss": true,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
+                "svag": null,
+                "bedovad": 0
               }
             ],
             "run": true,
@@ -531,7 +529,7 @@
             {
               "namn": "Eldklo, den unga draken",
               "baraBoss": true,
-              "liv": 82,
+              "liv": 44,
               "rustning": 18,
               "anfall": 8,
               "skada": "2d8+4",
@@ -548,33 +546,35 @@
               "max": 146,
               "ute": false,
               "boss": true,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
+              "svag": null,
+              "bedovad": 0
             }
           ],
           "anvant": {
             "sally": {
               "frasa": true,
-              "klosattack": true
+              "klosattack": true,
+              "hoppa_ansiktet": true
             },
             "svante": {
               "dubbelhugg": true,
               "kraftslag": true
             },
             "ville": {
-              "g_blackmoln": true
+              "g_blackmoln": true,
+              "smygattack": true,
+              "shuriken": true
             },
             "tomas": {
-              "brinnande_pil": true
+              "brinnande_pil": true,
+              "dubbelskott": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 2,
+          "runda": 4,
           "ko": [
             {
               "f": 0
