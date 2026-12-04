@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:42:56.827Z",
+  "uppdaterad": "2026-12-04T19:43:42.248Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413374678,
+    "tid": 1796413420043,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -484,7 +484,7 @@
         "startGuld": 46,
         "liv": {
           "svante": 28,
-          "tomas": 43,
+          "tomas": 28,
           "ville": 23,
           "sally": 13
         },
@@ -497,7 +497,7 @@
               {
                 "namn": "Eldklo, den unga draken",
                 "baraBoss": true,
-                "liv": 128,
+                "liv": 82,
                 "rustning": 18,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -516,7 +516,7 @@
                 "boss": true,
                 "svag": {
                   "n": 3,
-                  "rundor": 3
+                  "rundor": 1
                 }
               }
             ],
@@ -531,7 +531,7 @@
             {
               "namn": "Eldklo, den unga draken",
               "baraBoss": true,
-              "liv": 128,
+              "liv": 82,
               "rustning": 18,
               "anfall": 8,
               "skada": "2d8+4",
@@ -550,23 +550,31 @@
               "boss": true,
               "svag": {
                 "n": 3,
-                "rundor": 3
+                "rundor": 1
               }
             }
           ],
           "anvant": {
             "sally": {
-              "frasa": true
+              "frasa": true,
+              "klosattack": true
             },
             "svante": {
-              "dubbelhugg": true
+              "dubbelhugg": true,
+              "kraftslag": true
+            },
+            "ville": {
+              "g_blackmoln": true
+            },
+            "tomas": {
+              "brinnande_pil": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
             {
               "f": 0
@@ -587,7 +595,9 @@
             "h:sally": 17.1,
             "f:0": 16
           },
-          "nu": null
+          "nu": null,
+          "giftH": {},
+          "bedovH": {}
         }
       }
     ],
