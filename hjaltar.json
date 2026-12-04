@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:35:41.640Z",
+  "uppdaterad": "2026-12-04T19:36:02.175Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412939693,
+    "tid": 1796412960171,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 2,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": [
           {
             "ledtrad": "Ni känner värme mot ansiktet.",
@@ -344,7 +344,16 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "strid",
+          "klar": false,
+          "fiender": [
+            "magmaslem",
+            "magmaslem",
+            "magmaslem"
+          ],
+          "stridOpt": {}
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -385,6 +394,14 @@
           {
             "t": "Ingen säger något. Ni fortsätter bara.",
             "k": ""
+          },
+          {
+            "t": "Rum 2 · Monster",
+            "k": "sep"
+          },
+          {
+            "t": "Röken skingras och visar tre magmaslemmar.",
+            "k": "bad"
           }
         ],
         "party": [
@@ -418,7 +435,176 @@
           "ville": 29,
           "sally": 32
         },
-        "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel."
+        "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel.",
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Magmaslem 1",
+                "liv": 28,
+                "rustning": 9,
+                "anfall": 4,
+                "skada": "2d6+2",
+                "xp": 200,
+                "platser": [
+                  "vulkanen"
+                ],
+                "flyr": "stelnar till svart sten.",
+                "egen": {
+                  "sprangs": "2d6"
+                },
+                "typ": "magmaslem",
+                "bild": "magmaslem",
+                "max": 28,
+                "ute": false
+              },
+              {
+                "namn": "Magmaslem 2",
+                "liv": 28,
+                "rustning": 9,
+                "anfall": 4,
+                "skada": "2d6+2",
+                "xp": 200,
+                "platser": [
+                  "vulkanen"
+                ],
+                "flyr": "stelnar till svart sten.",
+                "egen": {
+                  "sprangs": "2d6"
+                },
+                "typ": "magmaslem",
+                "bild": "magmaslem",
+                "max": 28,
+                "ute": false
+              },
+              {
+                "namn": "Magmaslem 3",
+                "liv": 28,
+                "rustning": 9,
+                "anfall": 4,
+                "skada": "2d6+2",
+                "xp": 200,
+                "platser": [
+                  "vulkanen"
+                ],
+                "flyr": "stelnar till svart sten.",
+                "egen": {
+                  "sprangs": "2d6"
+                },
+                "typ": "magmaslem",
+                "bild": "magmaslem",
+                "max": 28,
+                "ute": false
+              }
+            ],
+            "run": true,
+            "boss": false,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|vulkanen|1|2|rum|strid",
+          "fiender": [
+            {
+              "namn": "Magmaslem 1",
+              "liv": 28,
+              "rustning": 9,
+              "anfall": 4,
+              "skada": "2d6+2",
+              "xp": 200,
+              "platser": [
+                "vulkanen"
+              ],
+              "flyr": "stelnar till svart sten.",
+              "egen": {
+                "sprangs": "2d6"
+              },
+              "typ": "magmaslem",
+              "bild": "magmaslem",
+              "max": 28,
+              "ute": false
+            },
+            {
+              "namn": "Magmaslem 2",
+              "liv": 28,
+              "rustning": 9,
+              "anfall": 4,
+              "skada": "2d6+2",
+              "xp": 200,
+              "platser": [
+                "vulkanen"
+              ],
+              "flyr": "stelnar till svart sten.",
+              "egen": {
+                "sprangs": "2d6"
+              },
+              "typ": "magmaslem",
+              "bild": "magmaslem",
+              "max": 28,
+              "ute": false
+            },
+            {
+              "namn": "Magmaslem 3",
+              "liv": 28,
+              "rustning": 9,
+              "anfall": 4,
+              "skada": "2d6+2",
+              "xp": 200,
+              "platser": [
+                "vulkanen"
+              ],
+              "flyr": "stelnar till svart sten.",
+              "egen": {
+                "sprangs": "2d6"
+              },
+              "typ": "magmaslem",
+              "bild": "magmaslem",
+              "max": 28,
+              "ute": false
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "sally"
+            },
+            {
+              "f": 1
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "f": 2
+            },
+            {
+              "f": 0
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "h": "svante"
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:svante": 2.1,
+            "h:tomas": 3.1,
+            "h:ville": 10.1,
+            "h:sally": 16.1,
+            "f:0": 5,
+            "f:1": 11,
+            "f:2": 10
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
