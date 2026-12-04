@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:37:53.426Z",
+  "uppdaterad": "2026-12-04T19:38:02.657Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413071320,
+    "tid": 1796413080654,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -423,8 +423,7 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
-          "Stor läkedryck"
+          "Läkedryck"
         ],
         "bless": {},
         "curse": {},
@@ -436,7 +435,7 @@
         "liv": {
           "svante": 31,
           "tomas": 46,
-          "ville": 2,
+          "ville": 18,
           "sally": 10
         },
         "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel."
