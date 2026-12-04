@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:35:31.063Z",
+  "uppdaterad": "2026-12-04T19:35:34.380Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412929065,
+    "tid": 1796412932392,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -414,7 +414,6 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Stor läkedryck"
         ],
         "bless": {},
@@ -428,7 +427,7 @@
           "svante": 53,
           "tomas": 67,
           "ville": 29,
-          "sally": 26
+          "sally": 32
         },
         "dorrText": "Ni kan lyssna först. Men gör det tyst."
       }
