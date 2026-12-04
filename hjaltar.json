@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:35:02.144Z",
+  "uppdaterad": "2026-12-04T19:35:13.483Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,23 +246,23 @@
         "v": 1
       }
     },
-    "tid": 1796412901447,
+    "tid": 1796412911498,
     "niva": {
       "ville": {
         "lvl": 7,
-        "xp": 13232
+        "xp": 13502
       },
       "svante": {
         "lvl": 7,
-        "xp": 13143
+        "xp": 13413
       },
       "tomas": {
         "lvl": 8,
-        "xp": 17232
+        "xp": 17502
       },
       "sally": {
         "lvl": 6,
-        "xp": 7584
+        "xp": 7854
       },
       "benjamin": {
         "lvl": 6,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 1,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ett lågt morrande. Sedan tystnad.",
@@ -340,14 +340,24 @@
         ],
         "lyssnat": false,
         "rum": {
-          "typ": "vaktad",
+          "typ": "skatt",
           "klar": false,
-          "sedanSkatt": true,
-          "fiender": [
-            "gargoyl",
-            "gargoyl"
-          ],
-          "stridOpt": {}
+          "loot": [
+            {
+              "k": "guld",
+              "n": "328 guldmynt",
+              "v": 328
+            },
+            {
+              "k": "sak",
+              "n": "Stor läkedryck"
+            },
+            {
+              "k": "wb",
+              "n": "Magiskt vapen",
+              "info": "+1 på träff och skada"
+            }
+          ]
         },
         "logg": [
           {
@@ -365,6 +375,14 @@
           {
             "t": "Guld glimmar i hörnet. Men två gargoyler reser sig och spärrar vägen.",
             "k": "bad"
+          },
+          {
+            "t": "Ni vann! Alla får 270 XP.",
+            "k": "crit"
+          },
+          {
+            "t": "Nu är vägen fri till skatten.",
+            "k": "heal"
           }
         ],
         "party": [
@@ -389,7 +407,7 @@
         ],
         "bless": {},
         "curse": {},
-        "ara": 0,
+        "ara": 900,
         "start": 1796412655535,
         "nastaKand": false,
         "id": "rmx9dpo6nf6jw",
@@ -400,142 +418,7 @@
           "ville": 29,
           "sally": 26
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst.",
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Gargoyl 1",
-                "liv": 0,
-                "rustning": 17,
-                "anfall": 6,
-                "skada": "1d10+3",
-                "xp": 450,
-                "platser": [
-                  "slottet",
-                  "vulkanen"
-                ],
-                "flyr": "stelnar och blir en vanlig staty igen.",
-                "typ": "gargoyl",
-                "bild": "gargoyl",
-                "max": 40,
-                "ute": true,
-                "svag": null
-              },
-              {
-                "namn": "Gargoyl 2",
-                "liv": 6,
-                "rustning": 17,
-                "anfall": 6,
-                "skada": "1d10+3",
-                "xp": 450,
-                "platser": [
-                  "slottet",
-                  "vulkanen"
-                ],
-                "flyr": "stelnar och blir en vanlig staty igen.",
-                "typ": "gargoyl",
-                "bild": "gargoyl",
-                "max": 40,
-                "ute": false,
-                "svag": null
-              }
-            ],
-            "run": true,
-            "boss": false,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|vulkanen|1|1|rum|vaktad",
-          "fiender": [
-            {
-              "namn": "Gargoyl 1",
-              "liv": 0,
-              "rustning": 17,
-              "anfall": 6,
-              "skada": "1d10+3",
-              "xp": 450,
-              "platser": [
-                "slottet",
-                "vulkanen"
-              ],
-              "flyr": "stelnar och blir en vanlig staty igen.",
-              "typ": "gargoyl",
-              "bild": "gargoyl",
-              "max": 40,
-              "ute": true,
-              "svag": null
-            },
-            {
-              "namn": "Gargoyl 2",
-              "liv": 6,
-              "rustning": 17,
-              "anfall": 6,
-              "skada": "1d10+3",
-              "xp": 450,
-              "platser": [
-                "slottet",
-                "vulkanen"
-              ],
-              "flyr": "stelnar och blir en vanlig staty igen.",
-              "typ": "gargoyl",
-              "bild": "gargoyl",
-              "max": 40,
-              "ute": false,
-              "svag": null
-            }
-          ],
-          "anvant": {
-            "svante": {
-              "dubbelhugg": true,
-              "kraftslag": true
-            },
-            "sally": {
-              "frasa": true,
-              "klosattack": true
-            },
-            "tomas": {
-              "pilregn": true,
-              "brinnande_pil": true,
-              "dubbelskott": true
-            },
-            "ville": {
-              "g_blackmoln": true,
-              "smygattack": true,
-              "shuriken": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 5,
-          "ko": [
-            {
-              "h": "sally"
-            },
-            {
-              "h": "tomas"
-            },
-            {
-              "h": "ville"
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:svante": 21.1,
-            "h:tomas": 2.1,
-            "h:ville": 2.1,
-            "h:sally": 4.1,
-            "f:0": 18,
-            "f:1": 16
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "dorrText": "Ni kan lyssna först. Men gör det tyst."
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
