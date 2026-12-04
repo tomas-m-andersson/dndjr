@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:35:38.675Z",
+  "uppdaterad": "2026-12-04T19:35:41.640Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412936716,
+    "tid": 1796412939693,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,41 +324,27 @@
       {
         "plats": "vulkanen",
         "kapitel": 1,
-        "djup": 1,
-        "fas": "rum",
+        "djup": 2,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ett lågt morrande. Sedan tystnad.",
+            "ledtrad": "Ni känner värme mot ansiktet.",
             "typ": "strid",
             "kand": false
           },
           {
-            "ledtrad": "Det finns färskt blod på marken.",
-            "typ": "vaktad",
+            "ledtrad": "Det luktar rök och stekt kött.",
+            "typ": "strid",
+            "kand": false
+          },
+          {
+            "ledtrad": "Golvet är alldeles för rent här.",
+            "typ": "skatt",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "skatt",
-          "klar": true,
-          "loot": [
-            {
-              "k": "guld",
-              "n": "328 guldmynt",
-              "v": 328
-            },
-            {
-              "k": "sak",
-              "n": "Stor läkedryck"
-            },
-            {
-              "k": "wb",
-              "n": "Magiskt vapen",
-              "info": "+1 på träff och skada"
-            }
-          ]
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -395,6 +381,10 @@
           {
             "t": "Svante får ett magiskt vapen: +2 på träff och skada.",
             "k": "magic"
+          },
+          {
+            "t": "Ingen säger något. Ni fortsätter bara.",
+            "k": ""
           }
         ],
         "party": [
@@ -428,7 +418,7 @@
           "ville": 29,
           "sally": 32
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst."
+        "dorrText": "Röken driver över vägskälet. Alla vägar luktar svavel."
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
