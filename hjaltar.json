@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:45:07.549Z",
+  "uppdaterad": "2026-12-04T19:45:35.855Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413505350,
+    "tid": 1796413533958,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -497,7 +497,7 @@
               {
                 "namn": "Eldklo, den unga draken",
                 "baraBoss": true,
-                "liv": 44,
+                "liv": 35,
                 "rustning": 18,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -515,7 +515,8 @@
                 "ute": false,
                 "boss": true,
                 "svag": null,
-                "bedovad": 0
+                "bedovad": 0,
+                "hjalpKallad": true
               }
             ],
             "run": true,
@@ -529,7 +530,7 @@
             {
               "namn": "Eldklo, den unga draken",
               "baraBoss": true,
-              "liv": 44,
+              "liv": 35,
               "rustning": 18,
               "anfall": 8,
               "skada": "2d8+4",
@@ -547,7 +548,27 @@
               "ute": false,
               "boss": true,
               "svag": null,
-              "bedovad": 0
+              "bedovad": 0,
+              "hjalpKallad": true
+            },
+            {
+              "namn": "Eldimp",
+              "liv": 12,
+              "rustning": 13,
+              "anfall": 5,
+              "skada": "1d6+3",
+              "xp": 100,
+              "platser": [
+                "vulkanen"
+              ],
+              "flyr": "fräser och slocknar som en tändsticka.",
+              "egen": {
+                "sprangs": "1d6"
+              },
+              "typ": "eldimp",
+              "bild": "eldimp",
+              "max": 12,
+              "ute": false
             }
           ],
           "anvant": {
@@ -577,10 +598,7 @@
           "runda": 4,
           "ko": [
             {
-              "f": 0
-            },
-            {
-              "h": "ville"
+              "f": 1
             },
             {
               "h": "tomas"
@@ -593,7 +611,8 @@
             "h:tomas": 6.1,
             "h:ville": 15.1,
             "h:sally": 17.1,
-            "f:0": 16
+            "f:0": 16,
+            "f:1": 9
           },
           "nu": null,
           "giftH": {},
