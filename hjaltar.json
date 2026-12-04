@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:30:57.561Z",
+  "uppdaterad": "2026-12-04T19:31:34.413Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796412655536,
+    "tid": 1796412692416,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "vulkanen",
         "kapitel": 1,
         "djup": 1,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": [
           {
             "ledtrad": "Ett lågt morrande. Sedan tystnad.",
@@ -339,7 +339,16 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "vaktad",
+          "klar": false,
+          "sedanSkatt": true,
+          "fiender": [
+            "gargoyl",
+            "gargoyl"
+          ],
+          "stridOpt": {}
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Drakvulkanen",
@@ -348,6 +357,14 @@
           {
             "t": "Ett mullrande hörs djupt inne i berget när Svante, Tomas, Ville och Sally kliver in i Drakvulkanen. Något stort sover därinne.",
             "k": ""
+          },
+          {
+            "t": "Rum 1 · Vaktad skatt",
+            "k": "sep"
+          },
+          {
+            "t": "Guld glimmar i hörnet. Men två gargoyler reser sig och spärrar vägen.",
+            "k": "bad"
           }
         ],
         "party": [
@@ -383,7 +400,126 @@
           "ville": 52,
           "sally": 33
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst."
+        "dorrText": "Ni kan lyssna först. Men gör det tyst.",
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Gargoyl 1",
+                "liv": 40,
+                "rustning": 17,
+                "anfall": 6,
+                "skada": "1d10+3",
+                "xp": 450,
+                "platser": [
+                  "slottet",
+                  "vulkanen"
+                ],
+                "flyr": "stelnar och blir en vanlig staty igen.",
+                "typ": "gargoyl",
+                "bild": "gargoyl",
+                "max": 40,
+                "ute": false
+              },
+              {
+                "namn": "Gargoyl 2",
+                "liv": 40,
+                "rustning": 17,
+                "anfall": 6,
+                "skada": "1d10+3",
+                "xp": 450,
+                "platser": [
+                  "slottet",
+                  "vulkanen"
+                ],
+                "flyr": "stelnar och blir en vanlig staty igen.",
+                "typ": "gargoyl",
+                "bild": "gargoyl",
+                "max": 40,
+                "ute": false
+              }
+            ],
+            "run": true,
+            "boss": false,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|vulkanen|1|1|rum|vaktad",
+          "fiender": [
+            {
+              "namn": "Gargoyl 1",
+              "liv": 40,
+              "rustning": 17,
+              "anfall": 6,
+              "skada": "1d10+3",
+              "xp": 450,
+              "platser": [
+                "slottet",
+                "vulkanen"
+              ],
+              "flyr": "stelnar och blir en vanlig staty igen.",
+              "typ": "gargoyl",
+              "bild": "gargoyl",
+              "max": 40,
+              "ute": false
+            },
+            {
+              "namn": "Gargoyl 2",
+              "liv": 40,
+              "rustning": 17,
+              "anfall": 6,
+              "skada": "1d10+3",
+              "xp": 450,
+              "platser": [
+                "slottet",
+                "vulkanen"
+              ],
+              "flyr": "stelnar och blir en vanlig staty igen.",
+              "typ": "gargoyl",
+              "bild": "gargoyl",
+              "max": 40,
+              "ute": false
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "svante"
+            },
+            {
+              "f": 0
+            },
+            {
+              "f": 1
+            },
+            {
+              "h": "sally"
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "h": "ville"
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:svante": 21.1,
+            "h:tomas": 2.1,
+            "h:ville": 2.1,
+            "h:sally": 4.1,
+            "f:0": 18,
+            "f:1": 16
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmx9dpo6nf6jw",
