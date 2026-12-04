@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:38:28.518Z",
+  "uppdaterad": "2026-12-04T19:38:52.019Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413106601,
+    "tid": 1796413130062,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -346,7 +346,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "altare",
-          "klar": false,
+          "klar": true,
           "gud": "Ugglemodern"
         },
         "logg": [
@@ -413,6 +413,10 @@
           {
             "t": "Ett altare täckt av mossa. En sten är formad som en uggla.",
             "k": "magic"
+          },
+          {
+            "t": "Tomas ber till Ugglemodern, och ett varmt ljus fyller rummet. Alla får +1 på anfall tills nästa vila.",
+            "k": "magic"
           }
         ],
         "party": [
@@ -431,7 +435,12 @@
           "Läkedryck",
           "Läkedryck"
         ],
-        "bless": {},
+        "bless": {
+          "svante": 1,
+          "tomas": 1,
+          "ville": 1,
+          "sally": 1
+        },
         "curse": {},
         "ara": 1500,
         "start": 1796412655535,
