@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:00:45.727Z",
+  "uppdaterad": "2026-12-05T20:01:18.617Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500843819,
+    "tid": 1796500876550,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 1,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Något skrattar tyst därinne.",
@@ -334,7 +334,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "falla",
+          "klar": false,
+          "falla": {
+            "egen": "vis",
+            "alla": true,
+            "varn": "Ett högt ljud skär i öronen!",
+            "ok": "håller för öronen i tid",
+            "traff": "blir yr av ljudet"
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -343,6 +353,14 @@
           {
             "t": "Solen står rakt ovanför när Svante, Tomas, Ville och Sally klättrar nerför dynen och kliver in i den begravda staden.",
             "k": ""
+          },
+          {
+            "t": "Rum 1 · Fälla",
+            "k": "sep"
+          },
+          {
+            "t": "Ett högt ljud skär i öronen!",
+            "k": "bad"
           }
         ],
         "party": [
