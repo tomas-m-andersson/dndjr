@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:04:30.927Z",
+  "uppdaterad": "2026-12-05T20:04:54.596Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501068823,
+    "tid": 1796501092584,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -336,7 +336,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "altare",
-          "klar": false,
+          "klar": true,
           "gud": "De tusen ljusens gud"
         },
         "logg": [
@@ -459,6 +459,10 @@
           {
             "t": "Ett altare med tusen små ljus som tänds av sig själva.",
             "k": "magic"
+          },
+          {
+            "t": "Ett kallt skratt ekar. De tusen ljusens gud straffar Tomas. Tomas tar 18 i skada och får −1 rustning tills nästa vila.",
+            "k": "bad"
           }
         ],
         "party": [
@@ -484,7 +488,9 @@
           "Läkedryck"
         ],
         "bless": {},
-        "curse": {},
+        "curse": {
+          "tomas": 1
+        },
         "ara": 0,
         "start": 1796500825850,
         "nastaKand": false,
@@ -492,7 +498,7 @@
         "startGuld": 37,
         "liv": {
           "svante": 53,
-          "tomas": 68,
+          "tomas": 50,
           "ville": 59,
           "sally": 33
         },
