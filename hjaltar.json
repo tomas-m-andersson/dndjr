@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:03:44.726Z",
+  "uppdaterad": "2026-12-05T20:04:13.589Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501022649,
+    "tid": 1796501051663,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -435,6 +435,18 @@
           {
             "t": "En lång, smal man i lila mantel. Han ler lite för mycket. – Jag har precis det ni behöver.",
             "k": "heal"
+          },
+          {
+            "t": "Ni köper en stor läkedryck för 60 guld.",
+            "k": "heal"
+          },
+          {
+            "t": "– Ett gott val! Ni får en stor läkedryck för 60 guld.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni köper en läkedryck för 25 guld.",
+            "k": "heal"
           }
         ],
         "party": [
@@ -443,7 +455,7 @@
           "ville",
           "svante"
         ],
-        "guld": 306,
+        "guld": 161,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -454,6 +466,9 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
+          "Läkedryck",
+          "Stor läkedryck",
+          "Stor läkedryck",
           "Läkedryck"
         ],
         "bless": {},
