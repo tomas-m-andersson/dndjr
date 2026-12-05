@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:03:34.605Z",
+  "uppdaterad": "2026-12-05T20:03:44.726Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501012681,
+    "tid": 1796501022649,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 4,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "En mjuk sång hörs på avstånd.",
@@ -334,7 +334,11 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "handlare",
+          "klar": false,
+          "handlareBild": "mantel"
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -423,6 +427,14 @@
           {
             "t": "Ni torkar svetten ur pannan och går vidare.",
             "k": ""
+          },
+          {
+            "t": "Rum 4 · Handlare",
+            "k": "sep"
+          },
+          {
+            "t": "En lång, smal man i lila mantel. Han ler lite för mycket. – Jag har precis det ni behöver.",
+            "k": "heal"
           }
         ],
         "party": [
