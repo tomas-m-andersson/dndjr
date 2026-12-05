@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:07:01.544Z",
+  "uppdaterad": "2026-12-05T20:07:41.755Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501219408,
+    "tid": 1796501259670,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -508,7 +508,7 @@
         "id": "rmxau7gu2yu6c",
         "startGuld": 37,
         "liv": {
-          "svante": 41,
+          "svante": 32,
           "tomas": 50,
           "ville": 51,
           "sally": 33
@@ -520,7 +520,7 @@
             "fiender": [
               {
                 "namn": "Sandkungen",
-                "liv": 37,
+                "liv": 23,
                 "rustning": 17,
                 "anfall": 8,
                 "skada": "1d10+2",
@@ -540,7 +540,7 @@
                 "boss": true,
                 "svag": {
                   "n": 3,
-                  "rundor": 2
+                  "rundor": 1
                 }
               }
             ],
@@ -554,7 +554,7 @@
           "fiender": [
             {
               "namn": "Sandkungen",
-              "liv": 37,
+              "liv": 23,
               "rustning": 17,
               "anfall": 8,
               "skada": "1d10+2",
@@ -574,7 +574,7 @@
               "boss": true,
               "svag": {
                 "n": 3,
-                "rundor": 2
+                "rundor": 1
               }
             }
           ],
@@ -587,17 +587,19 @@
               "frasa": true
             },
             "svante": {
-              "dubbelhugg": true
+              "dubbelhugg": true,
+              "kraftslag": true
             },
             "ville": {
-              "smygattack": true
+              "smygattack": true,
+              "shuriken": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 2,
+          "runda": 3,
           "ko": [
             {
               "f": 0
