@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:03:20.350Z",
+  "uppdaterad": "2026-12-05T20:03:31.550Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,23 +246,23 @@
         "v": 1
       }
     },
-    "tid": 1796500998394,
+    "tid": 1796501009547,
     "niva": {
       "ville": {
-        "lvl": 7,
-        "xp": 14837
+        "lvl": 8,
+        "xp": 15047
       },
       "svante": {
         "lvl": 7,
-        "xp": 14748
+        "xp": 14958
       },
       "tomas": {
         "lvl": 8,
-        "xp": 18837
+        "xp": 19047
       },
       "sally": {
         "lvl": 6,
-        "xp": 9189
+        "xp": 9399
       },
       "benjamin": {
         "lvl": 6,
@@ -341,7 +341,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "skatt",
-          "klar": false,
+          "klar": true,
           "loot": [
             {
               "k": "guld",
@@ -427,6 +427,18 @@
           {
             "t": "Bakom ett förfallet draperi hittar ni ett gömt fack.",
             "k": "heal"
+          },
+          {
+            "t": "Ni hittar 269 guldmynt.",
+            "k": "heal"
+          },
+          {
+            "t": "★ Ville känner sig mäktigare. Nivå 8! +7 liv.",
+            "k": "crit"
+          },
+          {
+            "t": "Ni hittar en gammal karta full med ledtrådar. Alla får 210 XP.",
+            "k": "magic"
           }
         ],
         "party": [
@@ -435,7 +447,7 @@
           "ville",
           "svante"
         ],
-        "guld": 37,
+        "guld": 306,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -458,7 +470,7 @@
         "liv": {
           "svante": 53,
           "tomas": 68,
-          "ville": 52,
+          "ville": 59,
           "sally": 33
         },
         "dorrText": "Ni står vid ett vägskäl. Fackelljuset fladdrar, som om det också tvekar."
