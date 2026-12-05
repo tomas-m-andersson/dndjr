@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:02:02.141Z",
+  "uppdaterad": "2026-12-05T20:02:06.912Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500920181,
+    "tid": 1796500924948,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,27 +324,22 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 1,
-        "fas": "rum",
+        "djup": 2,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Något skrattar tyst därinne.",
-            "typ": "falla",
+            "ledtrad": "Ni känner värme mot ansiktet.",
+            "typ": "lager",
+            "kand": false
+          },
+          {
+            "ledtrad": "Det luktar rökelse.",
+            "typ": "altare",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "falla",
-          "klar": true,
-          "falla": {
-            "egen": "vis",
-            "alla": true,
-            "varn": "Ett högt ljud skär i öronen!",
-            "ok": "håller för öronen i tid",
-            "traff": "blir yr av ljudet"
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -377,6 +372,10 @@
           {
             "t": "Svante håller för öronen i tid!",
             "k": "hit"
+          },
+          {
+            "t": "Ni torkar svetten ur pannan och går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -411,7 +410,7 @@
           "ville": 40,
           "sally": 25
         },
-        "dorrText": "Det finns bara en väg framåt."
+        "dorrText": "Ledtrådarna säger lite, men inte allt."
       }
     ],
     "aktivRun": "rmxau7gu2yu6c",
