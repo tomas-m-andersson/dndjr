@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:01:37.432Z",
+  "uppdaterad": "2026-12-05T20:02:02.141Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500895505,
+    "tid": 1796500920181,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -396,7 +396,6 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Läkedryck"
         ],
         "bless": {},
@@ -410,7 +409,7 @@
           "svante": 53,
           "tomas": 55,
           "ville": 40,
-          "sally": 16
+          "sally": 25
         },
         "dorrText": "Det finns bara en väg framåt."
       }
