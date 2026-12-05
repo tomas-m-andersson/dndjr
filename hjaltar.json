@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:01:18.617Z",
+  "uppdaterad": "2026-12-05T20:01:37.432Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500876550,
+    "tid": 1796500895505,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -336,7 +336,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "falla",
-          "klar": false,
+          "klar": true,
           "falla": {
             "egen": "vis",
             "alla": true,
@@ -361,6 +361,22 @@
           {
             "t": "Ett högt ljud skär i öronen!",
             "k": "bad"
+          },
+          {
+            "t": "Tomas blir yr av ljudet: 13 i skada.",
+            "k": "bad"
+          },
+          {
+            "t": "Sally blir yr av ljudet: 17 i skada.",
+            "k": "bad"
+          },
+          {
+            "t": "Ville blir yr av ljudet: 12 i skada.",
+            "k": "bad"
+          },
+          {
+            "t": "Svante håller för öronen i tid!",
+            "k": "hit"
           }
         ],
         "party": [
@@ -392,9 +408,9 @@
         "startGuld": 37,
         "liv": {
           "svante": 53,
-          "tomas": 68,
-          "ville": 52,
-          "sally": 33
+          "tomas": 55,
+          "ville": 40,
+          "sally": 16
         },
         "dorrText": "Det finns bara en väg framåt."
       }
