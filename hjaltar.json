@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:07:41.755Z",
+  "uppdaterad": "2026-12-05T20:09:02.786Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501259670,
+    "tid": 1796501340637,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -508,8 +508,8 @@
         "id": "rmxau7gu2yu6c",
         "startGuld": 37,
         "liv": {
-          "svante": 32,
-          "tomas": 50,
+          "svante": 41,
+          "tomas": 44,
           "ville": 51,
           "sally": 33
         },
@@ -520,7 +520,7 @@
             "fiender": [
               {
                 "namn": "Sandkungen",
-                "liv": 23,
+                "liv": 18,
                 "rustning": 17,
                 "anfall": 8,
                 "skada": "1d10+2",
@@ -538,10 +538,8 @@
                 "max": 90,
                 "ute": false,
                 "boss": true,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
+                "svag": null,
+                "hjalpKallad": true
               }
             ],
             "run": true,
@@ -554,7 +552,7 @@
           "fiender": [
             {
               "namn": "Sandkungen",
-              "liv": 23,
+              "liv": 18,
               "rustning": 17,
               "anfall": 8,
               "skada": "1d10+2",
@@ -572,10 +570,24 @@
               "max": 90,
               "ute": false,
               "boss": true,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
+              "svag": null,
+              "hjalpKallad": true
+            },
+            {
+              "namn": "Skarabésvärm",
+              "liv": 0,
+              "rustning": 12,
+              "anfall": 4,
+              "skada": "1d6",
+              "xp": 25,
+              "platser": [
+                "oknen"
+              ],
+              "flyr": "kryper ner i sanden och försvinner.",
+              "typ": "skarabeer",
+              "bild": "skarabeer",
+              "max": 8,
+              "ute": true
             }
           ],
           "anvant": {
@@ -584,11 +596,13 @@
               "dubbelskott": true
             },
             "sally": {
-              "frasa": true
+              "frasa": true,
+              "hoppa_ansiktet": true
             },
             "svante": {
               "dubbelhugg": true,
-              "kraftslag": true
+              "kraftslag": true,
+              "andra_andningen": true
             },
             "ville": {
               "smygattack": true,
@@ -599,7 +613,7 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 3,
+          "runda": 4,
           "ko": [
             {
               "f": 0
@@ -618,7 +632,8 @@
             "h:sally": 5.1,
             "h:ville": 12.1,
             "h:svante": 4.1,
-            "f:0": 8
+            "f:0": 8,
+            "f:1": 10
           },
           "nu": null,
           "giftH": {},
