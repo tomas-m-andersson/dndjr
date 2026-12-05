@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:04:19.966Z",
+  "uppdaterad": "2026-12-05T20:04:30.927Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501058001,
+    "tid": 1796501068823,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 5,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Väggen bredvid dörren är full av målade bilder i guld.",
@@ -334,7 +334,11 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "altare",
+          "klar": false,
+          "gud": "De tusen ljusens gud"
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -447,6 +451,14 @@
           {
             "t": "Ni tar en klunk vatten och går vidare.",
             "k": ""
+          },
+          {
+            "t": "Rum 5 · Altare",
+            "k": "sep"
+          },
+          {
+            "t": "Ett altare med tusen små ljus som tänds av sig själva.",
+            "k": "magic"
           }
         ],
         "party": [
