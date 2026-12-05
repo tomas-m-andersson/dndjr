@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:00:27.888Z",
+  "uppdaterad": "2026-12-05T20:00:39.354Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500825852,
+    "tid": 1796500837398,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -346,10 +346,10 @@
           }
         ],
         "party": [
-          "svante",
+          "sally",
           "tomas",
           "ville",
-          "sally"
+          "svante"
         ],
         "guld": 37,
         "saker": [
