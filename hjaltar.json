@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:03:31.550Z",
+  "uppdaterad": "2026-12-05T20:03:34.605Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501009547,
+    "tid": 1796501012681,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,37 +324,17 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 3,
-        "fas": "rum",
+        "djup": 4,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni hör mynt som klirrar.",
-            "typ": "skatt",
-            "kand": false
-          },
-          {
-            "ledtrad": "Något snarkar, djupt och långsamt.",
-            "typ": "strid",
+            "ledtrad": "En mjuk sång hörs på avstånd.",
+            "typ": "handlare",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "skatt",
-          "klar": true,
-          "loot": [
-            {
-              "k": "guld",
-              "n": "269 guldmynt",
-              "v": 269
-            },
-            {
-              "k": "xp",
-              "n": "En gammal karta full med ledtrådar",
-              "v": 210
-            }
-          ]
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -439,6 +419,10 @@
           {
             "t": "Ni hittar en gammal karta full med ledtrådar. Alla får 210 XP.",
             "k": "magic"
+          },
+          {
+            "t": "Ni torkar svetten ur pannan och går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -473,7 +457,7 @@
           "ville": 59,
           "sally": 33
         },
-        "dorrText": "Ni står vid ett vägskäl. Fackelljuset fladdrar, som om det också tvekar."
+        "dorrText": "Stigen är smal och leder bara vidare in."
       }
     ],
     "aktivRun": "rmxau7gu2yu6c",
