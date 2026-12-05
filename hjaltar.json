@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:04:54.596Z",
+  "uppdaterad": "2026-12-05T20:05:18.283Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501092584,
+    "tid": 1796501116311,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,21 +324,11 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 5,
-        "fas": "rum",
-        "dorrar": [
-          {
-            "ledtrad": "Väggen bredvid dörren är full av målade bilder i guld.",
-            "typ": "altare",
-            "kand": false
-          }
-        ],
+        "djup": 6,
+        "fas": "dorrar",
+        "dorrar": null,
         "lyssnat": false,
-        "rum": {
-          "typ": "altare",
-          "klar": true,
-          "gud": "De tusen ljusens gud"
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -463,6 +453,10 @@
           {
             "t": "Ett kallt skratt ekar. De tusen ljusens gud straffar Tomas. Tomas tar 18 i skada och får −1 rustning tills nästa vila.",
             "k": "bad"
+          },
+          {
+            "t": "En port av sandsten med två stora stenlejon framför. Bakom den väntar stadens väktare.",
+            "k": ""
           }
         ],
         "party": [
@@ -502,7 +496,7 @@
           "ville": 59,
           "sally": 33
         },
-        "dorrText": "Det finns bara en väg framåt."
+        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare."
       }
     ],
     "aktivRun": "rmxau7gu2yu6c",
