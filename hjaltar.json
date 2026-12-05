@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:02:24.633Z",
+  "uppdaterad": "2026-12-05T20:02:35.281Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500942665,
+    "tid": 1796500953306,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -341,7 +341,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "lager",
-          "klar": false
+          "klar": true
         },
         "logg": [
           {
@@ -387,6 +387,22 @@
           {
             "t": "Någon har slagit läger här. Det finns ved och en kittel.",
             "k": "heal"
+          },
+          {
+            "t": "Tomas äter lite bröd och vilar fötterna. +13 liv.",
+            "k": "heal"
+          },
+          {
+            "t": "Sally lägger om ett skrubbsår. +8 liv.",
+            "k": "heal"
+          },
+          {
+            "t": "Ville äter lite bröd och vilar fötterna. +12 liv.",
+            "k": "heal"
+          },
+          {
+            "t": "Svante är pigg och tittar efter faror.",
+            "k": "heal"
           }
         ],
         "party": [
@@ -417,9 +433,9 @@
         "startGuld": 37,
         "liv": {
           "svante": 53,
-          "tomas": 55,
-          "ville": 40,
-          "sally": 25
+          "tomas": 68,
+          "ville": 52,
+          "sally": 33
         },
         "dorrText": "Ledtrådarna säger lite, men inte allt."
       }
