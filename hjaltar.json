@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:05:18.283Z",
+  "uppdaterad": "2026-12-05T20:05:31.825Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501116311,
+    "tid": 1796501129836,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,10 +325,19 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": null,
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "boss",
+          "klar": false,
+          "fiender": [
+            "sandkungen"
+          ],
+          "stridOpt": {
+            "boss": true
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -457,6 +466,14 @@
           {
             "t": "En port av sandsten med två stora stenlejon framför. Bakom den väntar stadens väktare.",
             "k": ""
+          },
+          {
+            "t": "Bossen · Stadens väktare",
+            "k": "sep"
+          },
+          {
+            "t": "Ett torrt skrapande ljud fyller salen. Det är Sandkungen!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -496,7 +513,97 @@
           "ville": 59,
           "sally": 33
         },
-        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare."
+        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
+        "bossFaktor": 1.3,
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Sandkungen",
+                "liv": 90,
+                "rustning": 17,
+                "anfall": 8,
+                "skada": "1d10+2",
+                "xp": 1100,
+                "platser": [
+                  "oknen"
+                ],
+                "baraBoss": true,
+                "flyr": "faller ihop i en hög av linne och guldsmycken.",
+                "egen": {
+                  "regen": 3
+                },
+                "typ": "sandkungen",
+                "bild": "sandkungen",
+                "max": 90,
+                "ute": false,
+                "boss": true
+              }
+            ],
+            "run": true,
+            "boss": true,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|oknen|1|6|boss|boss",
+          "fiender": [
+            {
+              "namn": "Sandkungen",
+              "liv": 90,
+              "rustning": 17,
+              "anfall": 8,
+              "skada": "1d10+2",
+              "xp": 1100,
+              "platser": [
+                "oknen"
+              ],
+              "baraBoss": true,
+              "flyr": "faller ihop i en hög av linne och guldsmycken.",
+              "egen": {
+                "regen": 3
+              },
+              "typ": "sandkungen",
+              "bild": "sandkungen",
+              "max": 90,
+              "ute": false,
+              "boss": true
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "tomas"
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "f": 0
+            },
+            {
+              "h": "sally"
+            },
+            {
+              "h": "svante"
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:tomas": 17.1,
+            "h:sally": 5.1,
+            "h:ville": 12.1,
+            "h:svante": 4.1,
+            "f:0": 8
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmxau7gu2yu6c",
