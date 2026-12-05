@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:02:35.281Z",
+  "uppdaterad": "2026-12-05T20:02:57.682Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796500953306,
+    "tid": 1796500975737,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -324,25 +324,22 @@
       {
         "plats": "oknen",
         "kapitel": 1,
-        "djup": 2,
-        "fas": "rum",
+        "djup": 3,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni känner värme mot ansiktet.",
-            "typ": "lager",
+            "ledtrad": "Ni hör mynt som klirrar.",
+            "typ": "skatt",
             "kand": false
           },
           {
-            "ledtrad": "Det luktar rökelse.",
-            "typ": "altare",
+            "ledtrad": "Något snarkar, djupt och långsamt.",
+            "typ": "strid",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "lager",
-          "klar": true
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Den begravda staden",
@@ -403,6 +400,10 @@
           {
             "t": "Svante är pigg och tittar efter faror.",
             "k": "heal"
+          },
+          {
+            "t": "Ni lämnar rummet bakom er.",
+            "k": ""
           }
         ],
         "party": [
@@ -437,7 +438,7 @@
           "ville": 52,
           "sally": 33
         },
-        "dorrText": "Ledtrådarna säger lite, men inte allt."
+        "dorrText": "Ni står vid ett vägskäl. Fackelljuset fladdrar, som om det också tvekar."
       }
     ],
     "aktivRun": "rmxau7gu2yu6c",
