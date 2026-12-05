@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:05:31.825Z",
+  "uppdaterad": "2026-12-05T20:06:05.031Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796501129836,
+    "tid": 1796501163023,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -510,7 +510,7 @@
         "liv": {
           "svante": 53,
           "tomas": 50,
-          "ville": 59,
+          "ville": 51,
           "sally": 33
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
@@ -520,7 +520,7 @@
             "fiender": [
               {
                 "namn": "Sandkungen",
-                "liv": 90,
+                "liv": 72,
                 "rustning": 17,
                 "anfall": 8,
                 "skada": "1d10+2",
@@ -550,7 +550,7 @@
           "fiender": [
             {
               "namn": "Sandkungen",
-              "liv": 90,
+              "liv": 72,
               "rustning": 17,
               "anfall": 8,
               "skada": "1d10+2",
@@ -570,19 +570,17 @@
               "boss": true
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "tomas": {
+              "brinnande_pil": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
           "runda": 1,
           "ko": [
-            {
-              "h": "tomas"
-            },
-            {
-              "h": "ville"
-            },
             {
               "f": 0
             },
