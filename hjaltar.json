@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-05T20:09:02.786Z",
+  "uppdaterad": "2026-12-05T20:09:55.488Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,23 +246,23 @@
         "v": 1
       }
     },
-    "tid": 1796501340637,
+    "tid": 1796501393481,
     "niva": {
       "ville": {
         "lvl": 8,
-        "xp": 15047
+        "xp": 15385
       },
       "svante": {
-        "lvl": 7,
-        "xp": 14958
+        "lvl": 8,
+        "xp": 15296
       },
       "tomas": {
         "lvl": 8,
-        "xp": 19047
+        "xp": 19385
       },
       "sally": {
         "lvl": 6,
-        "xp": 9399
+        "xp": 9737
       },
       "benjamin": {
         "lvl": 6,
@@ -307,7 +307,7 @@
         "acb": 2
       },
       "tomas": {
-        "wb": 2,
+        "wb": 3,
         "acb": 2
       },
       "sally": {
@@ -325,7 +325,7 @@
         "plats": "oknen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "strid",
+        "fas": "vann",
         "dorrar": null,
         "lyssnat": false,
         "rum": {
@@ -339,10 +339,6 @@
           }
         },
         "logg": [
-          {
-            "t": "Kapitel 1 · Den begravda staden",
-            "k": "sep"
-          },
           {
             "t": "Solen står rakt ovanför när Svante, Tomas, Ville och Sally klättrar nerför dynen och kliver in i den begravda staden.",
             "k": ""
@@ -474,6 +470,34 @@
           {
             "t": "Ett torrt skrapande ljud fyller salen. Det är Sandkungen!",
             "k": "bad"
+          },
+          {
+            "t": "Seger! Alla får 338 XP.",
+            "k": "crit"
+          },
+          {
+            "t": "★ Nivå upp! Svante är nu nivå 8! +7 liv.",
+            "k": "crit"
+          },
+          {
+            "t": "Ni hittar 328 guldmynt.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Tomas får ett magiskt vapen: +3 på träff och skada.",
+            "k": "magic"
+          },
+          {
+            "t": "Ni hittar en stor läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Det är över. Stadens väktare är besegrad!",
+            "k": "crit"
           }
         ],
         "party": [
@@ -482,7 +506,7 @@
           "ville",
           "svante"
         ],
-        "guld": 161,
+        "guld": 489,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -496,149 +520,27 @@
           "Läkedryck",
           "Stor läkedryck",
           "Stor läkedryck",
-          "Läkedryck"
+          "Läkedryck",
+          "Läkedryck",
+          "Stor läkedryck"
         ],
         "bless": {},
         "curse": {
           "tomas": 1
         },
-        "ara": 0,
+        "ara": 1125,
         "start": 1796500825850,
         "nastaKand": false,
         "id": "rmxau7gu2yu6c",
         "startGuld": 37,
         "liv": {
-          "svante": 41,
+          "svante": 48,
           "tomas": 44,
           "ville": 51,
           "sally": 33
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar stadens väktare.",
-        "bossFaktor": 1.3,
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Sandkungen",
-                "liv": 18,
-                "rustning": 17,
-                "anfall": 8,
-                "skada": "1d10+2",
-                "xp": 1100,
-                "platser": [
-                  "oknen"
-                ],
-                "baraBoss": true,
-                "flyr": "faller ihop i en hög av linne och guldsmycken.",
-                "egen": {
-                  "regen": 3
-                },
-                "typ": "sandkungen",
-                "bild": "sandkungen",
-                "max": 90,
-                "ute": false,
-                "boss": true,
-                "svag": null,
-                "hjalpKallad": true
-              }
-            ],
-            "run": true,
-            "boss": true,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|oknen|1|6|boss|boss",
-          "fiender": [
-            {
-              "namn": "Sandkungen",
-              "liv": 18,
-              "rustning": 17,
-              "anfall": 8,
-              "skada": "1d10+2",
-              "xp": 1100,
-              "platser": [
-                "oknen"
-              ],
-              "baraBoss": true,
-              "flyr": "faller ihop i en hög av linne och guldsmycken.",
-              "egen": {
-                "regen": 3
-              },
-              "typ": "sandkungen",
-              "bild": "sandkungen",
-              "max": 90,
-              "ute": false,
-              "boss": true,
-              "svag": null,
-              "hjalpKallad": true
-            },
-            {
-              "namn": "Skarabésvärm",
-              "liv": 0,
-              "rustning": 12,
-              "anfall": 4,
-              "skada": "1d6",
-              "xp": 25,
-              "platser": [
-                "oknen"
-              ],
-              "flyr": "kryper ner i sanden och försvinner.",
-              "typ": "skarabeer",
-              "bild": "skarabeer",
-              "max": 8,
-              "ute": true
-            }
-          ],
-          "anvant": {
-            "tomas": {
-              "brinnande_pil": true,
-              "dubbelskott": true
-            },
-            "sally": {
-              "frasa": true,
-              "hoppa_ansiktet": true
-            },
-            "svante": {
-              "dubbelhugg": true,
-              "kraftslag": true,
-              "andra_andningen": true
-            },
-            "ville": {
-              "smygattack": true,
-              "shuriken": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 4,
-          "ko": [
-            {
-              "f": 0
-            },
-            {
-              "h": "sally"
-            },
-            {
-              "h": "svante"
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:tomas": 17.1,
-            "h:sally": 5.1,
-            "h:ville": 12.1,
-            "h:svante": 4.1,
-            "f:0": 8,
-            "f:1": 10
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "bossFaktor": 1.3
       }
     ],
     "aktivRun": "rmxau7gu2yu6c",
@@ -954,7 +856,7 @@
         "dimfrun": 1,
         "skuggan": 1,
         "golem": 2,
-        "sandkungen": 1,
+        "sandkungen": 2,
         "jattemask": 2,
         "eldklo": 2,
         "ent": 1,
