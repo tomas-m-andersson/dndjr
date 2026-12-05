@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-04T19:47:56.162Z",
+  "uppdaterad": "2026-12-05T20:00:27.888Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1796413674166,
+    "tid": 1796500825852,
     "niva": {
       "ville": {
         "lvl": 7,
@@ -320,8 +320,68 @@
       }
     },
     "reset": 1793282091831,
-    "runs": [],
-    "aktivRun": null,
+    "runs": [
+      {
+        "plats": "oknen",
+        "kapitel": 1,
+        "djup": 1,
+        "fas": "dorrar",
+        "dorrar": [
+          {
+            "ledtrad": "Något skrattar tyst därinne.",
+            "typ": "falla",
+            "kand": false
+          }
+        ],
+        "lyssnat": false,
+        "rum": null,
+        "logg": [
+          {
+            "t": "Kapitel 1 · Den begravda staden",
+            "k": "sep"
+          },
+          {
+            "t": "Solen står rakt ovanför när Svante, Tomas, Ville och Sally klättrar nerför dynen och kliver in i den begravda staden.",
+            "k": ""
+          }
+        ],
+        "party": [
+          "svante",
+          "tomas",
+          "ville",
+          "sally"
+        ],
+        "guld": 37,
+        "saker": [
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck"
+        ],
+        "bless": {},
+        "curse": {},
+        "ara": 0,
+        "start": 1796500825850,
+        "nastaKand": false,
+        "id": "rmxau7gu2yu6c",
+        "startGuld": 37,
+        "liv": {
+          "svante": 53,
+          "tomas": 68,
+          "ville": 52,
+          "sally": 33
+        },
+        "dorrText": "Det finns bara en väg framåt."
+      }
+    ],
+    "aktivRun": "rmxau7gu2yu6c",
     "historik": [
       {
         "plats": "vulkanen",
