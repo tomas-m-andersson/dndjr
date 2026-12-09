@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:35:21.366Z",
+  "uppdaterad": "2026-12-09T19:35:36.706Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796844919295,
+    "tid": 1796844934683,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -253,15 +253,15 @@
       },
       "svante": {
         "lvl": 8,
-        "xp": 15296
+        "xp": 15471
       },
       "tomas": {
         "lvl": 8,
-        "xp": 19385
+        "xp": 19560
       },
       "sally": {
         "lvl": 6,
-        "xp": 9737
+        "xp": 9912
       },
       "benjamin": {
         "lvl": 6,
@@ -345,7 +345,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "fange",
-          "klar": false,
+          "klar": true,
           "fange": {
             "text": "En pojke i trasiga kläder är fastlåst med ett stort hänglås. Han skakar av kyla.",
             "vem": "pojken",
@@ -381,6 +381,14 @@
           {
             "t": "Låset är rostigt och vill inte öppna sig.",
             "k": "bad"
+          },
+          {
+            "t": "Kedjorna rasslar ner på golvet. Sally har befriat pojken! Pojken skrattar högt och lovar att aldrig mer gå in i herrgården. Ni får 36 guld, och alla får 175 XP.",
+            "k": "hit"
+          },
+          {
+            "t": "– Jag vet vad som finns bakom nästa dörrar, viskar pojken.",
+            "k": "magic"
           }
         ],
         "party": [
@@ -388,7 +396,7 @@
           "tomas",
           "sally"
         ],
-        "guld": 41,
+        "guld": 77,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -404,7 +412,7 @@
         "curse": {},
         "ara": 0,
         "start": 1796844846418,
-        "nastaKand": false,
+        "nastaKand": true,
         "id": "rmxgj10syjl3o",
         "startGuld": 41,
         "liv": {
@@ -413,7 +421,8 @@
           "sally": 33
         },
         "dorrText": "Golvplankorna knarrar. Flera dörrar står framför er.",
-        "fangeKap": 1
+        "fangeKap": 1,
+        "raddade": 1
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
