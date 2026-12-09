@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:38:11.337Z",
+  "uppdaterad": "2026-12-09T19:39:17.703Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845086195,
+    "tid": 1796845155580,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -464,7 +464,7 @@
             "fiender": [
               {
                 "namn": "Spökriddare",
-                "liv": 40,
+                "liv": 3,
                 "rustning": 16,
                 "anfall": 6,
                 "skada": "1d10+3",
@@ -477,7 +477,12 @@
                 "typ": "spokriddare",
                 "bild": "spokriddare",
                 "max": 40,
-                "ute": false
+                "ute": false,
+                "bedovad": 0,
+                "svag": {
+                  "n": 3,
+                  "rundor": 3
+                }
               }
             ],
             "run": true,
@@ -490,7 +495,7 @@
           "fiender": [
             {
               "namn": "Spökriddare",
-              "liv": 40,
+              "liv": 3,
               "rustning": 16,
               "anfall": 6,
               "skada": "1d10+3",
@@ -503,25 +508,32 @@
               "typ": "spokriddare",
               "bild": "spokriddare",
               "max": 40,
-              "ute": false
+              "ute": false,
+              "bedovad": 0,
+              "svag": {
+                "n": 3,
+                "rundor": 3
+              }
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "tomas": {
+              "brinnande_pil": true
+            },
+            "sally": {
+              "hoppa_ansiktet": true,
+              "frasa": true
+            },
+            "svante": {
+              "dubbelhugg": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
-            {
-              "h": "svante"
-            },
-            {
-              "h": "tomas"
-            },
-            {
-              "h": "sally"
-            },
             {
               "f": 0
             }
