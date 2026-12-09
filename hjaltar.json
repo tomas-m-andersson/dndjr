@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:39:34.477Z",
+  "uppdaterad": "2026-12-09T19:39:39.584Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845172439,
+    "tid": 1796845177495,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -323,29 +323,27 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 4,
-        "fas": "rum",
+        "djup": 5,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni känner värme mot ansiktet.",
-            "typ": "strid",
+            "ledtrad": "Ni hör mynt som klirrar.",
+            "typ": "skatt",
             "kand": false
           },
           {
-            "ledtrad": "Golvet är alldeles för rent här.",
-            "typ": "falla",
+            "ledtrad": "Det luktar sött, som blommor.",
+            "typ": "altare",
+            "kand": false
+          },
+          {
+            "ledtrad": "Någon andas tungt. Det låter stort.",
+            "typ": "sovare",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "strid",
-          "klar": true,
-          "fiender": [
-            "spokriddare"
-          ],
-          "stridOpt": {}
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -430,6 +428,10 @@
           {
             "t": "Ni vann! Alla får 280 XP.",
             "k": "crit"
+          },
+          {
+            "t": "Ni går djupare in.",
+            "k": ""
           }
         ],
         "party": [
@@ -460,7 +462,7 @@
           "tomas": 68,
           "sally": 38
         },
-        "dorrText": "Det är tyst. Alldeles för tyst. Vart går ni?",
+        "dorrText": "Ni kan lyssna först. Men gör det tyst.",
         "fangeKap": 1,
         "raddade": 2
       }
