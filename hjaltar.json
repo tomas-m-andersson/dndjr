@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:33:52.869Z",
+  "uppdaterad": "2026-12-09T19:34:08.438Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796501398846,
+    "tid": 1796844846423,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -319,8 +319,74 @@
       }
     },
     "reset": 1793282091831,
-    "runs": [],
-    "aktivRun": null,
+    "runs": [
+      {
+        "plats": "herrgarden",
+        "kapitel": 1,
+        "djup": 1,
+        "fas": "dorrar",
+        "dorrar": [
+          {
+            "ledtrad": "Någon gråter tyst bakom dörren.",
+            "typ": "fange",
+            "kand": false
+          },
+          {
+            "ledtrad": "Ett spöklikt piano spelar en sorglig melodi.",
+            "typ": "altare",
+            "kand": false
+          },
+          {
+            "ledtrad": "Små fotspår leder ditåt.",
+            "typ": "skatt",
+            "kand": false
+          }
+        ],
+        "lyssnat": false,
+        "rum": null,
+        "logg": [
+          {
+            "t": "Kapitel 1 · Hemsökta herrgården",
+            "k": "sep"
+          },
+          {
+            "t": "Fönstren i herrgården är mörka, utom ett, där ett ljus fladdrar. Svante, Tomas och Sally går in genom den knarrande ytterdörren.",
+            "k": ""
+          }
+        ],
+        "party": [
+          "svante",
+          "tomas",
+          "sally"
+        ],
+        "guld": 41,
+        "saker": [
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck"
+        ],
+        "bless": {},
+        "curse": {},
+        "ara": 0,
+        "start": 1796844846418,
+        "nastaKand": false,
+        "id": "rmxgj10syjl3o",
+        "startGuld": 41,
+        "liv": {
+          "svante": 60,
+          "tomas": 68,
+          "sally": 33
+        },
+        "dorrText": "Golvplankorna knarrar. Flera dörrar står framför er."
+      }
+    ],
+    "aktivRun": "rmxgj10syjl3o",
     "historik": [
       {
         "plats": "oknen",
