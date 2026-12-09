@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:40:00.146Z",
+  "uppdaterad": "2026-12-09T19:40:21.897Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845198179,
+    "tid": 1796845219840,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -253,15 +253,15 @@
       },
       "svante": {
         "lvl": 8,
-        "xp": 16161
+        "xp": 16281
       },
       "tomas": {
         "lvl": 8,
-        "xp": 20250
+        "xp": 20370
       },
       "sally": {
         "lvl": 7,
-        "xp": 10602
+        "xp": 10722
       },
       "benjamin": {
         "lvl": 6,
@@ -345,7 +345,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "sovare",
-          "klar": false,
+          "klar": true,
           "fiender": [
             "spokriddare"
           ]
@@ -446,6 +446,10 @@
           {
             "t": "Något stort sover i gången: en spökriddare.",
             "k": "note"
+          },
+          {
+            "t": "Sally leder er förbi utan ett ljud. Alla får 120 XP.",
+            "k": "hit"
           }
         ],
         "party": [
