@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:43:49.386Z",
+  "uppdaterad": "2026-12-09T19:44:14.720Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845427256,
+    "tid": 1796845452613,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -475,7 +475,7 @@
         "id": "rmxgj10syjl3o",
         "startGuld": 41,
         "liv": {
-          "svante": 43,
+          "svante": 55,
           "tomas": 68,
           "sally": 28
         },
@@ -490,7 +490,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 24,
+                "liv": 9,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -512,7 +512,7 @@
                 "hjalpKallad": true,
                 "svag": {
                   "n": 3,
-                  "rundor": 3
+                  "rundor": 2
                 }
               }
             ],
@@ -527,7 +527,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 24,
+              "liv": 9,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -549,7 +549,7 @@
               "hjalpKallad": true,
               "svag": {
                 "n": 3,
-                "rundor": 3
+                "rundor": 2
               }
             },
             {
@@ -585,14 +585,15 @@
             },
             "svante": {
               "dubbelhugg": true,
-              "kraftslag": true
+              "kraftslag": true,
+              "andra_andningen": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 5,
+          "runda": 6,
           "ko": [
             {
               "f": 0
