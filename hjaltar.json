@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:42:24.709Z",
+  "uppdaterad": "2026-12-09T19:43:10.182Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845342760,
+    "tid": 1796845388088,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -490,7 +490,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 39,
+                "liv": 24,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -508,7 +508,8 @@
                 "max": 129,
                 "ute": false,
                 "boss": true,
-                "bedovad": 0
+                "bedovad": 0,
+                "hjalpKallad": true
               }
             ],
             "run": true,
@@ -522,7 +523,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 39,
+              "liv": 24,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -540,7 +541,27 @@
               "max": 129,
               "ute": false,
               "boss": true,
-              "bedovad": 0
+              "bedovad": 0,
+              "hjalpKallad": true
+            },
+            {
+              "namn": "Dimväsen",
+              "liv": 10,
+              "rustning": 12,
+              "anfall": 4,
+              "skada": "1d6+1",
+              "xp": 50,
+              "platser": [
+                "herrgarden"
+              ],
+              "flyr": "löses upp i tunna dimslöjor.",
+              "egen": {
+                "bedova": 0.15
+              },
+              "typ": "dimvasen",
+              "bild": "dimvasen",
+              "max": 10,
+              "ute": false
             }
           ],
           "anvant": {
@@ -550,7 +571,8 @@
             },
             "tomas": {
               "brinnande_pil": true,
-              "dubbelskott": true
+              "dubbelskott": true,
+              "pilregn": true
             },
             "svante": {
               "dubbelhugg": true,
@@ -561,10 +583,13 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 3,
+          "runda": 4,
           "ko": [
             {
               "f": 0
+            },
+            {
+              "f": 1
             },
             {
               "h": "svante"
@@ -576,7 +601,8 @@
             "h:svante": 9.1,
             "h:tomas": 13.1,
             "h:sally": 22.1,
-            "f:0": 12
+            "f:0": 12,
+            "f:1": 10
           },
           "nu": null,
           "giftH": {},
