@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:37:35.694Z",
+  "uppdaterad": "2026-12-09T19:37:49.961Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845053704,
+    "tid": 1796845067573,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -323,39 +323,22 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 3,
-        "fas": "rum",
+        "djup": 4,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Kedjor skramlar, och någon ropar svagt på hjälp.",
-            "typ": "fange",
-            "kand": true
+            "ledtrad": "Ni känner värme mot ansiktet.",
+            "typ": "strid",
+            "kand": false
           },
           {
-            "ledtrad": "Det luktar rökelse.",
-            "typ": "altare",
-            "kand": true
+            "ledtrad": "Golvet är alldeles för rent här.",
+            "typ": "falla",
+            "kand": false
           }
         ],
-        "lyssnat": true,
-        "rum": {
-          "typ": "fange",
-          "klar": true,
-          "fange": {
-            "text": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
-            "vem": "syskonen",
-            "tack": "Syskonen håller varandra i handen och tackar er om och om igen."
-          },
-          "fangeHero": {
-            "folk": "manniska",
-            "klass": "ingen",
-            "alder": 16,
-            "hud": 0,
-            "har": 3,
-            "stil": "kort",
-            "klader": 0
-          }
-        },
+        "lyssnat": false,
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -424,6 +407,10 @@
           {
             "t": "Klick! Låset går upp, och syskonen kan äntligen resa sig. Syskonen håller varandra i handen och tackar er om och om igen. Ni får 49 guld, och alla får 200 XP.",
             "k": "hit"
+          },
+          {
+            "t": "Ni smyger vidare genom de dammiga salarna.",
+            "k": ""
           }
         ],
         "party": [
@@ -454,7 +441,7 @@
           "tomas": 68,
           "sally": 38
         },
-        "dorrText": "Porträtten på väggen följer er med blicken. Vägen delar sig.",
+        "dorrText": "Det är tyst. Alldeles för tyst. Vart går ni?",
         "fangeKap": 1,
         "raddade": 2
       }
