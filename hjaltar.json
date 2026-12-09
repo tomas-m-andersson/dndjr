@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:34:08.438Z",
+  "uppdaterad": "2026-12-09T19:34:48.452Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796844846423,
+    "tid": 1796844886399,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,7 +324,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 1,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Någon gråter tyst bakom dörren.",
@@ -343,7 +343,24 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "fange",
+          "klar": false,
+          "fange": {
+            "text": "En pojke i trasiga kläder är fastlåst med ett stort hänglås. Han skakar av kyla.",
+            "vem": "pojken",
+            "tack": "Pojken skrattar högt och lovar att aldrig mer gå in i herrgården."
+          },
+          "fangeHero": {
+            "folk": "manniska",
+            "klass": "ingen",
+            "alder": 16,
+            "hud": 5,
+            "har": 3,
+            "stil": "kal",
+            "klader": 2
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -352,6 +369,14 @@
           {
             "t": "Fönstren i herrgården är mörka, utom ett, där ett ljus fladdrar. Svante, Tomas och Sally går in genom den knarrande ytterdörren.",
             "k": ""
+          },
+          {
+            "t": "Rum 1 · Fångar i kedjor",
+            "k": "sep"
+          },
+          {
+            "t": "En pojke i trasiga kläder är fastlåst med ett stort hänglås. Han skakar av kyla.",
+            "k": "note"
           }
         ],
         "party": [
@@ -383,7 +408,8 @@
           "tomas": 68,
           "sally": 33
         },
-        "dorrText": "Golvplankorna knarrar. Flera dörrar står framför er."
+        "dorrText": "Golvplankorna knarrar. Flera dörrar står framför er.",
+        "fangeKap": 1
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
