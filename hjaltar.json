@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:43:15.775Z",
+  "uppdaterad": "2026-12-09T19:43:49.386Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845393755,
+    "tid": 1796845427256,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -475,7 +475,7 @@
         "id": "rmxgj10syjl3o",
         "startGuld": 41,
         "liv": {
-          "svante": 58,
+          "svante": 43,
           "tomas": 68,
           "sally": 28
         },
@@ -509,7 +509,11 @@
                 "ute": false,
                 "boss": true,
                 "bedovad": 0,
-                "hjalpKallad": true
+                "hjalpKallad": true,
+                "svag": {
+                  "n": 3,
+                  "rundor": 3
+                }
               }
             ],
             "run": true,
@@ -542,11 +546,15 @@
               "ute": false,
               "boss": true,
               "bedovad": 0,
-              "hjalpKallad": true
+              "hjalpKallad": true,
+              "svag": {
+                "n": 3,
+                "rundor": 3
+              }
             },
             {
               "namn": "Dimväsen",
-              "liv": 10,
+              "liv": 0,
               "rustning": 12,
               "anfall": 4,
               "skada": "1d6+1",
@@ -561,13 +569,14 @@
               "typ": "dimvasen",
               "bild": "dimvasen",
               "max": 10,
-              "ute": false
+              "ute": true
             }
           ],
           "anvant": {
             "sally": {
               "hoppa_ansiktet": true,
-              "klosattack": true
+              "klosattack": true,
+              "frasa": true
             },
             "tomas": {
               "brinnande_pil": true,
@@ -583,8 +592,11 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 4,
+          "runda": 5,
           "ko": [
+            {
+              "f": 0
+            },
             {
               "f": 1
             },
