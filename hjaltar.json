@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:37:16.065Z",
+  "uppdaterad": "2026-12-09T19:37:31.195Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845034086,
+    "tid": 1796845049212,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -416,6 +416,10 @@
           {
             "t": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
             "k": "note"
+          },
+          {
+            "t": "Dyrken går av i låset. Sally får försöka igen.",
+            "k": "bad"
           }
         ],
         "party": [
