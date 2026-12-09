@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:40:38.280Z",
+  "uppdaterad": "2026-12-09T19:41:55.111Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845236304,
+    "tid": 1796845313047,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -490,7 +490,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 129,
+                "liv": 55,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -507,7 +507,8 @@
                 "bild": "dimfrun",
                 "max": 129,
                 "ute": false,
-                "boss": true
+                "boss": true,
+                "bedovad": 0
               }
             ],
             "run": true,
@@ -521,7 +522,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 129,
+              "liv": 55,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -538,22 +539,29 @@
               "bild": "dimfrun",
               "max": 129,
               "ute": false,
-              "boss": true
+              "boss": true,
+              "bedovad": 0
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "sally": {
+              "hoppa_ansiktet": true,
+              "klosattack": true
+            },
+            "tomas": {
+              "brinnande_pil": true,
+              "dubbelskott": true
+            },
+            "svante": {
+              "dubbelhugg": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
-            {
-              "h": "sally"
-            },
-            {
-              "h": "tomas"
-            },
             {
               "f": 0
             },
