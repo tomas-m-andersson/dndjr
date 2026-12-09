@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:40:24.967Z",
+  "uppdaterad": "2026-12-09T19:40:38.280Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845222958,
+    "tid": 1796845236304,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,10 +324,19 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 6,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": null,
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "boss",
+          "klar": false,
+          "fiender": [
+            "dimfrun"
+          ],
+          "stridOpt": {
+            "boss": true
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -432,6 +441,14 @@
           {
             "t": "En hög dubbeldörr med en skalle i trä ovanför. Dimma sipprar ut under den. Bakom väntar herrgårdens fru.",
             "k": ""
+          },
+          {
+            "t": "Bossen · Herrgårdens fru",
+            "k": "sep"
+          },
+          {
+            "t": "",
+            "k": "bad"
           }
         ],
         "party": [
@@ -465,7 +482,95 @@
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar herrgårdens fru.",
         "fangeKap": 1,
         "raddade": 2,
-        "sovareKap": 1
+        "sovareKap": 1,
+        "bossFaktor": 1.3,
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Grevinnan Dimma",
+                "baraBoss": true,
+                "liv": 129,
+                "rustning": 15,
+                "anfall": 8,
+                "skada": "2d8+2",
+                "xp": 1100,
+                "platser": [
+                  "herrgarden"
+                ],
+                "flyr": "suckar djupt och försvinner genom väggen. Herrgården blir alldeles tyst.",
+                "egen": {
+                  "drana": true,
+                  "bedova": 0.2
+                },
+                "typ": "dimfrun",
+                "bild": "dimfrun",
+                "max": 129,
+                "ute": false,
+                "boss": true
+              }
+            ],
+            "run": true,
+            "boss": true,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|herrgarden|1|6|boss|boss",
+          "fiender": [
+            {
+              "namn": "Grevinnan Dimma",
+              "baraBoss": true,
+              "liv": 129,
+              "rustning": 15,
+              "anfall": 8,
+              "skada": "2d8+2",
+              "xp": 1100,
+              "platser": [
+                "herrgarden"
+              ],
+              "flyr": "suckar djupt och försvinner genom väggen. Herrgården blir alldeles tyst.",
+              "egen": {
+                "drana": true,
+                "bedova": 0.2
+              },
+              "typ": "dimfrun",
+              "bild": "dimfrun",
+              "max": 129,
+              "ute": false,
+              "boss": true
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "sally"
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "f": 0
+            },
+            {
+              "h": "svante"
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:svante": 9.1,
+            "h:tomas": 13.1,
+            "h:sally": 22.1,
+            "f:0": 12
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
