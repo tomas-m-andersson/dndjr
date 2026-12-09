@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:36:50.088Z",
+  "uppdaterad": "2026-12-09T19:37:16.065Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845008124,
+    "tid": 1796845034086,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,7 +324,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 3,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Kedjor skramlar, och någon ropar svagt på hjälp.",
@@ -338,7 +338,24 @@
           }
         ],
         "lyssnat": true,
-        "rum": null,
+        "rum": {
+          "typ": "fange",
+          "klar": false,
+          "fange": {
+            "text": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
+            "vem": "syskonen",
+            "tack": "Syskonen håller varandra i handen och tackar er om och om igen."
+          },
+          "fangeHero": {
+            "folk": "manniska",
+            "klass": "ingen",
+            "alder": 16,
+            "hud": 0,
+            "har": 3,
+            "stil": "kort",
+            "klader": 0
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -391,6 +408,14 @@
           {
             "t": "Ett ljus slocknar av sig självt när ni går förbi.",
             "k": ""
+          },
+          {
+            "t": "Rum 3 · Fångar i kedjor",
+            "k": "sep"
+          },
+          {
+            "t": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
+            "k": "note"
           }
         ],
         "party": [
