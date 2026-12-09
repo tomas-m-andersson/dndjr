@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:37:49.961Z",
+  "uppdaterad": "2026-12-09T19:38:11.337Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845067573,
+    "tid": 1796845086195,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,7 +324,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 4,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": [
           {
             "ledtrad": "Ni känner värme mot ansiktet.",
@@ -338,7 +338,14 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "strid",
+          "klar": false,
+          "fiender": [
+            "spokriddare"
+          ],
+          "stridOpt": {}
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -411,6 +418,14 @@
           {
             "t": "Ni smyger vidare genom de dammiga salarna.",
             "k": ""
+          },
+          {
+            "t": "Rum 4 · Monster",
+            "k": "sep"
+          },
+          {
+            "t": "Ni har knappt kommit in förrän en spökriddare anfaller!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -443,7 +458,84 @@
         },
         "dorrText": "Det är tyst. Alldeles för tyst. Vart går ni?",
         "fangeKap": 1,
-        "raddade": 2
+        "raddade": 2,
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Spökriddare",
+                "liv": 40,
+                "rustning": 16,
+                "anfall": 6,
+                "skada": "1d10+3",
+                "xp": 700,
+                "platser": [
+                  "slottet",
+                  "herrgarden"
+                ],
+                "flyr": "faller sönder i en hög med rostig rustning.",
+                "typ": "spokriddare",
+                "bild": "spokriddare",
+                "max": 40,
+                "ute": false
+              }
+            ],
+            "run": true,
+            "boss": false,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|herrgarden|1|4|rum|strid",
+          "fiender": [
+            {
+              "namn": "Spökriddare",
+              "liv": 40,
+              "rustning": 16,
+              "anfall": 6,
+              "skada": "1d10+3",
+              "xp": 700,
+              "platser": [
+                "slottet",
+                "herrgarden"
+              ],
+              "flyr": "faller sönder i en hög med rostig rustning.",
+              "typ": "spokriddare",
+              "bild": "spokriddare",
+              "max": 40,
+              "ute": false
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "h": "svante"
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "h": "sally"
+            },
+            {
+              "f": 0
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:svante": 12.1,
+            "h:tomas": 8.1,
+            "h:sally": 4.1,
+            "f:0": 4
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
