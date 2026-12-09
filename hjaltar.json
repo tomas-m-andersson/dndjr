@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:40:21.897Z",
+  "uppdaterad": "2026-12-09T19:40:24.967Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845219840,
+    "tid": 1796845222958,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -323,33 +323,11 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 5,
-        "fas": "rum",
-        "dorrar": [
-          {
-            "ledtrad": "Ni hör mynt som klirrar.",
-            "typ": "skatt",
-            "kand": false
-          },
-          {
-            "ledtrad": "Det luktar sött, som blommor.",
-            "typ": "altare",
-            "kand": false
-          },
-          {
-            "ledtrad": "Någon andas tungt. Det låter stort.",
-            "typ": "sovare",
-            "kand": false
-          }
-        ],
+        "djup": 6,
+        "fas": "dorrar",
+        "dorrar": null,
         "lyssnat": false,
-        "rum": {
-          "typ": "sovare",
-          "klar": true,
-          "fiender": [
-            "spokriddare"
-          ]
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -450,6 +428,10 @@
           {
             "t": "Sally leder er förbi utan ett ljud. Alla får 120 XP.",
             "k": "hit"
+          },
+          {
+            "t": "En hög dubbeldörr med en skalle i trä ovanför. Dimma sipprar ut under den. Bakom väntar herrgårdens fru.",
+            "k": ""
           }
         ],
         "party": [
@@ -480,7 +462,7 @@
           "tomas": 68,
           "sally": 38
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst.",
+        "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar herrgårdens fru.",
         "fangeKap": 1,
         "raddade": 2,
         "sovareKap": 1
