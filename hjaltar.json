@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:34:48.452Z",
+  "uppdaterad": "2026-12-09T19:35:21.366Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796844886399,
+    "tid": 1796844919295,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -377,6 +377,10 @@
           {
             "t": "En pojke i trasiga kläder är fastlåst med ett stort hänglås. Han skakar av kyla.",
             "k": "note"
+          },
+          {
+            "t": "Låset är rostigt och vill inte öppna sig.",
+            "k": "bad"
           }
         ],
         "party": [
