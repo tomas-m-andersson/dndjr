@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:37:31.195Z",
+  "uppdaterad": "2026-12-09T19:37:35.694Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845049212,
+    "tid": 1796845053704,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -253,15 +253,15 @@
       },
       "svante": {
         "lvl": 8,
-        "xp": 15681
+        "xp": 15881
       },
       "tomas": {
         "lvl": 8,
-        "xp": 19770
+        "xp": 19970
       },
       "sally": {
         "lvl": 7,
-        "xp": 10122
+        "xp": 10322
       },
       "benjamin": {
         "lvl": 6,
@@ -340,7 +340,7 @@
         "lyssnat": true,
         "rum": {
           "typ": "fange",
-          "klar": false,
+          "klar": true,
           "fange": {
             "text": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
             "vem": "syskonen",
@@ -420,6 +420,10 @@
           {
             "t": "Dyrken går av i låset. Sally får försöka igen.",
             "k": "bad"
+          },
+          {
+            "t": "Klick! Låset går upp, och syskonen kan äntligen resa sig. Syskonen håller varandra i handen och tackar er om och om igen. Ni får 49 guld, och alla får 200 XP.",
+            "k": "hit"
           }
         ],
         "party": [
@@ -427,7 +431,7 @@
           "tomas",
           "sally"
         ],
-        "guld": 77,
+        "guld": 126,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -452,7 +456,7 @@
         },
         "dorrText": "Porträtten på väggen följer er med blicken. Vägen delar sig.",
         "fangeKap": 1,
-        "raddade": 1
+        "raddade": 2
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
