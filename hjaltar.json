@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:41:55.111Z",
+  "uppdaterad": "2026-12-09T19:42:24.709Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845313047,
+    "tid": 1796845342760,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -477,7 +477,7 @@
         "liv": {
           "svante": 60,
           "tomas": 68,
-          "sally": 38
+          "sally": 28
         },
         "dorrText": "Väggarna är täckta av klösmärken. Någonstans här inne väntar herrgårdens fru.",
         "fangeKap": 1,
@@ -490,7 +490,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 55,
+                "liv": 39,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -522,7 +522,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 55,
+              "liv": 39,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -553,14 +553,15 @@
               "dubbelskott": true
             },
             "svante": {
-              "dubbelhugg": true
+              "dubbelhugg": true,
+              "kraftslag": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 2,
+          "runda": 3,
           "ko": [
             {
               "f": 0
@@ -577,7 +578,9 @@
             "h:sally": 22.1,
             "f:0": 12
           },
-          "nu": null
+          "nu": null,
+          "giftH": {},
+          "bedovH": {}
         }
       }
     ],
