@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:36:18.998Z",
+  "uppdaterad": "2026-12-09T19:36:50.088Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796844976964,
+    "tid": 1796845008124,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -323,27 +323,22 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 2,
-        "fas": "rum",
+        "djup": 3,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "En mjuk sång hörs på avstånd.",
-            "typ": "resenar",
+            "ledtrad": "Kedjor skramlar, och någon ropar svagt på hjälp.",
+            "typ": "fange",
+            "kand": true
+          },
+          {
+            "ledtrad": "Det luktar rökelse.",
+            "typ": "altare",
             "kand": true
           }
         ],
         "lyssnat": true,
-        "rum": {
-          "typ": "resenar",
-          "klar": true,
-          "res": {
-            "text": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
-            "vem": "spelmannen",
-            "ok": "Spelmannen sjunger en visa om vägen framåt. Den är full av ledtrådar.",
-            "nej": "Spelmannen sjunger bara en sorglig visa.",
-            "dryck": "Spelmannen dricker, stämmer fiolen och spelar en visa om allt han sett."
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -392,6 +387,10 @@
           {
             "t": "★ Sally har blivit starkare och är nu nivå 7! +5 liv.",
             "k": "crit"
+          },
+          {
+            "t": "Ett ljus slocknar av sig självt när ni går förbi.",
+            "k": ""
           }
         ],
         "party": [
@@ -414,7 +413,7 @@
         "curse": {},
         "ara": 0,
         "start": 1796844846418,
-        "nastaKand": true,
+        "nastaKand": false,
         "id": "rmxgj10syjl3o",
         "startGuld": 41,
         "liv": {
@@ -422,7 +421,7 @@
           "tomas": 68,
           "sally": 38
         },
-        "dorrText": "En enda dörr. Vad som än väntar bakom den, så måste ni dit.",
+        "dorrText": "Porträtten på väggen följer er med blicken. Vägen delar sig.",
         "fangeKap": 1,
         "raddade": 1
       }
