@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:35:36.706Z",
+  "uppdaterad": "2026-12-09T19:35:58.077Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796844934683,
+    "tid": 1796844956073,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -323,44 +323,17 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 1,
-        "fas": "rum",
+        "djup": 2,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Någon gråter tyst bakom dörren.",
-            "typ": "fange",
-            "kand": false
-          },
-          {
-            "ledtrad": "Ett spöklikt piano spelar en sorglig melodi.",
-            "typ": "altare",
-            "kand": false
-          },
-          {
-            "ledtrad": "Små fotspår leder ditåt.",
-            "typ": "skatt",
-            "kand": false
+            "ledtrad": "En mjuk sång hörs på avstånd.",
+            "typ": "resenar",
+            "kand": true
           }
         ],
-        "lyssnat": false,
-        "rum": {
-          "typ": "fange",
-          "klar": true,
-          "fange": {
-            "text": "En pojke i trasiga kläder är fastlåst med ett stort hänglås. Han skakar av kyla.",
-            "vem": "pojken",
-            "tack": "Pojken skrattar högt och lovar att aldrig mer gå in i herrgården."
-          },
-          "fangeHero": {
-            "folk": "manniska",
-            "klass": "ingen",
-            "alder": 16,
-            "hud": 5,
-            "har": 3,
-            "stil": "kal",
-            "klader": 2
-          }
-        },
+        "lyssnat": true,
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -389,6 +362,10 @@
           {
             "t": "– Jag vet vad som finns bakom nästa dörrar, viskar pojken.",
             "k": "magic"
+          },
+          {
+            "t": "Golvplankorna knarrar under era fötter.",
+            "k": ""
           }
         ],
         "party": [
@@ -412,7 +389,7 @@
         "curse": {},
         "ara": 0,
         "start": 1796844846418,
-        "nastaKand": true,
+        "nastaKand": false,
         "id": "rmxgj10syjl3o",
         "startGuld": 41,
         "liv": {
@@ -420,7 +397,7 @@
           "tomas": 68,
           "sally": 33
         },
-        "dorrText": "Golvplankorna knarrar. Flera dörrar står framför er.",
+        "dorrText": "En enda dörr. Vad som än väntar bakom den, så måste ni dit.",
         "fangeKap": 1,
         "raddade": 1
       }
