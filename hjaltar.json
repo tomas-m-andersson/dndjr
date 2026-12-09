@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:39:17.703Z",
+  "uppdaterad": "2026-12-09T19:39:34.477Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845155580,
+    "tid": 1796845172439,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -253,15 +253,15 @@
       },
       "svante": {
         "lvl": 8,
-        "xp": 15881
+        "xp": 16161
       },
       "tomas": {
         "lvl": 8,
-        "xp": 19970
+        "xp": 20250
       },
       "sally": {
         "lvl": 7,
-        "xp": 10322
+        "xp": 10602
       },
       "benjamin": {
         "lvl": 6,
@@ -324,7 +324,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 4,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ni känner värme mot ansiktet.",
@@ -340,7 +340,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "strid",
-          "klar": false,
+          "klar": true,
           "fiender": [
             "spokriddare"
           ],
@@ -426,6 +426,10 @@
           {
             "t": "Ni har knappt kommit in förrän en spökriddare anfaller!",
             "k": "bad"
+          },
+          {
+            "t": "Ni vann! Alla får 280 XP.",
+            "k": "crit"
           }
         ],
         "party": [
@@ -446,7 +450,7 @@
         ],
         "bless": {},
         "curse": {},
-        "ara": 0,
+        "ara": 700,
         "start": 1796844846418,
         "nastaKand": false,
         "id": "rmxgj10syjl3o",
@@ -458,96 +462,7 @@
         },
         "dorrText": "Det är tyst. Alldeles för tyst. Vart går ni?",
         "fangeKap": 1,
-        "raddade": 2,
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Spökriddare",
-                "liv": 3,
-                "rustning": 16,
-                "anfall": 6,
-                "skada": "1d10+3",
-                "xp": 700,
-                "platser": [
-                  "slottet",
-                  "herrgarden"
-                ],
-                "flyr": "faller sönder i en hög med rostig rustning.",
-                "typ": "spokriddare",
-                "bild": "spokriddare",
-                "max": 40,
-                "ute": false,
-                "bedovad": 0,
-                "svag": {
-                  "n": 3,
-                  "rundor": 3
-                }
-              }
-            ],
-            "run": true,
-            "boss": false,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|herrgarden|1|4|rum|strid",
-          "fiender": [
-            {
-              "namn": "Spökriddare",
-              "liv": 3,
-              "rustning": 16,
-              "anfall": 6,
-              "skada": "1d10+3",
-              "xp": 700,
-              "platser": [
-                "slottet",
-                "herrgarden"
-              ],
-              "flyr": "faller sönder i en hög med rostig rustning.",
-              "typ": "spokriddare",
-              "bild": "spokriddare",
-              "max": 40,
-              "ute": false,
-              "bedovad": 0,
-              "svag": {
-                "n": 3,
-                "rundor": 3
-              }
-            }
-          ],
-          "anvant": {
-            "tomas": {
-              "brinnande_pil": true
-            },
-            "sally": {
-              "hoppa_ansiktet": true,
-              "frasa": true
-            },
-            "svante": {
-              "dubbelhugg": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 2,
-          "ko": [
-            {
-              "f": 0
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:svante": 12.1,
-            "h:tomas": 8.1,
-            "h:sally": 4.1,
-            "f:0": 4
-          },
-          "nu": null
-        }
+        "raddade": 2
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
