@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:44:14.720Z",
+  "uppdaterad": "2026-12-09T19:44:42.856Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796845452613,
+    "tid": 1796845480915,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -253,15 +253,15 @@
       },
       "svante": {
         "lvl": 8,
-        "xp": 16281
+        "xp": 16981
       },
       "tomas": {
         "lvl": 8,
-        "xp": 20370
+        "xp": 21070
       },
       "sally": {
         "lvl": 7,
-        "xp": 10722
+        "xp": 11422
       },
       "benjamin": {
         "lvl": 6,
@@ -324,7 +324,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 6,
-        "fas": "strid",
+        "fas": "vann",
         "dorrar": null,
         "lyssnat": false,
         "rum": {
@@ -449,6 +449,30 @@
           {
             "t": "",
             "k": "bad"
+          },
+          {
+            "t": "Striden är över. Alla får 460 XP.",
+            "k": "crit"
+          },
+          {
+            "t": "Ni hittar 447 guldmynt.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Ni hittar en gammal karta full med ledtrådar. Alla får 240 XP.",
+            "k": "magic"
+          },
+          {
+            "t": "Ni hittar en stor läkedryck.",
+            "k": "heal"
+          },
+          {
+            "t": "Herrgårdens fru är besegrad!",
+            "k": "crit"
           }
         ],
         "party": [
@@ -456,7 +480,7 @@
           "tomas",
           "sally"
         ],
-        "guld": 126,
+        "guld": 573,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -465,11 +489,13 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck"
+          "Läkedryck",
+          "Läkedryck",
+          "Stor läkedryck"
         ],
         "bless": {},
         "curse": {},
-        "ara": 700,
+        "ara": 1850,
         "start": 1796844846418,
         "nastaKand": false,
         "id": "rmxgj10syjl3o",
@@ -483,141 +509,7 @@
         "fangeKap": 1,
         "raddade": 2,
         "sovareKap": 1,
-        "bossFaktor": 1.3,
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Grevinnan Dimma",
-                "baraBoss": true,
-                "liv": 9,
-                "rustning": 15,
-                "anfall": 8,
-                "skada": "2d8+2",
-                "xp": 1100,
-                "platser": [
-                  "herrgarden"
-                ],
-                "flyr": "suckar djupt och försvinner genom väggen. Herrgården blir alldeles tyst.",
-                "egen": {
-                  "drana": true,
-                  "bedova": 0.2
-                },
-                "typ": "dimfrun",
-                "bild": "dimfrun",
-                "max": 129,
-                "ute": false,
-                "boss": true,
-                "bedovad": 0,
-                "hjalpKallad": true,
-                "svag": {
-                  "n": 3,
-                  "rundor": 2
-                }
-              }
-            ],
-            "run": true,
-            "boss": true,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|herrgarden|1|6|boss|boss",
-          "fiender": [
-            {
-              "namn": "Grevinnan Dimma",
-              "baraBoss": true,
-              "liv": 9,
-              "rustning": 15,
-              "anfall": 8,
-              "skada": "2d8+2",
-              "xp": 1100,
-              "platser": [
-                "herrgarden"
-              ],
-              "flyr": "suckar djupt och försvinner genom väggen. Herrgården blir alldeles tyst.",
-              "egen": {
-                "drana": true,
-                "bedova": 0.2
-              },
-              "typ": "dimfrun",
-              "bild": "dimfrun",
-              "max": 129,
-              "ute": false,
-              "boss": true,
-              "bedovad": 0,
-              "hjalpKallad": true,
-              "svag": {
-                "n": 3,
-                "rundor": 2
-              }
-            },
-            {
-              "namn": "Dimväsen",
-              "liv": 0,
-              "rustning": 12,
-              "anfall": 4,
-              "skada": "1d6+1",
-              "xp": 50,
-              "platser": [
-                "herrgarden"
-              ],
-              "flyr": "löses upp i tunna dimslöjor.",
-              "egen": {
-                "bedova": 0.15
-              },
-              "typ": "dimvasen",
-              "bild": "dimvasen",
-              "max": 10,
-              "ute": true
-            }
-          ],
-          "anvant": {
-            "sally": {
-              "hoppa_ansiktet": true,
-              "klosattack": true,
-              "frasa": true
-            },
-            "tomas": {
-              "brinnande_pil": true,
-              "dubbelskott": true,
-              "pilregn": true
-            },
-            "svante": {
-              "dubbelhugg": true,
-              "kraftslag": true,
-              "andra_andningen": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 6,
-          "ko": [
-            {
-              "f": 0
-            },
-            {
-              "f": 1
-            },
-            {
-              "h": "svante"
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:svante": 9.1,
-            "h:tomas": 13.1,
-            "h:sally": 22.1,
-            "f:0": 12,
-            "f:1": 10
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "bossFaktor": 1.3
       }
     ],
     "aktivRun": "rmxgj10syjl3o",
@@ -931,7 +823,7 @@
         "troll": 2,
         "basilisk": 1,
         "nekromantiker": 1,
-        "dimfrun": 1,
+        "dimfrun": 2,
         "skuggan": 1,
         "golem": 2,
         "sandkungen": 2,
