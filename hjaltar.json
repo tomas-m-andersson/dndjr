@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:44:52.006Z",
+  "uppdaterad": "2026-12-09T19:46:47.961Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -39,16 +39,20 @@
       }
     },
     "svante": {
+      "bildval": {
+        "helare|valsignad_hammare": -24,
+        "krigare|flammsvard": 60
+      },
+      "attacker": [
+        "smygattack",
+        "tryckpunkt",
+        "giftklinga"
+      ],
+      "vapen": "giftdolkar",
       "folk": "manniska",
       "alder": 6,
       "skagg": false,
-      "attacker": [
-        "kraftslag",
-        "dubbelhugg",
-        "andra_andningen"
-      ],
-      "vapen": "flammsvard",
-      "klass": "krigare",
+      "klass": "ninja",
       "hud": 0,
       "har": 0,
       "stil": "kort",
@@ -62,11 +66,7 @@
         "vis": 13,
         "cha": 11
       },
-      "gosedjur": "",
-      "bildval": {
-        "helare|valsignad_hammare": -24,
-        "krigare|flammsvard": 60
-      }
+      "gosedjur": ""
     },
     "tomas": {
       "folk": "manniska",
