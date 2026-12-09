@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:36:07.175Z",
+  "uppdaterad": "2026-12-09T19:36:18.998Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -245,7 +245,7 @@
         "v": 1
       }
     },
-    "tid": 1796844964600,
+    "tid": 1796844976964,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -253,15 +253,15 @@
       },
       "svante": {
         "lvl": 8,
-        "xp": 15471
+        "xp": 15681
       },
       "tomas": {
         "lvl": 8,
-        "xp": 19560
+        "xp": 19770
       },
       "sally": {
-        "lvl": 6,
-        "xp": 9912
+        "lvl": 7,
+        "xp": 10122
       },
       "benjamin": {
         "lvl": 6,
@@ -335,7 +335,7 @@
         "lyssnat": true,
         "rum": {
           "typ": "resenar",
-          "klar": false,
+          "klar": true,
           "res": {
             "text": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
             "vem": "spelmannen",
@@ -384,6 +384,14 @@
           {
             "t": "En kringvandrande spelman sitter med en trasig fiol. Han har stukat foten.",
             "k": ""
+          },
+          {
+            "t": "Spelmannen dricker, stämmer fiolen och spelar en visa om allt han sett. Alla får 210 XP.",
+            "k": "heal"
+          },
+          {
+            "t": "★ Sally har blivit starkare och är nu nivå 7! +5 liv.",
+            "k": "crit"
           }
         ],
         "party": [
@@ -400,20 +408,19 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Läkedryck"
         ],
         "bless": {},
         "curse": {},
         "ara": 0,
         "start": 1796844846418,
-        "nastaKand": false,
+        "nastaKand": true,
         "id": "rmxgj10syjl3o",
         "startGuld": 41,
         "liv": {
           "svante": 60,
           "tomas": 68,
-          "sally": 33
+          "sally": 38
         },
         "dorrText": "En enda dörr. Vad som än väntar bakom den, så måste ni dit.",
         "fangeKap": 1,
