@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:34:57.727Z",
+  "uppdaterad": "2026-12-15T19:35:04.075Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363295707,
+    "tid": 1797363302110,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -422,7 +422,138 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Ni har gått långt nu. Men vägen fortsätter, åt flera håll."
+        "dorrText": "Ni har gått långt nu. Men vägen fortsätter, åt flera håll.",
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Bergstroll 1",
+                "liv": 45,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+3",
+                "xp": 450,
+                "platser": [
+                  "skogen",
+                  "grottorna"
+                ],
+                "flyr": "faller omkull med ett brak som får marken att skaka.",
+                "egen": {
+                  "regen": 3
+                },
+                "typ": "troll",
+                "bild": "troll",
+                "max": 45,
+                "ute": false
+              },
+              {
+                "namn": "Bergstroll 2",
+                "liv": 45,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+3",
+                "xp": 450,
+                "platser": [
+                  "skogen",
+                  "grottorna"
+                ],
+                "flyr": "faller omkull med ett brak som får marken att skaka.",
+                "egen": {
+                  "regen": 3
+                },
+                "typ": "troll",
+                "bild": "troll",
+                "max": 45,
+                "ute": false
+              }
+            ],
+            "run": true,
+            "boss": false,
+            "fiendeForst": true,
+            "sover": false,
+            "noter": [
+              "Bakhåll! Fienderna anfaller först."
+            ]
+          },
+          "bild": "run|skogen|1|2|rum|brunn",
+          "fiender": [
+            {
+              "namn": "Bergstroll 1",
+              "liv": 45,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+3",
+              "xp": 450,
+              "platser": [
+                "skogen",
+                "grottorna"
+              ],
+              "flyr": "faller omkull med ett brak som får marken att skaka.",
+              "egen": {
+                "regen": 3
+              },
+              "typ": "troll",
+              "bild": "troll",
+              "max": 45,
+              "ute": false
+            },
+            {
+              "namn": "Bergstroll 2",
+              "liv": 45,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+3",
+              "xp": 450,
+              "platser": [
+                "skogen",
+                "grottorna"
+              ],
+              "flyr": "faller omkull med ett brak som får marken att skaka.",
+              "egen": {
+                "regen": 3
+              },
+              "typ": "troll",
+              "bild": "troll",
+              "max": 45,
+              "ute": false
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "f": 0
+            },
+            {
+              "f": 1
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "h": "svante"
+            }
+          ],
+          "logg": [],
+          "noter": [
+            "Bakhåll! Fienderna anfaller först."
+          ],
+          "init": {
+            "h:ville": 20.1,
+            "h:tomas": 7.1,
+            "h:svante": 10.1,
+            "f:0": 18,
+            "f:1": 6
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
