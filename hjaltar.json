@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:33:08.564Z",
+  "uppdaterad": "2026-12-15T19:33:53.933Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363186504,
+    "tid": 1797363231656,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 1,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ni hör skrapande ljud och tunga steg.",
@@ -344,7 +344,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "falla",
+          "klar": false,
+          "falla": {
+            "egen": "sty",
+            "alla": false,
+            "varn": "Väggarna börjar röra sig mot varandra!",
+            "ok": "håller emot tills mekanismen stannar",
+            "traff": "kläms mellan väggarna"
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -353,6 +363,14 @@
           {
             "t": "Månen försvinner bakom molnen när Svante, Tomas och Ville går in i Mörkskogen. Det enda som hörs är era steg.",
             "k": ""
+          },
+          {
+            "t": "Rum 1 · Fälla",
+            "k": "sep"
+          },
+          {
+            "t": "Väggarna börjar röra sig mot varandra!",
+            "k": "bad"
           }
         ],
         "party": [
