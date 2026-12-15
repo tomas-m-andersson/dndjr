@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:31:48.208Z",
+  "uppdaterad": "2026-12-15T19:32:30.798Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -69,16 +69,22 @@
       }
     },
     "tomas": {
+      "bildval": {
+        "krigare|drakdrapare": 39,
+        "magiker|isstav": 61,
+        "bagskytt|pilbage": 16,
+        "ninja|manklinga": 22
+      },
+      "attacker": [
+        "smygattack",
+        "shuriken",
+        "rokbomb"
+      ],
+      "vapen": "manklinga",
       "folk": "manniska",
       "alder": 43,
       "skagg": true,
-      "attacker": [
-        "dubbelskott",
-        "pilregn",
-        "brinnande_pil"
-      ],
-      "vapen": "eldbage",
-      "klass": "bagskytt",
+      "klass": "ninja",
       "hud": 0,
       "har": 2,
       "stil": "kort",
@@ -92,12 +98,7 @@
         "vis": 16,
         "cha": 13
       },
-      "gosedjur": "",
-      "bildval": {
-        "krigare|drakdrapare": 39,
-        "magiker|isstav": 61,
-        "bagskytt|pilbage": 16
-      }
+      "gosedjur": ""
     },
     "linda": {
       "folk": "manniska",
