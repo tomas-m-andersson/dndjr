@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:34:35.608Z",
+  "uppdaterad": "2026-12-15T19:34:57.727Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363273512,
+    "tid": 1797363295707,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 2,
-        "fas": "rum",
+        "fas": "strid",
         "dorrar": [
           {
             "ledtrad": "Ett svagt blått sken syns under dörren.",
@@ -346,7 +346,14 @@
         "lyssnat": false,
         "rum": {
           "typ": "brunn",
-          "klar": false
+          "klar": true,
+          "fiender": [
+            "troll",
+            "troll"
+          ],
+          "stridOpt": {
+            "fiendeForst": true
+          }
         },
         "logg": [
           {
@@ -380,6 +387,10 @@
           {
             "t": "En liten källa bubblar upp ur golvet. Vattnet glittrar.",
             "k": ""
+          },
+          {
+            "t": "Ur brunnen sträcks en hand. Sedan kommer två bergstroll!",
+            "k": "bad"
           }
         ],
         "party": [
