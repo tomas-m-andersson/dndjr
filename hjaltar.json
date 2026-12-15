@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:38:02.888Z",
+  "uppdaterad": "2026-12-15T19:38:09.945Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363480690,
+    "tid": 1797363487940,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,37 +324,22 @@
       {
         "plats": "skogen",
         "kapitel": 1,
-        "djup": 2,
-        "fas": "rum",
+        "djup": 3,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ett svagt blått sken syns under dörren.",
-            "typ": "brunn",
+            "ledtrad": "Ni hör ett klick, som av en mekanism.",
+            "typ": "kista",
             "kand": false
           },
           {
-            "ledtrad": "Det droppar, långsamt och jämnt.",
-            "typ": "brunn",
-            "kand": false
-          },
-          {
-            "ledtrad": "En gammal sång nynnas, lite falskt.",
-            "typ": "handlare",
+            "ledtrad": "Någonstans porlar vatten.",
+            "typ": "strid",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "brunn",
-          "klar": true,
-          "fiender": [
-            "troll",
-            "troll"
-          ],
-          "stridOpt": {
-            "fiendeForst": true
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -395,6 +380,10 @@
           {
             "t": "Det sista monstret faller. Alla får 360 XP.",
             "k": "crit"
+          },
+          {
+            "t": "Ni går djupare in.",
+            "k": ""
           }
         ],
         "party": [
@@ -426,7 +415,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Ni har gått långt nu. Men vägen fortsätter, åt flera håll."
+        "dorrText": "Vägen delar sig. Varje väg döljer något olika."
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
