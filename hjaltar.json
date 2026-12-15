@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:46:22.920Z",
+  "uppdaterad": "2026-12-15T19:47:06.963Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363980821,
+    "tid": 1797364024860,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -492,7 +492,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 134,
+                "liv": 114,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -511,13 +511,10 @@
                 "boss": true,
                 "bedovad": 0,
                 "gift": {
-                  "expr": "1d6",
+                  "expr": "1d4",
                   "rundor": 3
                 },
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
+                "svag": null
               }
             ],
             "run": true,
@@ -531,7 +528,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 134,
+              "liv": 114,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -550,24 +547,23 @@
               "boss": true,
               "bedovad": 0,
               "gift": {
-                "expr": "1d6",
+                "expr": "1d4",
                 "rundor": 3
               },
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
+              "svag": null
             }
           ],
           "anvant": {
             "svante": {
               "tryckpunkt": true,
-              "giftklinga": true
+              "giftklinga": true,
+              "smygattack": true
             },
             "ville": {
               "tryckpunkt": true,
               "g_blackmoln": true,
-              "smygattack": true
+              "smygattack": true,
+              "shuriken": true
             },
             "tomas": {
               "smygattack": true
@@ -577,7 +573,7 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 3,
+          "runda": 4,
           "ko": [
             {
               "f": 0
