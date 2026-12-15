@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:43:41.309Z",
+  "uppdaterad": "2026-12-15T19:44:03.433Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363819303,
+    "tid": 1797363841391,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 5,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Det är alldeles för tyst.",
@@ -344,7 +344,10 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "lager",
+          "klar": false
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -429,6 +432,14 @@
           {
             "t": "Ni lämnar rummet bakom er.",
             "k": ""
+          },
+          {
+            "t": "Rum 5 · Lägerplats",
+            "k": "sep"
+          },
+          {
+            "t": "Ett skyddat hörn med en gammal eldstad. Här kan man vila.",
+            "k": "heal"
           }
         ],
         "party": [
