@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:47:57.638Z",
+  "uppdaterad": "2026-12-15T19:48:22.987Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797364075474,
+    "tid": 1797364100845,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -480,7 +480,7 @@
         "id": "rmxp3mafgjryg",
         "startGuld": 33,
         "liv": {
-          "svante": 38,
+          "svante": 23,
           "tomas": 41,
           "ville": 59
         },
@@ -492,7 +492,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 86,
+                "liv": 75,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -512,7 +512,7 @@
                 "bedovad": 0,
                 "gift": {
                   "expr": "1d4",
-                  "rundor": 3
+                  "rundor": 2
                 },
                 "svag": null
               }
@@ -528,7 +528,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 86,
+              "liv": 75,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -548,7 +548,7 @@
               "bedovad": 0,
               "gift": {
                 "expr": "1d4",
-                "rundor": 3
+                "rundor": 2
               },
               "svag": null
             }
@@ -571,23 +571,10 @@
             }
           },
           "pepp": {},
-          "skydd": {
-            "ville": {
-              "ac": 3,
-              "rundor": 1
-            },
-            "tomas": {
-              "ac": 3,
-              "rundor": 1
-            },
-            "svante": {
-              "ac": 3,
-              "rundor": 1
-            }
-          },
+          "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 6,
+          "runda": 7,
           "ko": [
             {
               "f": 0
