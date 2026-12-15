@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:44:28.929Z",
+  "uppdaterad": "2026-12-15T19:44:48.044Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363866821,
+    "tid": 1797363885883,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,10 +325,19 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": null,
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "boss",
+          "klar": false,
+          "fiender": [
+            "ent"
+          ],
+          "stridOpt": {
+            "boss": true
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -437,6 +446,14 @@
           {
             "t": "Väggarna är täckta av klösmärken. Någonstans här inne väntar skogens mörker.",
             "k": ""
+          },
+          {
+            "t": "Bossen · Skogens mörker",
+            "k": "sep"
+          },
+          {
+            "t": "Dimman samlas till en skugga. Ur den kliver Trädväktaren!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -468,137 +485,60 @@
           "ville": 59
         },
         "dorrText": "Träden står i en ring runt en glänta. Mitt i den väntar något.",
+        "bossFaktor": 1.3,
         "stridSpar": {
           "def": {
             "fiender": [
               {
-                "namn": "Bergstroll 1",
-                "liv": 45,
-                "rustning": 12,
-                "anfall": 6,
-                "skada": "2d6+3",
-                "xp": 450,
+                "namn": "Trädväktaren",
+                "baraBoss": true,
+                "liv": 166,
+                "rustning": 16,
+                "anfall": 8,
+                "skada": "2d8+4",
+                "xp": 1100,
                 "platser": [
-                  "skogen",
-                  "grottorna"
+                  "skogen"
                 ],
-                "flyr": "faller omkull med ett brak som får marken att skaka.",
+                "flyr": "sjunker ner i marken och slår rot.",
                 "egen": {
-                  "regen": 3
+                  "regen": 6
                 },
-                "typ": "troll",
-                "bild": "troll",
-                "max": 45,
-                "ute": false
-              },
-              {
-                "namn": "Bergstroll 2",
-                "liv": 45,
-                "rustning": 12,
-                "anfall": 6,
-                "skada": "2d6+3",
-                "xp": 450,
-                "platser": [
-                  "skogen",
-                  "grottorna"
-                ],
-                "flyr": "faller omkull med ett brak som får marken att skaka.",
-                "egen": {
-                  "regen": 3
-                },
-                "typ": "troll",
-                "bild": "troll",
-                "max": 45,
-                "ute": false
-              },
-              {
-                "namn": "Bergstroll 3",
-                "liv": 45,
-                "rustning": 12,
-                "anfall": 6,
-                "skada": "2d6+3",
-                "xp": 450,
-                "platser": [
-                  "skogen",
-                  "grottorna"
-                ],
-                "flyr": "faller omkull med ett brak som får marken att skaka.",
-                "egen": {
-                  "regen": 3
-                },
-                "typ": "troll",
-                "bild": "troll",
-                "max": 45,
-                "ute": false
+                "typ": "ent",
+                "bild": "ent",
+                "max": 166,
+                "ute": false,
+                "boss": true
               }
             ],
             "run": true,
-            "boss": false,
+            "boss": true,
             "fiendeForst": false,
             "sover": false,
             "noter": []
           },
-          "bild": "run|skogen|1|4|rum|strid",
+          "bild": "run|skogen|1|6|boss|boss",
           "fiender": [
             {
-              "namn": "Bergstroll 1",
-              "liv": 45,
-              "rustning": 12,
-              "anfall": 6,
-              "skada": "2d6+3",
-              "xp": 450,
+              "namn": "Trädväktaren",
+              "baraBoss": true,
+              "liv": 166,
+              "rustning": 16,
+              "anfall": 8,
+              "skada": "2d8+4",
+              "xp": 1100,
               "platser": [
-                "skogen",
-                "grottorna"
+                "skogen"
               ],
-              "flyr": "faller omkull med ett brak som får marken att skaka.",
+              "flyr": "sjunker ner i marken och slår rot.",
               "egen": {
-                "regen": 3
+                "regen": 6
               },
-              "typ": "troll",
-              "bild": "troll",
-              "max": 45,
-              "ute": false
-            },
-            {
-              "namn": "Bergstroll 2",
-              "liv": 45,
-              "rustning": 12,
-              "anfall": 6,
-              "skada": "2d6+3",
-              "xp": 450,
-              "platser": [
-                "skogen",
-                "grottorna"
-              ],
-              "flyr": "faller omkull med ett brak som får marken att skaka.",
-              "egen": {
-                "regen": 3
-              },
-              "typ": "troll",
-              "bild": "troll",
-              "max": 45,
-              "ute": false
-            },
-            {
-              "namn": "Bergstroll 3",
-              "liv": 45,
-              "rustning": 12,
-              "anfall": 6,
-              "skada": "2d6+3",
-              "xp": 450,
-              "platser": [
-                "skogen",
-                "grottorna"
-              ],
-              "flyr": "faller omkull med ett brak som får marken att skaka.",
-              "egen": {
-                "regen": 3
-              },
-              "typ": "troll",
-              "bild": "troll",
-              "max": 45,
-              "ute": false
+              "typ": "ent",
+              "bild": "ent",
+              "max": 166,
+              "ute": false,
+              "boss": true
             }
           ],
           "anvant": {},
@@ -609,25 +549,27 @@
           "runda": 1,
           "ko": [
             {
-              "h": "tomas"
+              "h": "svante"
+            },
+            {
+              "h": "ville"
             },
             {
               "f": 0
+            },
+            {
+              "h": "tomas"
             }
           ],
           "logg": [],
           "noter": [],
           "init": {
-            "h:ville": 16.1,
-            "h:tomas": 6.1,
-            "h:svante": 19.1,
-            "f:0": 6,
-            "f:1": 22,
-            "f:2": 18
+            "h:ville": 10.1,
+            "h:tomas": 4.1,
+            "h:svante": 21.1,
+            "f:0": 8
           },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
+          "nu": null
         }
       }
     ],
