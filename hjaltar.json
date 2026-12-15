@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:39:00.378Z",
+  "uppdaterad": "2026-12-15T19:42:30.168Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,19 +246,19 @@
         "v": 1
       }
     },
-    "tid": 1797363538375,
+    "tid": 1797363747788,
     "niva": {
       "ville": {
         "lvl": 8,
-        "xp": 15745
+        "xp": 16105
       },
       "svante": {
         "lvl": 8,
-        "xp": 17341
+        "xp": 17701
       },
       "tomas": {
         "lvl": 8,
-        "xp": 21430
+        "xp": 21790
       },
       "sally": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 3,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ni hör ett klick, som av en mekanism.",
@@ -341,7 +341,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "strid",
-          "klar": false,
+          "klar": true,
           "fiender": [
             "haxa",
             "haxa"
@@ -400,6 +400,10 @@
           {
             "t": "Buskarna prasslar, och ut springer två häxor!",
             "k": "bad"
+          },
+          {
+            "t": "Ni vann! Alla får 360 XP.",
+            "k": "crit"
           }
         ],
         "party": [
@@ -421,7 +425,7 @@
         ],
         "bless": {},
         "curse": {},
-        "ara": 900,
+        "ara": 1800,
         "start": 1797363160396,
         "nastaKand": false,
         "id": "rmxp3mafgjryg",
@@ -431,133 +435,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Vägen delar sig. Varje väg döljer något olika.",
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Häxa 1",
-                "liv": 36,
-                "rustning": 13,
-                "anfall": 6,
-                "skada": "2d6+2",
-                "xp": 450,
-                "platser": [
-                  "skogen"
-                ],
-                "flyr": "flyger iväg på sin kvast med ett skrattande skrik.",
-                "egen": {
-                  "gift": "1d6",
-                  "helar": "2d6"
-                },
-                "typ": "haxa",
-                "bild": "haxa",
-                "max": 36,
-                "ute": false
-              },
-              {
-                "namn": "Häxa 2",
-                "liv": 36,
-                "rustning": 13,
-                "anfall": 6,
-                "skada": "2d6+2",
-                "xp": 450,
-                "platser": [
-                  "skogen"
-                ],
-                "flyr": "flyger iväg på sin kvast med ett skrattande skrik.",
-                "egen": {
-                  "gift": "1d6",
-                  "helar": "2d6"
-                },
-                "typ": "haxa",
-                "bild": "haxa",
-                "max": 36,
-                "ute": false
-              }
-            ],
-            "run": true,
-            "boss": false,
-            "fiendeForst": false,
-            "sover": false,
-            "noter": []
-          },
-          "bild": "run|skogen|1|3|rum|strid",
-          "fiender": [
-            {
-              "namn": "Häxa 1",
-              "liv": 36,
-              "rustning": 13,
-              "anfall": 6,
-              "skada": "2d6+2",
-              "xp": 450,
-              "platser": [
-                "skogen"
-              ],
-              "flyr": "flyger iväg på sin kvast med ett skrattande skrik.",
-              "egen": {
-                "gift": "1d6",
-                "helar": "2d6"
-              },
-              "typ": "haxa",
-              "bild": "haxa",
-              "max": 36,
-              "ute": false
-            },
-            {
-              "namn": "Häxa 2",
-              "liv": 36,
-              "rustning": 13,
-              "anfall": 6,
-              "skada": "2d6+2",
-              "xp": 450,
-              "platser": [
-                "skogen"
-              ],
-              "flyr": "flyger iväg på sin kvast med ett skrattande skrik.",
-              "egen": {
-                "gift": "1d6",
-                "helar": "2d6"
-              },
-              "typ": "haxa",
-              "bild": "haxa",
-              "max": 36,
-              "ute": false
-            }
-          ],
-          "anvant": {},
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 1,
-          "ko": [
-            {
-              "f": 1
-            },
-            {
-              "h": "svante"
-            },
-            {
-              "h": "ville"
-            },
-            {
-              "h": "tomas"
-            }
-          ],
-          "logg": [],
-          "noter": [],
-          "init": {
-            "h:ville": 7.1,
-            "h:tomas": 5.1,
-            "h:svante": 15.1,
-            "f:0": 20,
-            "f:1": 16
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "dorrText": "Vägen delar sig. Varje väg döljer något olika."
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
