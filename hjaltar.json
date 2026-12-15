@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:48:49.539Z",
+  "uppdaterad": "2026-12-15T19:49:11.249Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797364127468,
+    "tid": 1797364149205,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -469,7 +469,6 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Läkedryck"
         ],
         "bless": {},
@@ -480,7 +479,7 @@
         "id": "rmxp3mafgjryg",
         "startGuld": 33,
         "liv": {
-          "svante": 23,
+          "svante": 29,
           "tomas": 41,
           "ville": 59
         },
@@ -492,7 +491,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 68,
+                "liv": 71,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -510,10 +509,7 @@
                 "ute": false,
                 "boss": true,
                 "bedovad": 0,
-                "gift": {
-                  "expr": "1d4",
-                  "rundor": 1
-                },
+                "gift": null,
                 "svag": null
               }
             ],
@@ -528,7 +524,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 68,
+              "liv": 71,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -546,10 +542,7 @@
               "ute": false,
               "boss": true,
               "bedovad": 0,
-              "gift": {
-                "expr": "1d4",
-                "rundor": 1
-              },
+              "gift": null,
               "svag": null
             }
           ],
@@ -574,8 +567,14 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 8,
+          "runda": 9,
           "ko": [
+            {
+              "h": "svante"
+            },
+            {
+              "h": "ville"
+            },
             {
               "f": 0
             },
