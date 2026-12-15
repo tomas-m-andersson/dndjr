@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:44:48.044Z",
+  "uppdaterad": "2026-12-15T19:45:45.033Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363885883,
+    "tid": 1797363942853,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -492,7 +492,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 166,
+                "liv": 153,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -508,7 +508,16 @@
                 "bild": "ent",
                 "max": 166,
                 "ute": false,
-                "boss": true
+                "boss": true,
+                "bedovad": 0,
+                "gift": {
+                  "expr": "1d4",
+                  "rundor": 3
+                },
+                "svag": {
+                  "n": 3,
+                  "rundor": 2
+                }
               }
             ],
             "run": true,
@@ -522,7 +531,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 166,
+              "liv": 153,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -538,22 +547,36 @@
               "bild": "ent",
               "max": 166,
               "ute": false,
-              "boss": true
+              "boss": true,
+              "bedovad": 0,
+              "gift": {
+                "expr": "1d4",
+                "rundor": 3
+              },
+              "svag": {
+                "n": 3,
+                "rundor": 2
+              }
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "svante": {
+              "tryckpunkt": true
+            },
+            "ville": {
+              "tryckpunkt": true,
+              "g_blackmoln": true
+            },
+            "tomas": {
+              "smygattack": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
-            {
-              "h": "svante"
-            },
-            {
-              "h": "ville"
-            },
             {
               "f": 0
             },
