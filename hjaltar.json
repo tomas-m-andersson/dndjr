@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:43:16.940Z",
+  "uppdaterad": "2026-12-15T19:43:27.792Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363796292,
+    "tid": 1797363805761,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 4,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "En mjuk sång hörs på avstånd.",
@@ -341,7 +341,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "strid",
-          "klar": false,
+          "klar": true,
           "fiender": [
             "troll",
             "troll",
@@ -421,6 +421,14 @@
           {
             "t": "Fienderna står i vägen. Svante kommer inte förbi.",
             "k": "bad"
+          },
+          {
+            "t": "Ville försöker fly, men vägen är blockerad.",
+            "k": "bad"
+          },
+          {
+            "t": "Ni slänger igen en dörr bakom er. Ni är säkra, för den här gången.",
+            "k": "hit"
           }
         ],
         "party": [
@@ -593,9 +601,6 @@
           "locka": null,
           "runda": 1,
           "ko": [
-            {
-              "h": "ville"
-            },
             {
               "h": "tomas"
             },
