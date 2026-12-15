@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:42:58.978Z",
+  "uppdaterad": "2026-12-15T19:43:16.940Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363776999,
+    "tid": 1797363796292,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -416,6 +416,10 @@
           },
           {
             "t": "Ur mörkret kliver tre bergstroll!",
+            "k": "bad"
+          },
+          {
+            "t": "Fienderna står i vägen. Svante kommer inte förbi.",
             "k": "bad"
           }
         ],
@@ -590,15 +594,6 @@
           "runda": 1,
           "ko": [
             {
-              "f": 1
-            },
-            {
-              "h": "svante"
-            },
-            {
-              "f": 2
-            },
-            {
               "h": "ville"
             },
             {
@@ -618,7 +613,9 @@
             "f:1": 22,
             "f:2": 18
           },
-          "nu": null
+          "nu": null,
+          "giftH": {},
+          "bedovH": {}
         }
       }
     ],
