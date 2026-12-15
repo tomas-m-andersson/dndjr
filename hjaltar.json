@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:44:03.433Z",
+  "uppdaterad": "2026-12-15T19:44:14.393Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363841391,
+    "tid": 1797363852410,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -346,7 +346,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "lager",
-          "klar": false
+          "klar": true
         },
         "logg": [
           {
@@ -440,6 +440,18 @@
           {
             "t": "Ett skyddat hörn med en gammal eldstad. Här kan man vila.",
             "k": "heal"
+          },
+          {
+            "t": "Ville har inga sår att lägga om och vässar skuggkatanan i stället.",
+            "k": "heal"
+          },
+          {
+            "t": "Tomas är redan utvilad och håller vakt.",
+            "k": "heal"
+          },
+          {
+            "t": "Svante lägger om ett skrubbsår. +13 liv.",
+            "k": "heal"
           }
         ],
         "party": [
@@ -466,7 +478,7 @@
         "id": "rmxp3mafgjryg",
         "startGuld": 33,
         "liv": {
-          "svante": 36,
+          "svante": 49,
           "tomas": 59,
           "ville": 59
         },
