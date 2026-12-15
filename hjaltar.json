@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:34:09.905Z",
+  "uppdaterad": "2026-12-15T19:34:18.200Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363247868,
+    "tid": 1797363256163,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,37 +324,27 @@
       {
         "plats": "skogen",
         "kapitel": 1,
-        "djup": 1,
-        "fas": "rum",
+        "djup": 2,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni hör skrapande ljud och tunga steg.",
-            "typ": "sovare",
+            "ledtrad": "Ett svagt blått sken syns under dörren.",
+            "typ": "brunn",
             "kand": false
           },
           {
-            "ledtrad": "Grenar knäcks, som om något stort går där.",
-            "typ": "strid",
+            "ledtrad": "Det droppar, långsamt och jämnt.",
+            "typ": "brunn",
             "kand": false
           },
           {
-            "ledtrad": "Någon stönar svagt, som om den har ont.",
-            "typ": "falla",
+            "ledtrad": "En gammal sång nynnas, lite falskt.",
+            "typ": "handlare",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "falla",
-          "klar": true,
-          "falla": {
-            "egen": "sty",
-            "alla": false,
-            "varn": "Väggarna börjar röra sig mot varandra!",
-            "ok": "håller emot tills mekanismen stannar",
-            "traff": "kläms mellan väggarna"
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -375,6 +365,10 @@
           {
             "t": "Ville håller emot tills mekanismen stannar!",
             "k": "hit"
+          },
+          {
+            "t": "Grenarna river i kläderna när ni går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -406,7 +400,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Två vägar, kanske fler. Ingen av dem ser säker ut."
+        "dorrText": "Ni har gått långt nu. Men vägen fortsätter, åt flera håll."
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
