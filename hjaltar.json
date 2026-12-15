@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:52:11.090Z",
+  "uppdaterad": "2026-12-15T19:52:14.867Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -189,7 +189,7 @@
     }
   },
   "aventyr": {
-    "guld": 7979,
+    "guld": 8342,
     "saker": [
       "Läkedryck",
       "Läkedryck",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797364328930,
+    "tid": 1797364332884,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -320,206 +320,23 @@
       }
     },
     "reset": 1793282091831,
-    "runs": [
+    "runs": [],
+    "aktivRun": null,
+    "historik": [
       {
         "plats": "skogen",
         "kapitel": 1,
         "djup": 6,
-        "fas": "vann",
-        "dorrar": null,
-        "lyssnat": false,
-        "rum": {
-          "typ": "boss",
-          "klar": false,
-          "fiender": [
-            "ent"
-          ],
-          "stridOpt": {
-            "boss": true
-          }
-        },
-        "logg": [
-          {
-            "t": "Kapitel 1 · Mörkskogen",
-            "k": "sep"
-          },
-          {
-            "t": "Månen försvinner bakom molnen när Svante, Tomas och Ville går in i Mörkskogen. Det enda som hörs är era steg.",
-            "k": ""
-          },
-          {
-            "t": "Rum 1 · Fälla",
-            "k": "sep"
-          },
-          {
-            "t": "Väggarna börjar röra sig mot varandra!",
-            "k": "bad"
-          },
-          {
-            "t": "Ville håller emot tills mekanismen stannar!",
-            "k": "hit"
-          },
-          {
-            "t": "Grenarna river i kläderna när ni går vidare.",
-            "k": ""
-          },
-          {
-            "t": "Rum 2 · Brunn",
-            "k": "sep"
-          },
-          {
-            "t": "En liten källa bubblar upp ur golvet. Vattnet glittrar.",
-            "k": ""
-          },
-          {
-            "t": "Ur brunnen sträcks en hand. Sedan kommer två bergstroll!",
-            "k": "bad"
-          },
-          {
-            "t": "Det sista monstret faller. Alla får 360 XP.",
-            "k": "crit"
-          },
-          {
-            "t": "Ni går djupare in.",
-            "k": ""
-          },
-          {
-            "t": "Rum 3 · Monster",
-            "k": "sep"
-          },
-          {
-            "t": "Buskarna prasslar, och ut springer två häxor!",
-            "k": "bad"
-          },
-          {
-            "t": "Ni vann! Alla får 360 XP.",
-            "k": "crit"
-          },
-          {
-            "t": "Ni torkar svetten ur pannan och går vidare.",
-            "k": ""
-          },
-          {
-            "t": "Rum 4 · Monster",
-            "k": "sep"
-          },
-          {
-            "t": "Ur mörkret kliver tre bergstroll!",
-            "k": "bad"
-          },
-          {
-            "t": "Fienderna står i vägen. Svante kommer inte förbi.",
-            "k": "bad"
-          },
-          {
-            "t": "Ville försöker fly, men vägen är blockerad.",
-            "k": "bad"
-          },
-          {
-            "t": "Ni slänger igen en dörr bakom er. Ni är säkra, för den här gången.",
-            "k": "hit"
-          },
-          {
-            "t": "Ni lämnar rummet bakom er.",
-            "k": ""
-          },
-          {
-            "t": "Rum 5 · Lägerplats",
-            "k": "sep"
-          },
-          {
-            "t": "Ett skyddat hörn med en gammal eldstad. Här kan man vila.",
-            "k": "heal"
-          },
-          {
-            "t": "Ville har inga sår att lägga om och vässar skuggkatanan i stället.",
-            "k": "heal"
-          },
-          {
-            "t": "Tomas är redan utvilad och håller vakt.",
-            "k": "heal"
-          },
-          {
-            "t": "Svante lägger om ett skrubbsår. +13 liv.",
-            "k": "heal"
-          },
-          {
-            "t": "Väggarna är täckta av klösmärken. Någonstans här inne väntar skogens mörker.",
-            "k": ""
-          },
-          {
-            "t": "Bossen · Skogens mörker",
-            "k": "sep"
-          },
-          {
-            "t": "Dimman samlas till en skugga. Ur den kliver Trädväktaren!",
-            "k": "bad"
-          },
-          {
-            "t": "Striden är över. Alla får 460 XP.",
-            "k": "crit"
-          },
-          {
-            "t": "★ Nivå upp! Tomas är nu nivå 9! +7 liv och bättre träffsäkerhet.",
-            "k": "crit"
-          },
-          {
-            "t": "Ni hittar 363 guldmynt.",
-            "k": "heal"
-          },
-          {
-            "t": "Ni hittar en stor läkedryck.",
-            "k": "heal"
-          },
-          {
-            "t": "Ni hittar en läkedryck.",
-            "k": "heal"
-          },
-          {
-            "t": "Ni hittar en stor läkedryck.",
-            "k": "heal"
-          },
-          {
-            "t": "Det är över. Skogens mörker är besegrad!",
-            "k": "crit"
-          }
+        "utfall": "hem",
+        "raddade": 0,
+        "hjaltar": [
+          "Ville (nivå 8)",
+          "Tomas (nivå 9)",
+          "Svante (nivå 8)"
         ],
-        "party": [
-          "ville",
-          "tomas",
-          "svante"
-        ],
-        "guld": 396,
-        "saker": [
-          "Läkedryck",
-          "Läkedryck",
-          "Läkedryck",
-          "Läkedryck",
-          "Läkedryck",
-          "Läkedryck",
-          "Läkedryck",
-          "Stor läkedryck",
-          "Läkedryck",
-          "Stor läkedryck"
-        ],
-        "bless": {},
-        "curse": {},
         "ara": 2950,
-        "start": 1797363160396,
-        "nastaKand": false,
-        "id": "rmxp3mafgjryg",
-        "startGuld": 33,
-        "liv": {
-          "svante": 15,
-          "tomas": 31,
-          "ville": 53
-        },
-        "dorrText": "Träden står i en ring runt en glänta. Mitt i den väntar något.",
-        "bossFaktor": 1.3
-      }
-    ],
-    "aktivRun": "rmxp3mafgjryg",
-    "historik": [
+        "datum": "2026-12-15"
+      },
       {
         "plats": "herrgarden",
         "kapitel": 1,
@@ -795,21 +612,6 @@
         ],
         "ara": 0,
         "datum": "2026-11-05"
-      },
-      {
-        "plats": "herrgarden",
-        "kapitel": 1,
-        "djup": 1,
-        "utfall": "gav upp",
-        "raddade": 0,
-        "hjaltar": [
-          "Tomas (nivå 5)",
-          "Ville (nivå 4)",
-          "Sally (nivå 4)",
-          "Benjamin (nivå 4)"
-        ],
-        "ara": 0,
-        "datum": "2026-11-04"
       }
     ],
     "lager": {
