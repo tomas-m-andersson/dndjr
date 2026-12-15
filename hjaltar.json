@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:43:31.388Z",
+  "uppdaterad": "2026-12-15T19:43:41.309Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363809306,
+    "tid": 1797363819303,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -445,7 +445,6 @@
           "Läkedryck",
           "Läkedryck",
           "Läkedryck",
-          "Läkedryck",
           "Läkedryck"
         ],
         "bless": {},
@@ -456,7 +455,7 @@
         "id": "rmxp3mafgjryg",
         "startGuld": 33,
         "liv": {
-          "svante": 26,
+          "svante": 36,
           "tomas": 59,
           "ville": 59
         },
