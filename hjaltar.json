@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:42:30.168Z",
+  "uppdaterad": "2026-12-15T19:42:33.504Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363747788,
+    "tid": 1797363751471,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,30 +324,22 @@
       {
         "plats": "skogen",
         "kapitel": 1,
-        "djup": 3,
-        "fas": "rum",
+        "djup": 4,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni hör ett klick, som av en mekanism.",
-            "typ": "kista",
+            "ledtrad": "En mjuk sång hörs på avstånd.",
+            "typ": "resenar",
             "kand": false
           },
           {
-            "ledtrad": "Någonstans porlar vatten.",
+            "ledtrad": "Någon andas tungt. Det låter stort.",
             "typ": "strid",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "strid",
-          "klar": true,
-          "fiender": [
-            "haxa",
-            "haxa"
-          ],
-          "stridOpt": {}
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -404,6 +396,10 @@
           {
             "t": "Ni vann! Alla får 360 XP.",
             "k": "crit"
+          },
+          {
+            "t": "Ni torkar svetten ur pannan och går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -435,7 +431,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Vägen delar sig. Varje väg döljer något olika."
+        "dorrText": "Ni tittar på varandra. Någon måste bestämma."
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
