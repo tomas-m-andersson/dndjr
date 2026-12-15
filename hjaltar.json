@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:34:18.200Z",
+  "uppdaterad": "2026-12-15T19:34:35.608Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363256163,
+    "tid": 1797363273512,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 2,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ett svagt blått sken syns under dörren.",
@@ -344,7 +344,10 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "brunn",
+          "klar": false
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -368,6 +371,14 @@
           },
           {
             "t": "Grenarna river i kläderna när ni går vidare.",
+            "k": ""
+          },
+          {
+            "t": "Rum 2 · Brunn",
+            "k": "sep"
+          },
+          {
+            "t": "En liten källa bubblar upp ur golvet. Vattnet glittrar.",
             "k": ""
           }
         ],
