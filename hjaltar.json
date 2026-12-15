@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:43:27.792Z",
+  "uppdaterad": "2026-12-15T19:43:31.388Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363805761,
+    "tid": 1797363809306,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,31 +324,27 @@
       {
         "plats": "skogen",
         "kapitel": 1,
-        "djup": 4,
-        "fas": "rum",
+        "djup": 5,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "En mjuk sång hörs på avstånd.",
-            "typ": "resenar",
+            "ledtrad": "Det är alldeles för tyst.",
+            "typ": "falla",
             "kand": false
           },
           {
-            "ledtrad": "Någon andas tungt. Det låter stort.",
-            "typ": "strid",
+            "ledtrad": "Ni känner en svag doft av mat.",
+            "typ": "lager",
+            "kand": false
+          },
+          {
+            "ledtrad": "Ni hör ett klick, som av en mekanism.",
+            "typ": "falla",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "strid",
-          "klar": true,
-          "fiender": [
-            "troll",
-            "troll",
-            "troll"
-          ],
-          "stridOpt": {}
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -429,6 +425,10 @@
           {
             "t": "Ni slänger igen en dörr bakom er. Ni är säkra, för den här gången.",
             "k": "hit"
+          },
+          {
+            "t": "Ni lämnar rummet bakom er.",
+            "k": ""
           }
         ],
         "party": [
@@ -460,7 +460,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Ni tittar på varandra. Någon måste bestämma.",
+        "dorrText": "Två vägar, kanske fler. Ingen av dem ser säker ut.",
         "stridSpar": {
           "def": {
             "fiender": [
