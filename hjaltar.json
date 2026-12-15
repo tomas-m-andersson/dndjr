@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:50:10.640Z",
+  "uppdaterad": "2026-12-15T19:50:40.133Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797364208587,
+    "tid": 1797364239602,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -491,7 +491,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 60,
+                "liv": 40,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -511,9 +511,10 @@
                 "bedovad": 0,
                 "gift": {
                   "expr": "1d4",
-                  "rundor": 3
+                  "rundor": 2
                 },
-                "svag": null
+                "svag": null,
+                "hjalpKallad": true
               }
             ],
             "run": true,
@@ -527,7 +528,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 60,
+              "liv": 40,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -547,9 +548,30 @@
               "bedovad": 0,
               "gift": {
                 "expr": "1d4",
-                "rundor": 3
+                "rundor": 2
               },
-              "svag": null
+              "svag": null,
+              "hjalpKallad": true
+            },
+            {
+              "namn": "Svampman",
+              "liv": 12,
+              "rustning": 11,
+              "anfall": 4,
+              "skada": "1d6",
+              "xp": 50,
+              "platser": [
+                "grottorna",
+                "skogen"
+              ],
+              "flyr": "sjunker ihop i ett moln av sporer.",
+              "egen": {
+                "gift": "1d4"
+              },
+              "typ": "svampman",
+              "bild": "svampman",
+              "max": 12,
+              "ute": false
             }
           ],
           "anvant": {
@@ -573,10 +595,10 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 11,
+          "runda": 12,
           "ko": [
             {
-              "f": 0
+              "f": 1
             },
             {
               "h": "tomas"
@@ -588,7 +610,8 @@
             "h:ville": 10.1,
             "h:tomas": 4.1,
             "h:svante": 21.1,
-            "f:0": 8
+            "f:0": 8,
+            "f:1": 5
           },
           "nu": null,
           "giftH": {},
