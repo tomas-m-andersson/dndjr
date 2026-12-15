@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:36:14.752Z",
+  "uppdaterad": "2026-12-15T19:38:02.888Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,19 +246,19 @@
         "v": 1
       }
     },
-    "tid": 1797363372581,
+    "tid": 1797363480690,
     "niva": {
       "ville": {
         "lvl": 8,
-        "xp": 15385
+        "xp": 15745
       },
       "svante": {
         "lvl": 8,
-        "xp": 16981
+        "xp": 17341
       },
       "tomas": {
         "lvl": 8,
-        "xp": 21070
+        "xp": 21430
       },
       "sally": {
         "lvl": 7,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 2,
-        "fas": "strid",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ett svagt blått sken syns under dörren.",
@@ -391,6 +391,10 @@
           {
             "t": "Ur brunnen sträcks en hand. Sedan kommer två bergstroll!",
             "k": "bad"
+          },
+          {
+            "t": "Det sista monstret faller. Alla får 360 XP.",
+            "k": "crit"
           }
         ],
         "party": [
@@ -412,7 +416,7 @@
         ],
         "bless": {},
         "curse": {},
-        "ara": 0,
+        "ara": 900,
         "start": 1797363160396,
         "nastaKand": false,
         "id": "rmxp3mafgjryg",
@@ -422,171 +426,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Ni har gått långt nu. Men vägen fortsätter, åt flera håll.",
-        "stridSpar": {
-          "def": {
-            "fiender": [
-              {
-                "namn": "Bergstroll 1",
-                "liv": 28,
-                "rustning": 12,
-                "anfall": 6,
-                "skada": "2d6+3",
-                "xp": 450,
-                "platser": [
-                  "skogen",
-                  "grottorna"
-                ],
-                "flyr": "faller omkull med ett brak som får marken att skaka.",
-                "egen": {
-                  "regen": 3
-                },
-                "typ": "troll",
-                "bild": "troll",
-                "max": 45,
-                "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                },
-                "gift": {
-                  "expr": "1d4",
-                  "rundor": 3
-                }
-              },
-              {
-                "namn": "Bergstroll 2",
-                "liv": 29,
-                "rustning": 12,
-                "anfall": 6,
-                "skada": "2d6+3",
-                "xp": 450,
-                "platser": [
-                  "skogen",
-                  "grottorna"
-                ],
-                "flyr": "faller omkull med ett brak som får marken att skaka.",
-                "egen": {
-                  "regen": 3
-                },
-                "typ": "troll",
-                "bild": "troll",
-                "max": 45,
-                "ute": false,
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                },
-                "bedovad": 1
-              }
-            ],
-            "run": true,
-            "boss": false,
-            "fiendeForst": true,
-            "sover": false,
-            "noter": [
-              "Bakhåll! Fienderna anfaller först."
-            ]
-          },
-          "bild": "run|skogen|1|2|rum|brunn",
-          "fiender": [
-            {
-              "namn": "Bergstroll 1",
-              "liv": 28,
-              "rustning": 12,
-              "anfall": 6,
-              "skada": "2d6+3",
-              "xp": 450,
-              "platser": [
-                "skogen",
-                "grottorna"
-              ],
-              "flyr": "faller omkull med ett brak som får marken att skaka.",
-              "egen": {
-                "regen": 3
-              },
-              "typ": "troll",
-              "bild": "troll",
-              "max": 45,
-              "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              },
-              "gift": {
-                "expr": "1d4",
-                "rundor": 3
-              }
-            },
-            {
-              "namn": "Bergstroll 2",
-              "liv": 29,
-              "rustning": 12,
-              "anfall": 6,
-              "skada": "2d6+3",
-              "xp": 450,
-              "platser": [
-                "skogen",
-                "grottorna"
-              ],
-              "flyr": "faller omkull med ett brak som får marken att skaka.",
-              "egen": {
-                "regen": 3
-              },
-              "typ": "troll",
-              "bild": "troll",
-              "max": 45,
-              "ute": false,
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              },
-              "bedovad": 1
-            }
-          ],
-          "anvant": {
-            "ville": {
-              "g_blackmoln": true,
-              "shuriken": true
-            },
-            "tomas": {
-              "shuriken": true
-            }
-          },
-          "pepp": {},
-          "skydd": {},
-          "fokus": {},
-          "locka": null,
-          "runda": 2,
-          "ko": [
-            {
-              "f": 0
-            },
-            {
-              "h": "svante"
-            },
-            {
-              "h": "tomas"
-            },
-            {
-              "f": 1
-            }
-          ],
-          "logg": [],
-          "noter": [
-            "Bakhåll! Fienderna anfaller först."
-          ],
-          "init": {
-            "h:ville": 20.1,
-            "h:tomas": 7.1,
-            "h:svante": 10.1,
-            "f:0": 18,
-            "f:1": 6
-          },
-          "nu": null,
-          "giftH": {},
-          "bedovH": {}
-        }
+        "dorrText": "Ni har gått långt nu. Men vägen fortsätter, åt flera håll."
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
