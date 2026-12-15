@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:42:33.504Z",
+  "uppdaterad": "2026-12-15T19:42:58.978Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363751471,
+    "tid": 1797363776999,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -325,7 +325,7 @@
         "plats": "skogen",
         "kapitel": 1,
         "djup": 4,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": [
           {
             "ledtrad": "En mjuk sång hörs på avstånd.",
@@ -339,7 +339,16 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "strid",
+          "klar": false,
+          "fiender": [
+            "troll",
+            "troll",
+            "troll"
+          ],
+          "stridOpt": {}
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -400,6 +409,14 @@
           {
             "t": "Ni torkar svetten ur pannan och går vidare.",
             "k": ""
+          },
+          {
+            "t": "Rum 4 · Monster",
+            "k": "sep"
+          },
+          {
+            "t": "Ur mörkret kliver tre bergstroll!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -427,11 +444,182 @@
         "id": "rmxp3mafgjryg",
         "startGuld": 33,
         "liv": {
-          "svante": 38,
+          "svante": 26,
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Ni tittar på varandra. Någon måste bestämma."
+        "dorrText": "Ni tittar på varandra. Någon måste bestämma.",
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Bergstroll 1",
+                "liv": 45,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+3",
+                "xp": 450,
+                "platser": [
+                  "skogen",
+                  "grottorna"
+                ],
+                "flyr": "faller omkull med ett brak som får marken att skaka.",
+                "egen": {
+                  "regen": 3
+                },
+                "typ": "troll",
+                "bild": "troll",
+                "max": 45,
+                "ute": false
+              },
+              {
+                "namn": "Bergstroll 2",
+                "liv": 45,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+3",
+                "xp": 450,
+                "platser": [
+                  "skogen",
+                  "grottorna"
+                ],
+                "flyr": "faller omkull med ett brak som får marken att skaka.",
+                "egen": {
+                  "regen": 3
+                },
+                "typ": "troll",
+                "bild": "troll",
+                "max": 45,
+                "ute": false
+              },
+              {
+                "namn": "Bergstroll 3",
+                "liv": 45,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+3",
+                "xp": 450,
+                "platser": [
+                  "skogen",
+                  "grottorna"
+                ],
+                "flyr": "faller omkull med ett brak som får marken att skaka.",
+                "egen": {
+                  "regen": 3
+                },
+                "typ": "troll",
+                "bild": "troll",
+                "max": 45,
+                "ute": false
+              }
+            ],
+            "run": true,
+            "boss": false,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|skogen|1|4|rum|strid",
+          "fiender": [
+            {
+              "namn": "Bergstroll 1",
+              "liv": 45,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+3",
+              "xp": 450,
+              "platser": [
+                "skogen",
+                "grottorna"
+              ],
+              "flyr": "faller omkull med ett brak som får marken att skaka.",
+              "egen": {
+                "regen": 3
+              },
+              "typ": "troll",
+              "bild": "troll",
+              "max": 45,
+              "ute": false
+            },
+            {
+              "namn": "Bergstroll 2",
+              "liv": 45,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+3",
+              "xp": 450,
+              "platser": [
+                "skogen",
+                "grottorna"
+              ],
+              "flyr": "faller omkull med ett brak som får marken att skaka.",
+              "egen": {
+                "regen": 3
+              },
+              "typ": "troll",
+              "bild": "troll",
+              "max": 45,
+              "ute": false
+            },
+            {
+              "namn": "Bergstroll 3",
+              "liv": 45,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+3",
+              "xp": 450,
+              "platser": [
+                "skogen",
+                "grottorna"
+              ],
+              "flyr": "faller omkull med ett brak som får marken att skaka.",
+              "egen": {
+                "regen": 3
+              },
+              "typ": "troll",
+              "bild": "troll",
+              "max": 45,
+              "ute": false
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "f": 1
+            },
+            {
+              "h": "svante"
+            },
+            {
+              "f": 2
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "h": "tomas"
+            },
+            {
+              "f": 0
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:ville": 16.1,
+            "h:tomas": 6.1,
+            "h:svante": 19.1,
+            "f:0": 6,
+            "f:1": 22,
+            "f:2": 18
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmxp3mafgjryg",
