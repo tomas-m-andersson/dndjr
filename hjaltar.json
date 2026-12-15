@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:35:09.507Z",
+  "uppdaterad": "2026-12-15T19:36:14.752Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363307547,
+    "tid": 1797363372581,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -428,7 +428,7 @@
             "fiender": [
               {
                 "namn": "Bergstroll 1",
-                "liv": 45,
+                "liv": 28,
                 "rustning": 12,
                 "anfall": 6,
                 "skada": "2d6+3",
@@ -444,11 +444,19 @@
                 "typ": "troll",
                 "bild": "troll",
                 "max": 45,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                },
+                "gift": {
+                  "expr": "1d4",
+                  "rundor": 3
+                }
               },
               {
                 "namn": "Bergstroll 2",
-                "liv": 45,
+                "liv": 29,
                 "rustning": 12,
                 "anfall": 6,
                 "skada": "2d6+3",
@@ -464,7 +472,12 @@
                 "typ": "troll",
                 "bild": "troll",
                 "max": 45,
-                "ute": false
+                "ute": false,
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                },
+                "bedovad": 1
               }
             ],
             "run": true,
@@ -479,7 +492,7 @@
           "fiender": [
             {
               "namn": "Bergstroll 1",
-              "liv": 45,
+              "liv": 28,
               "rustning": 12,
               "anfall": 6,
               "skada": "2d6+3",
@@ -495,11 +508,19 @@
               "typ": "troll",
               "bild": "troll",
               "max": 45,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              },
+              "gift": {
+                "expr": "1d4",
+                "rundor": 3
+              }
             },
             {
               "namn": "Bergstroll 2",
-              "liv": 45,
+              "liv": 29,
               "rustning": 12,
               "anfall": 6,
               "skada": "2d6+3",
@@ -515,27 +536,40 @@
               "typ": "troll",
               "bild": "troll",
               "max": 45,
-              "ute": false
+              "ute": false,
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              },
+              "bedovad": 1
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "ville": {
+              "g_blackmoln": true,
+              "shuriken": true
+            },
+            "tomas": {
+              "shuriken": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
             {
-              "f": 1
+              "f": 0
             },
             {
-              "h": "ville"
+              "h": "svante"
             },
             {
               "h": "tomas"
             },
             {
-              "h": "svante"
+              "f": 1
             }
           ],
           "logg": [],
