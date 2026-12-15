@@ -1,12 +1,12 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-09T19:46:47.961Z",
+  "uppdaterad": "2026-12-15T19:31:46.660Z",
   "egna": [],
   "sallskap": [
     "svante",
     "tomas",
-    "sally"
+    "ville"
   ],
   "grundandringar": {
     "ville": {
@@ -39,19 +39,15 @@
       }
     },
     "svante": {
-      "bildval": {
-        "helare|valsignad_hammare": -24,
-        "krigare|flammsvard": 60
-      },
+      "folk": "manniska",
+      "alder": 6,
+      "skagg": false,
       "attacker": [
         "smygattack",
         "tryckpunkt",
         "giftklinga"
       ],
       "vapen": "giftdolkar",
-      "folk": "manniska",
-      "alder": 6,
-      "skagg": false,
       "klass": "ninja",
       "hud": 0,
       "har": 0,
@@ -66,7 +62,11 @@
         "vis": 13,
         "cha": 11
       },
-      "gosedjur": ""
+      "gosedjur": "",
+      "bildval": {
+        "helare|valsignad_hammare": -24,
+        "krigare|flammsvard": 60
+      }
     },
     "tomas": {
       "folk": "manniska",
