@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:33:53.933Z",
+  "uppdaterad": "2026-12-15T19:34:09.905Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363231656,
+    "tid": 1797363247868,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -346,7 +346,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "falla",
-          "klar": false,
+          "klar": true,
           "falla": {
             "egen": "sty",
             "alla": false,
@@ -371,6 +371,10 @@
           {
             "t": "Väggarna börjar röra sig mot varandra!",
             "k": "bad"
+          },
+          {
+            "t": "Ville håller emot tills mekanismen stannar!",
+            "k": "hit"
           }
         ],
         "party": [
