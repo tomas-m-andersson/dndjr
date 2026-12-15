@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:47:06.963Z",
+  "uppdaterad": "2026-12-15T19:47:57.638Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797364024860,
+    "tid": 1797364075474,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -481,7 +481,7 @@
         "startGuld": 33,
         "liv": {
           "svante": 38,
-          "tomas": 59,
+          "tomas": 41,
           "ville": 59
         },
         "dorrText": "Träden står i en ring runt en glänta. Mitt i den väntar något.",
@@ -492,7 +492,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 114,
+                "liv": 86,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -528,7 +528,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 114,
+              "liv": 86,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -566,14 +566,28 @@
               "shuriken": true
             },
             "tomas": {
-              "smygattack": true
+              "smygattack": true,
+              "rokbomb": true
             }
           },
           "pepp": {},
-          "skydd": {},
+          "skydd": {
+            "ville": {
+              "ac": 3,
+              "rundor": 1
+            },
+            "tomas": {
+              "ac": 3,
+              "rundor": 1
+            },
+            "svante": {
+              "ac": 3,
+              "rundor": 1
+            }
+          },
           "fokus": {},
           "locka": null,
-          "runda": 4,
+          "runda": 6,
           "ko": [
             {
               "f": 0
