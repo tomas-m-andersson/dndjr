@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:44:14.393Z",
+  "uppdaterad": "2026-12-15T19:44:28.929Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797363852410,
+    "tid": 1797363866821,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -324,30 +324,11 @@
       {
         "plats": "skogen",
         "kapitel": 1,
-        "djup": 5,
-        "fas": "rum",
-        "dorrar": [
-          {
-            "ledtrad": "Det är alldeles för tyst.",
-            "typ": "falla",
-            "kand": false
-          },
-          {
-            "ledtrad": "Ni känner en svag doft av mat.",
-            "typ": "lager",
-            "kand": false
-          },
-          {
-            "ledtrad": "Ni hör ett klick, som av en mekanism.",
-            "typ": "falla",
-            "kand": false
-          }
-        ],
+        "djup": 6,
+        "fas": "dorrar",
+        "dorrar": null,
         "lyssnat": false,
-        "rum": {
-          "typ": "lager",
-          "klar": true
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Mörkskogen",
@@ -452,6 +433,10 @@
           {
             "t": "Svante lägger om ett skrubbsår. +13 liv.",
             "k": "heal"
+          },
+          {
+            "t": "Väggarna är täckta av klösmärken. Någonstans här inne väntar skogens mörker.",
+            "k": ""
           }
         ],
         "party": [
@@ -482,7 +467,7 @@
           "tomas": 59,
           "ville": 59
         },
-        "dorrText": "Två vägar, kanske fler. Ingen av dem ser säker ut.",
+        "dorrText": "Träden står i en ring runt en glänta. Mitt i den väntar något.",
         "stridSpar": {
           "def": {
             "fiender": [
