@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:49:20.159Z",
+  "uppdaterad": "2026-12-15T19:49:49.425Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -246,7 +246,7 @@
         "v": 1
       }
     },
-    "tid": 1797364159816,
+    "tid": 1797364187403,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -479,7 +479,7 @@
         "id": "rmxp3mafgjryg",
         "startGuld": 33,
         "liv": {
-          "svante": 29,
+          "svante": 15,
           "tomas": 41,
           "ville": 59
         },
@@ -491,7 +491,7 @@
               {
                 "namn": "Trädväktaren",
                 "baraBoss": true,
-                "liv": 77,
+                "liv": 69,
                 "rustning": 16,
                 "anfall": 8,
                 "skada": "2d8+4",
@@ -524,7 +524,7 @@
             {
               "namn": "Trädväktaren",
               "baraBoss": true,
-              "liv": 77,
+              "liv": 69,
               "rustning": 16,
               "anfall": 8,
               "skada": "2d8+4",
@@ -567,8 +567,11 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 9,
+          "runda": 10,
           "ko": [
+            {
+              "f": 0
+            },
             {
               "h": "tomas"
             }
