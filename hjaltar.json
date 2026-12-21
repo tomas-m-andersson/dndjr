@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:49:08.758Z",
+  "uppdaterad": "2026-12-21T19:49:48.678Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882546652,
+    "tid": 1797882586517,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -507,7 +507,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 48,
+                "liv": 26,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -528,9 +528,10 @@
                 "bedovad": 0,
                 "gift": {
                   "expr": "1d4",
-                  "rundor": 3
+                  "rundor": 2
                 },
-                "svag": null
+                "svag": null,
+                "hjalpKallad": true
               }
             ],
             "run": true,
@@ -544,7 +545,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 48,
+              "liv": 26,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -565,9 +566,29 @@
               "bedovad": 0,
               "gift": {
                 "expr": "1d4",
-                "rundor": 3
+                "rundor": 2
               },
-              "svag": null
+              "svag": null,
+              "hjalpKallad": true
+            },
+            {
+              "namn": "Dimväsen",
+              "liv": 10,
+              "rustning": 12,
+              "anfall": 4,
+              "skada": "1d6+1",
+              "xp": 50,
+              "platser": [
+                "herrgarden"
+              ],
+              "flyr": "löses upp i tunna dimslöjor.",
+              "egen": {
+                "bedova": 0.15
+              },
+              "typ": "dimvasen",
+              "bild": "dimvasen",
+              "max": 10,
+              "ute": false
             }
           ],
           "anvant": {
@@ -583,17 +604,18 @@
             },
             "svante": {
               "giftklinga": true,
-              "smygattack": true
+              "smygattack": true,
+              "tryckpunkt": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 3,
+          "runda": 4,
           "ko": [
             {
-              "f": 0
+              "f": 1
             },
             {
               "h": "ville"
@@ -609,7 +631,8 @@
             "h:tomas": 3.1,
             "h:ville": 5.1,
             "h:svante": 18.1,
-            "f:0": 17
+            "f:0": 17,
+            "f:1": 8
           },
           "nu": null,
           "giftH": {},
