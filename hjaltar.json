@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:44:27.867Z",
+  "uppdaterad": "2026-12-21T19:44:54.784Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882265607,
+    "tid": 1797882292729,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -343,7 +343,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "falla",
-          "klar": false,
+          "klar": true,
           "falla": {
             "egen": "smi",
             "alla": true,
@@ -416,6 +416,22 @@
           {
             "t": "En platta klickar. Flammor sprutar ur golvet!",
             "k": "bad"
+          },
+          {
+            "t": "Linda kastar sig undan lågorna!",
+            "k": "hit"
+          },
+          {
+            "t": "Tomas bränns av lågorna: 12 i skada.",
+            "k": "bad"
+          },
+          {
+            "t": "Ville bränns av lågorna: 14 i skada.",
+            "k": "bad"
+          },
+          {
+            "t": "Svante kastar sig undan lågorna!",
+            "k": "hit"
           }
         ],
         "party": [
@@ -447,8 +463,8 @@
         "startGuld": 47,
         "liv": {
           "svante": 51,
-          "tomas": 58,
-          "ville": 59,
+          "tomas": 46,
+          "ville": 45,
           "linda": 27
         },
         "dorrText": "Någon har ristat pilar på väggen här, men de pekar åt olika håll.",
