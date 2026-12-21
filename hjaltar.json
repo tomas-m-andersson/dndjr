@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:49:48.678Z",
+  "uppdaterad": "2026-12-21T19:50:30.563Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882586517,
+    "tid": 1797882630068,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -507,7 +507,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 26,
+                "liv": 12,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -545,7 +545,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 26,
+              "liv": 12,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -573,7 +573,7 @@
             },
             {
               "namn": "Dimväsen",
-              "liv": 10,
+              "liv": 0,
               "rustning": 12,
               "anfall": 4,
               "skada": "1d6+1",
@@ -588,19 +588,21 @@
               "typ": "dimvasen",
               "bild": "dimvasen",
               "max": 10,
-              "ute": false
+              "ute": true
             }
           ],
           "anvant": {
             "linda": {
               "tryckpunkt": true,
-              "smygattack": true
+              "smygattack": true,
+              "shuriken": true
             },
             "ville": {
               "g_blackmoln": true
             },
             "tomas": {
-              "smygattack": true
+              "smygattack": true,
+              "shuriken": true
             },
             "svante": {
               "giftklinga": true,
@@ -612,11 +614,8 @@
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 4,
+          "runda": 5,
           "ko": [
-            {
-              "f": 1
-            },
             {
               "h": "ville"
             },
