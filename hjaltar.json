@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:42:47.022Z",
+  "uppdaterad": "2026-12-21T19:43:14.739Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882164810,
+    "tid": 1797882192675,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -326,44 +326,17 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 2,
-        "fas": "rum",
+        "djup": 3,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Ni hör skrapande ljud och tunga steg.",
-            "typ": "resenar",
-            "kand": false
-          },
-          {
-            "ledtrad": "Dimma sipprar ut under dörren.",
-            "typ": "strid",
-            "kand": false
-          },
-          {
-            "ledtrad": "Någon gråter tyst bakom dörren.",
-            "typ": "fange",
+            "ledtrad": "Någon har ristat en varning här.",
+            "typ": "falla",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "fange",
-          "klar": true,
-          "fange": {
-            "text": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
-            "vem": "syskonen",
-            "tack": "Syskonen håller varandra i handen och tackar er om och om igen."
-          },
-          "fangeHero": {
-            "folk": "manniska",
-            "klass": "ingen",
-            "alder": 12,
-            "hud": 3,
-            "har": 3,
-            "stil": "lang",
-            "klader": 2
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -400,6 +373,10 @@
           {
             "t": "Linda får loss kedjorna! syskonen är fri. Syskonen håller varandra i handen och tackar er om och om igen. Ni får 40 guld, och alla får 175 XP.",
             "k": "hit"
+          },
+          {
+            "t": "Ni torkar svetten ur pannan och går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -435,7 +412,7 @@
           "ville": 59,
           "linda": 27
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst.",
+        "dorrText": "Ingen väg att välja. Bara framåt.",
         "fangeKap": 1,
         "raddade": 1
       }
