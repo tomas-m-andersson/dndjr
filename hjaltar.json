@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:41:18.510Z",
+  "uppdaterad": "2026-12-21T19:41:46.568Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882076527,
+    "tid": 1797882104516,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -327,7 +327,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 2,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Ni hör skrapande ljud och tunga steg.",
@@ -346,7 +346,24 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "fange",
+          "klar": false,
+          "fange": {
+            "text": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
+            "vem": "syskonen",
+            "tack": "Syskonen håller varandra i handen och tackar er om och om igen."
+          },
+          "fangeHero": {
+            "folk": "manniska",
+            "klass": "ingen",
+            "alder": 12,
+            "hud": 3,
+            "har": 3,
+            "stil": "lang",
+            "klader": 2
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -371,6 +388,14 @@
           {
             "t": "Ingen säger något. Ni fortsätter bara.",
             "k": ""
+          },
+          {
+            "t": "Rum 2 · Fångar i kedjor",
+            "k": "sep"
+          },
+          {
+            "t": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
+            "k": "note"
           }
         ],
         "party": [
@@ -406,7 +431,8 @@
           "ville": 59,
           "linda": 27
         },
-        "dorrText": "Ni kan lyssna först. Men gör det tyst."
+        "dorrText": "Ni kan lyssna först. Men gör det tyst.",
+        "fangeKap": 1
       }
     ],
     "aktivRun": "rmxxogj14v5sf",
