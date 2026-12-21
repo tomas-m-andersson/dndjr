@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:43:41.255Z",
+  "uppdaterad": "2026-12-21T19:44:27.867Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882219225,
+    "tid": 1797882265607,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -327,7 +327,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 4,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Något glimmar i mörkret.",
@@ -341,7 +341,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "falla",
+          "klar": false,
+          "falla": {
+            "egen": "smi",
+            "alla": true,
+            "varn": "En platta klickar. Flammor sprutar ur golvet!",
+            "ok": "kastar sig undan lågorna",
+            "traff": "bränns av lågorna"
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -398,6 +408,14 @@
           {
             "t": "Ni smyger vidare genom de dammiga salarna.",
             "k": ""
+          },
+          {
+            "t": "Rum 4 · Fälla",
+            "k": "sep"
+          },
+          {
+            "t": "En platta klickar. Flammor sprutar ur golvet!",
+            "k": "bad"
           }
         ],
         "party": [
