@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:37:16.491Z",
+  "uppdaterad": "2026-12-21T19:38:15.105Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797364332884,
+    "tid": 1797881892958,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -322,8 +322,73 @@
       }
     },
     "reset": 1793282091831,
-    "runs": [],
-    "aktivRun": null,
+    "runs": [
+      {
+        "plats": "herrgarden",
+        "kapitel": 1,
+        "djup": 1,
+        "fas": "dorrar",
+        "dorrar": [
+          {
+            "ledtrad": "Kedjor skramlar, och någon ropar svagt på hjälp.",
+            "typ": "strid",
+            "kand": false
+          },
+          {
+            "ledtrad": "Ett porträtt bredvid dörren blinkar.",
+            "typ": "strid",
+            "kand": false
+          }
+        ],
+        "lyssnat": false,
+        "rum": null,
+        "logg": [
+          {
+            "t": "Kapitel 1 · Hemsökta herrgården",
+            "k": "sep"
+          },
+          {
+            "t": "Svante, Tomas, Ville och Linda knuffar upp de rostiga grindarna och går uppför gången mot den hemsökta herrgården. Dimman ligger tät över gräsmattan.",
+            "k": ""
+          }
+        ],
+        "party": [
+          "svante",
+          "tomas",
+          "ville",
+          "linda"
+        ],
+        "guld": 47,
+        "saker": [
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck",
+          "Läkedryck"
+        ],
+        "bless": {},
+        "curse": {},
+        "ara": 0,
+        "start": 1797881892952,
+        "nastaKand": false,
+        "id": "rmxxogj14v5sf",
+        "startGuld": 47,
+        "liv": {
+          "svante": 51,
+          "tomas": 66,
+          "ville": 59,
+          "linda": 27
+        },
+        "dorrText": "Dimman ringlar längs golvet där gångarna möts."
+      }
+    ],
+    "aktivRun": "rmxxogj14v5sf",
     "historik": [
       {
         "plats": "skogen",
