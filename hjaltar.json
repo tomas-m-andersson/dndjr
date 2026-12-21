@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:41:14.382Z",
+  "uppdaterad": "2026-12-21T19:41:18.510Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882072065,
+    "tid": 1797882076527,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -326,30 +326,27 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 1,
-        "fas": "rum",
+        "djup": 2,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Kedjor skramlar, och någon ropar svagt på hjälp.",
+            "ledtrad": "Ni hör skrapande ljud och tunga steg.",
+            "typ": "resenar",
+            "kand": false
+          },
+          {
+            "ledtrad": "Dimma sipprar ut under dörren.",
             "typ": "strid",
             "kand": false
           },
           {
-            "ledtrad": "Ett porträtt bredvid dörren blinkar.",
-            "typ": "strid",
+            "ledtrad": "Någon gråter tyst bakom dörren.",
+            "typ": "fange",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "strid",
-          "klar": true,
-          "fiender": [
-            "nekromantiker",
-            "nekromantiker"
-          ],
-          "stridOpt": {}
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -370,6 +367,10 @@
           {
             "t": "Striden är över. Alla får 270 XP.",
             "k": "crit"
+          },
+          {
+            "t": "Ingen säger något. Ni fortsätter bara.",
+            "k": ""
           }
         ],
         "party": [
@@ -405,7 +406,7 @@
           "ville": 59,
           "linda": 27
         },
-        "dorrText": "Dimman ringlar längs golvet där gångarna möts."
+        "dorrText": "Ni kan lyssna först. Men gör det tyst."
       }
     ],
     "aktivRun": "rmxxogj14v5sf",
