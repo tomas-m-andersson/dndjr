@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:43:26.715Z",
+  "uppdaterad": "2026-12-21T19:43:35.007Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882204656,
+    "tid": 1797882213043,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -338,7 +338,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "falla",
-          "klar": false,
+          "klar": true,
           "falla": {
             "egen": "vis",
             "alla": false,
@@ -395,6 +395,10 @@
           {
             "t": "En runa på golvet börjar glöda!",
             "k": "bad"
+          },
+          {
+            "t": "Tomas känner magin och kliver runt runan!",
+            "k": "hit"
           }
         ],
         "party": [
