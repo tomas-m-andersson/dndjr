@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:43:14.739Z",
+  "uppdaterad": "2026-12-21T19:43:26.715Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882192675,
+    "tid": 1797882204656,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -327,7 +327,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 3,
-        "fas": "dorrar",
+        "fas": "rum",
         "dorrar": [
           {
             "ledtrad": "Någon har ristat en varning här.",
@@ -336,7 +336,17 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "falla",
+          "klar": false,
+          "falla": {
+            "egen": "vis",
+            "alla": false,
+            "varn": "En runa på golvet börjar glöda!",
+            "ok": "känner magin och kliver runt runan",
+            "traff": "får en magisk stöt från runan"
+          }
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -377,6 +387,14 @@
           {
             "t": "Ni torkar svetten ur pannan och går vidare.",
             "k": ""
+          },
+          {
+            "t": "Rum 3 · Fälla",
+            "k": "sep"
+          },
+          {
+            "t": "En runa på golvet börjar glöda!",
+            "k": "bad"
           }
         ],
         "party": [
