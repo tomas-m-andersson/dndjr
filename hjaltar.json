@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:44:54.784Z",
+  "uppdaterad": "2026-12-21T19:45:00.412Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882292729,
+    "tid": 1797882298399,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -326,32 +326,27 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 4,
-        "fas": "rum",
+        "djup": 5,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Något glimmar i mörkret.",
-            "typ": "falla",
+            "ledtrad": "Ni hör skrapande ljud och tunga steg.",
+            "typ": "sovare",
             "kand": false
           },
           {
-            "ledtrad": "Någon andas tungt. Det låter stort.",
-            "typ": "strid",
+            "ledtrad": "Det luktar sött, som blommor.",
+            "typ": "altare",
+            "kand": false
+          },
+          {
+            "ledtrad": "Något glimmar i mörkret.",
+            "typ": "kista",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "falla",
-          "klar": true,
-          "falla": {
-            "egen": "smi",
-            "alla": true,
-            "varn": "En platta klickar. Flammor sprutar ur golvet!",
-            "ok": "kastar sig undan lågorna",
-            "traff": "bränns av lågorna"
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -432,6 +427,10 @@
           {
             "t": "Svante kastar sig undan lågorna!",
             "k": "hit"
+          },
+          {
+            "t": "Ni tar en klunk vatten och går vidare.",
+            "k": ""
           }
         ],
         "party": [
@@ -467,7 +466,7 @@
           "ville": 45,
           "linda": 27
         },
-        "dorrText": "Någon har ristat pilar på väggen här, men de pekar åt olika håll.",
+        "dorrText": "Porträtten på väggen följer er med blicken. Vägen delar sig.",
         "fangeKap": 1,
         "raddade": 1
       }
