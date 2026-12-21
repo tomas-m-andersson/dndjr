@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:46:14.041Z",
+  "uppdaterad": "2026-12-21T19:46:19.573Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882372016,
+    "tid": 1797882377556,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -326,45 +326,11 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 5,
-        "fas": "rum",
-        "dorrar": [
-          {
-            "ledtrad": "Ni hör skrapande ljud och tunga steg.",
-            "typ": "sovare",
-            "kand": false
-          },
-          {
-            "ledtrad": "Det luktar sött, som blommor.",
-            "typ": "altare",
-            "kand": false
-          },
-          {
-            "ledtrad": "Något glimmar i mörkret.",
-            "typ": "kista",
-            "kand": false
-          }
-        ],
+        "djup": 6,
+        "fas": "dorrar",
+        "dorrar": null,
         "lyssnat": false,
-        "rum": {
-          "typ": "skatt",
-          "klar": true,
-          "loot": [
-            {
-              "k": "guld",
-              "n": "445 guldmynt",
-              "v": 445
-            },
-            {
-              "k": "sak",
-              "n": "Läkedryck"
-            },
-            {
-              "k": "sak",
-              "n": "Stor läkedryck"
-            }
-          ]
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -473,6 +439,10 @@
           {
             "t": "Ni hittar en stor läkedryck.",
             "k": "heal"
+          },
+          {
+            "t": "Det finns ingen väg runt. Bakom nästa dörr väntar herrgårdens fru.",
+            "k": ""
           }
         ],
         "party": [
@@ -510,7 +480,7 @@
           "ville": 45,
           "linda": 27
         },
-        "dorrText": "Porträtten på väggen följer er med blicken. Vägen delar sig.",
+        "dorrText": "Gången slutar vid en stor port. Längst in väntar herrgårdens fru.",
         "fangeKap": 1,
         "raddade": 1
       }
