@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:46:33.395Z",
+  "uppdaterad": "2026-12-21T19:48:07.554Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882391360,
+    "tid": 1797882485485,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -507,7 +507,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 129,
+                "liv": 82,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -524,7 +524,16 @@
                 "bild": "dimfrun",
                 "max": 129,
                 "ute": false,
-                "boss": true
+                "boss": true,
+                "bedovad": 0,
+                "gift": {
+                  "expr": "1d6",
+                  "rundor": 3
+                },
+                "svag": {
+                  "n": 3,
+                  "rundor": 1
+                }
               }
             ],
             "run": true,
@@ -538,7 +547,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 129,
+              "liv": 82,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -555,22 +564,38 @@
               "bild": "dimfrun",
               "max": 129,
               "ute": false,
-              "boss": true
+              "boss": true,
+              "bedovad": 0,
+              "gift": {
+                "expr": "1d6",
+                "rundor": 3
+              },
+              "svag": {
+                "n": 3,
+                "rundor": 1
+              }
             }
           ],
-          "anvant": {},
+          "anvant": {
+            "linda": {
+              "tryckpunkt": true
+            },
+            "ville": {
+              "g_blackmoln": true
+            },
+            "tomas": {
+              "smygattack": true
+            },
+            "svante": {
+              "giftklinga": true
+            }
+          },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 1,
+          "runda": 2,
           "ko": [
-            {
-              "h": "linda"
-            },
-            {
-              "h": "svante"
-            },
             {
               "f": 0
             },
