@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:45:35.261Z",
+  "uppdaterad": "2026-12-21T19:45:58.780Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882332702,
+    "tid": 1797882356735,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -347,8 +347,23 @@
         ],
         "lyssnat": false,
         "rum": {
-          "typ": "kista",
-          "klar": false
+          "typ": "skatt",
+          "klar": false,
+          "loot": [
+            {
+              "k": "guld",
+              "n": "445 guldmynt",
+              "v": 445
+            },
+            {
+              "k": "sak",
+              "n": "Läkedryck"
+            },
+            {
+              "k": "sak",
+              "n": "Stor läkedryck"
+            }
+          ]
         },
         "logg": [
           {
@@ -442,6 +457,10 @@
           {
             "t": "En stor kista med tre lås. Bara ett av dem är låst.",
             "k": ""
+          },
+          {
+            "t": "Ville sliter och drar tills gångjärnen ger efter.",
+            "k": "hit"
           }
         ],
         "party": [
