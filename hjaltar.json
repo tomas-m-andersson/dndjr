@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:41:46.568Z",
+  "uppdaterad": "2026-12-21T19:42:47.022Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,19 +248,19 @@
         "v": 1
       }
     },
-    "tid": 1797882104516,
+    "tid": 1797882164810,
     "niva": {
       "ville": {
         "lvl": 8,
-        "xp": 16835
+        "xp": 17010
       },
       "svante": {
         "lvl": 8,
-        "xp": 18431
+        "xp": 18606
       },
       "tomas": {
         "lvl": 9,
-        "xp": 22520
+        "xp": 22695
       },
       "sally": {
         "lvl": 7,
@@ -272,7 +272,7 @@
       },
       "linda": {
         "lvl": 4,
-        "xp": 1913
+        "xp": 2088
       }
     },
     "upplasta": [
@@ -348,7 +348,7 @@
         "lyssnat": false,
         "rum": {
           "typ": "fange",
-          "klar": false,
+          "klar": true,
           "fange": {
             "text": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
             "vem": "syskonen",
@@ -396,6 +396,10 @@
           {
             "t": "En flicka och hennes lillebror sitter fastkedjade tillsammans.",
             "k": "note"
+          },
+          {
+            "t": "Linda får loss kedjorna! syskonen är fri. Syskonen håller varandra i handen och tackar er om och om igen. Ni får 40 guld, och alla får 175 XP.",
+            "k": "hit"
           }
         ],
         "party": [
@@ -404,7 +408,7 @@
           "ville",
           "svante"
         ],
-        "guld": 47,
+        "guld": 87,
         "saker": [
           "Läkedryck",
           "Läkedryck",
@@ -432,7 +436,8 @@
           "linda": 27
         },
         "dorrText": "Ni kan lyssna först. Men gör det tyst.",
-        "fangeKap": 1
+        "fangeKap": 1,
+        "raddade": 1
       }
     ],
     "aktivRun": "rmxxogj14v5sf",
