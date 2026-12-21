@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:48:07.554Z",
+  "uppdaterad": "2026-12-21T19:49:08.758Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882485485,
+    "tid": 1797882546652,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -493,7 +493,7 @@
         "startGuld": 47,
         "liv": {
           "svante": 51,
-          "tomas": 46,
+          "tomas": 42,
           "ville": 45,
           "linda": 27
         },
@@ -507,7 +507,7 @@
               {
                 "namn": "Grevinnan Dimma",
                 "baraBoss": true,
-                "liv": 82,
+                "liv": 48,
                 "rustning": 15,
                 "anfall": 8,
                 "skada": "2d8+2",
@@ -527,13 +527,10 @@
                 "boss": true,
                 "bedovad": 0,
                 "gift": {
-                  "expr": "1d6",
+                  "expr": "1d4",
                   "rundor": 3
                 },
-                "svag": {
-                  "n": 3,
-                  "rundor": 1
-                }
+                "svag": null
               }
             ],
             "run": true,
@@ -547,7 +544,7 @@
             {
               "namn": "Grevinnan Dimma",
               "baraBoss": true,
-              "liv": 82,
+              "liv": 48,
               "rustning": 15,
               "anfall": 8,
               "skada": "2d8+2",
@@ -567,18 +564,16 @@
               "boss": true,
               "bedovad": 0,
               "gift": {
-                "expr": "1d6",
+                "expr": "1d4",
                 "rundor": 3
               },
-              "svag": {
-                "n": 3,
-                "rundor": 1
-              }
+              "svag": null
             }
           ],
           "anvant": {
             "linda": {
-              "tryckpunkt": true
+              "tryckpunkt": true,
+              "smygattack": true
             },
             "ville": {
               "g_blackmoln": true
@@ -587,14 +582,15 @@
               "smygattack": true
             },
             "svante": {
-              "giftklinga": true
+              "giftklinga": true,
+              "smygattack": true
             }
           },
           "pepp": {},
           "skydd": {},
           "fokus": {},
           "locka": null,
-          "runda": 2,
+          "runda": 3,
           "ko": [
             {
               "f": 0
@@ -615,7 +611,9 @@
             "h:svante": 18.1,
             "f:0": 17
           },
-          "nu": null
+          "nu": null,
+          "giftH": {},
+          "bedovH": {}
         }
       }
     ],
