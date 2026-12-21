@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-15T19:52:14.867Z",
+  "uppdaterad": "2026-12-21T19:37:10.930Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -69,21 +69,15 @@
       }
     },
     "tomas": {
-      "bildval": {
-        "krigare|drakdrapare": 39,
-        "magiker|isstav": 61,
-        "bagskytt|pilbage": 16,
-        "ninja|manklinga": 22
-      },
+      "folk": "manniska",
+      "alder": 43,
+      "skagg": true,
       "attacker": [
         "smygattack",
         "shuriken",
         "rokbomb"
       ],
       "vapen": "manklinga",
-      "folk": "manniska",
-      "alder": 43,
-      "skagg": true,
       "klass": "ninja",
       "hud": 0,
       "har": 2,
@@ -98,19 +92,30 @@
         "vis": 16,
         "cha": 13
       },
-      "gosedjur": ""
+      "gosedjur": "",
+      "bildval": {
+        "krigare|drakdrapare": 39,
+        "magiker|isstav": 61,
+        "bagskytt|pilbage": 16,
+        "ninja|manklinga": 22
+      }
     },
     "linda": {
+      "bildval": {
+        "bagskytt|giftbage": 7,
+        "bard|ormpiska": 61,
+        "ninja|klinga": 7
+      },
+      "attacker": [
+        "smygattack",
+        "shuriken",
+        "tryckpunkt"
+      ],
+      "vapen": "dubbla_dolkar",
       "folk": "manniska",
       "alder": 40,
       "skagg": false,
-      "attacker": [
-        "peppsang",
-        "hanfullt_skamt",
-        "vaggvisa"
-      ],
-      "vapen": "ormpiska",
-      "klass": "bard",
+      "klass": "ninja",
       "hud": 0,
       "har": 4,
       "stil": "kort",
@@ -124,11 +129,7 @@
         "vis": 15,
         "cha": 13
       },
-      "gosedjur": "",
-      "bildval": {
-        "bagskytt|giftbage": 7,
-        "bard|ormpiska": 61
-      }
+      "gosedjur": ""
     },
     "benjamin": {
       "folk": "manniska",
