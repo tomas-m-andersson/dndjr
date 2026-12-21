@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:43:35.007Z",
+  "uppdaterad": "2026-12-21T19:43:41.255Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797882213043,
+    "tid": 1797882219225,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -326,27 +326,22 @@
       {
         "plats": "herrgarden",
         "kapitel": 1,
-        "djup": 3,
-        "fas": "rum",
+        "djup": 4,
+        "fas": "dorrar",
         "dorrar": [
           {
-            "ledtrad": "Någon har ristat en varning här.",
+            "ledtrad": "Något glimmar i mörkret.",
             "typ": "falla",
+            "kand": false
+          },
+          {
+            "ledtrad": "Någon andas tungt. Det låter stort.",
+            "typ": "strid",
             "kand": false
           }
         ],
         "lyssnat": false,
-        "rum": {
-          "typ": "falla",
-          "klar": true,
-          "falla": {
-            "egen": "vis",
-            "alla": false,
-            "varn": "En runa på golvet börjar glöda!",
-            "ok": "känner magin och kliver runt runan",
-            "traff": "får en magisk stöt från runan"
-          }
-        },
+        "rum": null,
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -399,6 +394,10 @@
           {
             "t": "Tomas känner magin och kliver runt runan!",
             "k": "hit"
+          },
+          {
+            "t": "Ni smyger vidare genom de dammiga salarna.",
+            "k": ""
           }
         ],
         "party": [
@@ -434,7 +433,7 @@
           "ville": 59,
           "linda": 27
         },
-        "dorrText": "Ingen väg att välja. Bara framåt.",
+        "dorrText": "Någon har ristat pilar på väggen här, men de pekar åt olika håll.",
         "fangeKap": 1,
         "raddade": 1
       }
