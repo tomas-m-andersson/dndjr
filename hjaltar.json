@@ -1,7 +1,7 @@
 {
   "app": "Bland monster och tärningar",
   "version": 1,
-  "uppdaterad": "2026-12-21T19:38:29.949Z",
+  "uppdaterad": "2026-12-21T19:39:00.202Z",
   "egna": [],
   "sallskap": [
     "svante",
@@ -248,7 +248,7 @@
         "v": 1
       }
     },
-    "tid": 1797881907830,
+    "tid": 1797881938182,
     "niva": {
       "ville": {
         "lvl": 8,
@@ -327,7 +327,7 @@
         "plats": "herrgarden",
         "kapitel": 1,
         "djup": 1,
-        "fas": "dorrar",
+        "fas": "strid",
         "dorrar": [
           {
             "ledtrad": "Kedjor skramlar, och någon ropar svagt på hjälp.",
@@ -341,7 +341,15 @@
           }
         ],
         "lyssnat": false,
-        "rum": null,
+        "rum": {
+          "typ": "strid",
+          "klar": false,
+          "fiender": [
+            "nekromantiker",
+            "nekromantiker"
+          ],
+          "stridOpt": {}
+        },
         "logg": [
           {
             "t": "Kapitel 1 · Hemsökta herrgården",
@@ -350,6 +358,14 @@
           {
             "t": "Svante, Tomas, Ville och Linda knuffar upp de rostiga grindarna och går uppför gången mot den hemsökta herrgården. Dimman ligger tät över gräsmattan.",
             "k": ""
+          },
+          {
+            "t": "Rum 1 · Monster",
+            "k": "sep"
+          },
+          {
+            "t": "Ni har knappt kommit in förrän två nekromantiker anfaller!",
+            "k": "bad"
           }
         ],
         "party": [
@@ -385,7 +401,138 @@
           "ville": 59,
           "linda": 27
         },
-        "dorrText": "Dimman ringlar längs golvet där gångarna möts."
+        "dorrText": "Dimman ringlar längs golvet där gångarna möts.",
+        "stridSpar": {
+          "def": {
+            "fiender": [
+              {
+                "namn": "Nekromantiker 1",
+                "liv": 34,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+2",
+                "xp": 450,
+                "platser": [
+                  "slottet",
+                  "herrgarden"
+                ],
+                "flyr": "försvinner i en virvel av svart rök.",
+                "egen": {
+                  "helar": "3d6"
+                },
+                "typ": "nekromantiker",
+                "bild": "nekromantiker",
+                "max": 34,
+                "ute": false
+              },
+              {
+                "namn": "Nekromantiker 2",
+                "liv": 34,
+                "rustning": 12,
+                "anfall": 6,
+                "skada": "2d6+2",
+                "xp": 450,
+                "platser": [
+                  "slottet",
+                  "herrgarden"
+                ],
+                "flyr": "försvinner i en virvel av svart rök.",
+                "egen": {
+                  "helar": "3d6"
+                },
+                "typ": "nekromantiker",
+                "bild": "nekromantiker",
+                "max": 34,
+                "ute": false
+              }
+            ],
+            "run": true,
+            "boss": false,
+            "fiendeForst": false,
+            "sover": false,
+            "noter": []
+          },
+          "bild": "run|herrgarden|1|1|rum|strid",
+          "fiender": [
+            {
+              "namn": "Nekromantiker 1",
+              "liv": 34,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+2",
+              "xp": 450,
+              "platser": [
+                "slottet",
+                "herrgarden"
+              ],
+              "flyr": "försvinner i en virvel av svart rök.",
+              "egen": {
+                "helar": "3d6"
+              },
+              "typ": "nekromantiker",
+              "bild": "nekromantiker",
+              "max": 34,
+              "ute": false
+            },
+            {
+              "namn": "Nekromantiker 2",
+              "liv": 34,
+              "rustning": 12,
+              "anfall": 6,
+              "skada": "2d6+2",
+              "xp": 450,
+              "platser": [
+                "slottet",
+                "herrgarden"
+              ],
+              "flyr": "försvinner i en virvel av svart rök.",
+              "egen": {
+                "helar": "3d6"
+              },
+              "typ": "nekromantiker",
+              "bild": "nekromantiker",
+              "max": 34,
+              "ute": false
+            }
+          ],
+          "anvant": {},
+          "pepp": {},
+          "skydd": {},
+          "fokus": {},
+          "locka": null,
+          "runda": 1,
+          "ko": [
+            {
+              "f": 0
+            },
+            {
+              "f": 1
+            },
+            {
+              "h": "ville"
+            },
+            {
+              "h": "svante"
+            },
+            {
+              "h": "linda"
+            },
+            {
+              "h": "tomas"
+            }
+          ],
+          "logg": [],
+          "noter": [],
+          "init": {
+            "h:linda": 9.1,
+            "h:tomas": 8.1,
+            "h:ville": 19.1,
+            "h:svante": 19.1,
+            "f:0": 20,
+            "f:1": 20
+          },
+          "nu": null
+        }
       }
     ],
     "aktivRun": "rmxxogj14v5sf",
